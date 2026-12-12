@@ -2,14 +2,19 @@
 
 > Gerris is the content-and-search operations practice for websites that live in code repositories (GitHub, GitLab, Bitbucket) and deploy from them (GitHub Pages, Netlify, Vercel, Cloudflare Pages). AEO/AIO content management, programmatic duplication and clone repair, holistic sitewide revisions, repo stewardship, and migration of content into git. Every change is a commit; every result is verified by read-back.
 
+## Stacks covered
+
+Generators: Jekyll, Hugo, Eleventy (11ty), Astro, Next.js, Nuxt, SvelteKit, Gatsby, Hexo, Zola, Pelican, Middleman, Bridgetown, and the documentation generators (Docusaurus, MkDocs, VitePress, Starlight, Sphinx). Flat-file CMS: Grav, Kirby, Statamic, Bludit, Pico, and the long tail. Git-based editors: Decap CMS, Sveltia, TinaCMS, Keystatic, Pages CMS, Front Matter, CloudCannon. Headless CMS front ends: Contentful, Sanity, Strapi, Directus, Payload, and headless WordPress. Repo hosts: GitHub, GitLab, Bitbucket, and self-hosted forges (Gitea, Forgejo, Codeberg, SourceHut). Pipelines: GitHub Actions, GitLab CI/CD, Bitbucket Pipelines. Deploy targets: GitHub Pages, GitLab Pages, Netlify, Vercel, Cloudflare Pages, Render, Firebase Hosting, AWS Amplify, Azure Static Web Apps. Full detail: [Stacks](https://gerris.io/stacks/).
+
 ## Pages
 
 - [Home](https://gerris.io/): Your website lives in a repository. We run it from there.
 - [Services](https://gerris.io/services/): AEO/AIO content management; programmatic duplication & clone repair; holistic sitewide revisions; repo content updates & stewardship; migration of content into git.
+- [Stacks](https://gerris.io/stacks/): The ecosystem the practice works in, family by family—generators, flat-file CMS, git-based editors, headless backends, repo hosts, pipelines, deploy targets, languages—and the questions stranded owners actually ask.
 - [Proof](https://gerris.io/proof/): Fleet exhibits—the 682-file verified revision, the 14 GB worktree rescue, the standing daily commit record.
 - [Process](https://gerris.io/process/): Read, branch, commit, verify.
 - [Pricing](https://gerris.io/pricing/): Audit $750 flat; one-problem repair $500 flat; whole-site repair $750 flat; holistic revisions on inquiry; stewardship from $500/mo. No refunds; fees are earned by the work.
-- [FAQ](https://gerris.io/faq/): For owners of Hugo, Jekyll, Eleventy, Next.js, Astro, and documentation properties.
+- [FAQ](https://gerris.io/faq/): For owners of Hugo, Jekyll, Eleventy, Next.js, Astro, and Gatsby sites—including broken builds, failing deploys, and inherited sites—plus documentation properties.
 
 ## Contact
 

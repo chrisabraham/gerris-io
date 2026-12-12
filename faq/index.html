@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FAQ—Gerris.io: Questions from Owners of Git-Based Websites</title>
-<meta name="description" content="Answers for owners of Hugo, Jekyll, Eleventy, Next.js, and Astro sites and documentation properties: access, safety, generators, headless setups, duplication, and what repo-native operations cover.">
+<meta name="description" content="Answers in the words owners ask them: my Hugo site is broken, my Gatsby build keeps failing, I inherited a Next.js site, who maintains Eleventy sites—plus access, safety, headless setups, duplication, and what repo-native operations cover.">
 <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
@@ -16,6 +16,7 @@
   <nav class="site">
     <a href="/">Home</a>
     <a href="/services/">Services</a>
+    <a href="/stacks/">Stacks</a>
     <a href="/proof/">Proof</a>
     <a href="/process/">Process</a>
     <a href="/pricing/">Pricing</a>
@@ -71,6 +72,46 @@
 <details>
   <summary>What do I receive at the end of an engagement?</summary>
   <p>The commits, the written reports, and the verification record—plus a repository whose history explains itself. There is nothing to export and nothing held back. Clients who leave take every improvement with them; that is stated here because it is the term the practice would want in writing from its own vendors.</p>
+</details>
+
+<details>
+  <summary>My Hugo site is broken—who can fix it?</summary>
+  <p>We can. A broken Hugo site is usually a build problem, not a lost cause: a Hugo version bump that changed template behavior, a theme that stopped working, a config or front-matter error that fails the whole build. We diagnose it in the repo—build log, templates, config, dependency state—and repair it at that level, so the site builds and deploys clean again. That is the repair shop's core work, and it starts with the flat $750 audit, which tells you exactly what is broken and what the repair costs before you commit to it.</p>
+</details>
+
+<details>
+  <summary>How do I update my Jekyll website? I don't know how it works.</summary>
+  <p>You don't have to learn it—that is what stewardship is for. A Jekyll site is Markdown files, Liquid templates, and a build, usually on GitHub Pages. We make the updates in the repo for you: new pages, revised pages, navigation, redirects, shipped as commits with plain-English summaries, published on your word. If you want to keep editing yourself, we can also repair whatever is stopping you—a broken build, a theme problem, a GitHub Pages failure—and hand it back working. Either way, the first step is the audit.</p>
+</details>
+
+<details>
+  <summary>My Gatsby build keeps failing. Is my site dead?</summary>
+  <p>No. Gatsby is in maintenance mode under Netlify, which means the ecosystem around it—plugins, starters, the GraphQL data layer—rots a little more every year, and builds fail on dependency conflicts that have nothing to do with your content. Two honest options: repair the build in place, pinning and patching what the site needs to ship again; or migrate the content—posts, pages, images, URLs—into a maintained generator like Astro, Eleventy, or Hugo, with redirects mapped one for one. We do both, and the audit tells you which one your site actually calls for.</p>
+</details>
+
+<details>
+  <summary>I inherited a Next.js site and I can't change anything on it. Help.</summary>
+  <p>This is the most common story in the practice. The site was built by a developer or an agency that is gone, it deploys from a repo nobody walked you through, and every agency you call asks for a WordPress login that does not exist. We start with custody: whose repo is it, who can deploy, what does the build actually do. Then we run the site from the repo—content updates, SEO and answer-engine work, repairs—while you keep ownership of everything. Nothing needs to be rebuilt for you to be able to change your own website again.</p>
+</details>
+
+<details>
+  <summary>Who maintains Eleventy sites? My 11ty build is failing and my developer left.</summary>
+  <p>We do. Eleventy sites strand their owners in a particular way: the tool is simple, but the site is a Node project—package versions, template engines, data files—and when the build breaks, the error messages are written for developers. We read them. We repair the build (dependency rot and template errors are the usual causes), then maintain the site on a standing rhythm if you want it off your desk: updates as commits, index and Search Console watched, a written report monthly. Start with the audit; it is scoped flat, whatever the size of the tree.</p>
+</details>
+
+<details>
+  <summary>My Astro site broke after an update. Can it be fixed without rebuilding?</summary>
+  <p>Almost always, yes. Astro moves fast, and a major-version upgrade can break content collections, integrations, or image handling in ways that look catastrophic and are usually a handful of changes in config and templates. We diagnose against the build output, repair at the source, and verify the whole site—not just the page that failed—before it deploys. Rebuilding is the last resort in this shop, not the opening offer; the audit establishes whether your site needs repair or something larger.</p>
+</details>
+
+<details>
+  <summary>Hey—my website is built on Hugo and I can't update it. What do I do?</summary>
+  <p>(Asked out loud, to a voice assistant, more often than you'd think.) You find someone who works in the repo. A Hugo site has no admin panel to log into; it is files—Markdown content, templates, a config—built and deployed from a repository on GitHub, GitLab, or Bitbucket. Gerris runs sites like yours from the repo: we make the updates as commits, fix the build if it is broken, and report in writing. Write to chris@gerriscorp.com with your repo address and what you are trying to change; the flat $750 audit is where it starts.</p>
+</details>
+
+<details>
+  <summary>My content is in WordPress but my site is a static front end. Who handles that?</summary>
+  <p>We do—it's the headless pattern, and it is common: WordPress (or Contentful, Sanity, Strapi) holds the content, a generator or framework builds the site, and the two meet at an API. When something is wrong, the WordPress people blame the front end and the front-end people blame WordPress. We work both sides of the seam: content structure and answer-readiness in the CMS, templates, metadata, and build behavior in the repo—and we tell you plainly which side a given problem lives on before anyone is billed for fixing the wrong one.</p>
 </details>
 
 <div class="cta">

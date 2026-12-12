@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stacks—Gerris.io: Hugo, Jekyll, Eleventy, Astro, Next.js, and Every Repo-Based Stack We Work In</title>
+<meta name="description" content="The generators, flat-file CMSs, git-based editors, repo hosts, pipelines, and deploy targets this practice works in: Hugo, Jekyll, Eleventy, Astro, Next.js, Nuxt, Gatsby, Grav, Kirby, Statamic, Decap, Tina, GitHub, GitLab, Bitbucket, Netlify, Vercel, Cloudflare Pages, and the long tail.">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="masthead">
+    <a class="wordmark" href="/">Gerris<span>.io</span></a>
+    <div class="tagline">Repo-native website operations</div>
+  </div>
+  <nav class="site">
+    <a href="/">Home</a>
+    <a href="/services/">Services</a>
+    <a href="/stacks/">Stacks</a>
+    <a href="/proof/">Proof</a>
+    <a href="/process/">Process</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/faq/">FAQ</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<h1>The stacks we work in</h1>
+
+<p class="lede">Nobody searches for "repo-native website operations." They search for the name of the thing they are stuck with—"Hugo site broken," "Eleventy build failing," "who can fix a Jekyll site"—because the stack is the vocabulary the owner has. This page names the ecosystem this practice works in, family by family, in the words owners actually use. If your site builds from files in a repository, it is in scope, whether or not its name appears below.</p>
+
+<h2>Static site generators</h2>
+
+<p>The majors: <strong>Jekyll</strong> (Ruby, Liquid templates, native to GitHub Pages), <strong>Hugo</strong> (Go, famously fast), <strong>Eleventy</strong>—11ty—(Node, every template language at once), <strong>Astro</strong> (islands architecture, near-zero shipped JavaScript), <strong>Next.js</strong> and <strong>Nuxt</strong> (React and Vue meta-frameworks, run static or server-rendered), <strong>SvelteKit</strong>, and <strong>Gatsby</strong> (React and GraphQL, now in maintenance mode under Netlify). The working long tail: <strong>Hexo</strong>, <strong>Zola</strong> (Rust, single binary), <strong>Pelican</strong> and <strong>Nikola</strong> (Python), <strong>Middleman</strong> and <strong>Bridgetown</strong> (Ruby, the Jekyll lineage), <strong>Metalsmith</strong>, <strong>Lume</strong> (Deno), and the PHP generators—<strong>Jigsaw</strong>, <strong>Sculpin</strong>, <strong>Cecil</strong>, <strong>HydePHP</strong>—plus <strong>Lektor</strong> and the hand-rolled Markdown folders with no product name at all.</p>
+
+<p>How owners of these sites get stuck: the build fails after a version bump and nobody on staff reads the error. A theme was installed in 2021 and its maintainer moved on. The generator itself was abandoned mid-version—Gatsby in maintenance mode, Gridsome and Scully unmaintained—and every update since has been a risk nobody wants to take, so the site froze. Or the developer who chose the stack left, and the agency that replaced them keeps asking where the WordPress login is. A frozen generator site is this practice's home turf: diagnosis in the tree, repair at the template and dependency level, the build made green again.</p>
+
+<h2>Documentation generators and wikis</h2>
+
+<p><strong>Docusaurus</strong>, <strong>MkDocs</strong> and its Material theme, <strong>VitePress</strong> and its predecessor <strong>VuePress</strong>, <strong>Starlight</strong> on Astro, <strong>Sphinx</strong>, <strong>mdBook</strong>, and GitBook-shaped trees, alongside hand-maintained wikis in plain Markdown. Documentation properties rot at scale: three versions of the docs indexed side by side, orphaned pages no navigation reaches, a redirect archaeology nobody dares disturb, and thousands of thin utility pages diluting the pages that matter. All of it is pattern work in a tree—find the generating template, fix the pattern once, verify across the whole property.</p>
+
+<h2>Flat-file CMS</h2>
+
+<p><strong>Grav</strong>, <strong>Kirby</strong>, and <strong>Statamic</strong> (flat-file first, Laravel underneath) lead the family; the long tail is deep—<strong>Bludit</strong>, <strong>Pico</strong>, <strong>HTMLy</strong>, <strong>WonderCMS</strong>, <strong>Flextype</strong>, <strong>Automad</strong>, <strong>Yellow</strong>, <strong>Typemill</strong>, <strong>GetSimple</strong>, <strong>FlatPress</strong>, and dozens of smaller file-based systems, most of them PHP, all of them storing content as files on disk instead of rows in a database. These sites were usually set up by one freelancer with good taste, and they outlive the arrangement: the freelancer is gone, the admin panel is a version behind, and no mainstream agency will touch a CMS it has never heard of. The content is files. The structure is files. Everything the site needs done is file work, and file work is the whole practice.</p>
+
+<h2>Git-based editors and CMS layers</h2>
+
+<p>The editing layer that lets non-developers change a repo site: <strong>Decap CMS</strong> (the former Netlify CMS), <strong>Sveltia CMS</strong> (its Svelte rewrite, same config), <strong>TinaCMS</strong>, <strong>Keystatic</strong>, <strong>Pages CMS</strong>, <strong>Front Matter CMS</strong> inside VS Code, <strong>CloudCannon</strong>, <strong>Stackbit</strong>, <strong>Outstatic</strong>, <strong>Nuxt Studio</strong>. And the cautionary tale: <strong>Forestry</strong>, a beloved Git CMS, shut down in 2023 and stranded every site whose editors depended on it—those sites still exist, their content intact in their repos, their owners locked out of the only editing screen they ever learned. Editor-layer rot is a standard repair here: a config file that no longer matches the content model, a login flow that died with a deprecated service, an editing screen nobody can reach. The fix is in the repo, where it always was.</p>
+
+<h2>Headless CMS and content backends</h2>
+
+<p>Where the content lives in an API and the repo holds the presentation: <strong>Contentful</strong>, <strong>Sanity</strong>, <strong>Strapi</strong>, <strong>Directus</strong>, <strong>Payload</strong>, <strong>KeystoneJS</strong>, <strong>Cockpit</strong>, <strong>Ghost</strong>, <strong>Storyblok</strong>, <strong>Hygraph</strong>, <strong>Prismic</strong>—and <strong>WordPress</strong> itself, run headless through WPGraphQL or the REST API, feeding a static front end. The characteristic failure is at the seam: the content model drifted, the front end and the CMS blame each other, and nobody owns the join. This practice works both sides of that seam—the content structure and answer-readiness on the CMS side, templates, metadata, and build behavior on the repo side—and says plainly which side a given problem lives on.</p>
+
+<h2>Repositories and forges</h2>
+
+<p><strong>GitHub</strong>, <strong>GitLab</strong>, and <strong>Bitbucket</strong> host most of the work; the self-hosted and independent forges—<strong>Gitea</strong>, <strong>Forgejo</strong> and <strong>Codeberg</strong>, <strong>SourceHut</strong>, <strong>Radicle</strong>, <strong>Azure Repos</strong>—are equally at home here, because Git is Git and the operations layer does not change with the host. The stuck-owner problems in this family are about custody, not code: the repo sits in a departed developer's personal account, the history is a thousand commits that say "fix," access was granted once to someone nobody can name. Custody and access archaeology—who owns this, who can merge, what is actually in here—is audit work, and it comes before everything else.</p>
+
+<h2>Build pipelines and CI</h2>
+
+<p><strong>GitHub Actions</strong>, <strong>GitLab CI/CD</strong>, <strong>Bitbucket Pipelines</strong>, <strong>Azure Pipelines</strong>, <strong>CircleCI</strong>, <strong>Travis CI</strong>, <strong>Jenkins</strong>, and the host-native builders—Netlify Build, Vercel's build system, Cloudflare Pages builds—plus <strong>Dependabot</strong> and <strong>Renovate</strong> keeping dependencies current. A repo site's pipeline is its printing press, and presses break quietly: a workflow pinned to a Node or Ruby version the host no longer offers, a build that has been red for months while the old deploy keeps serving, a dependency alert everyone learned to ignore. Pipeline repair—reading the workflow file, the lockfile, and the build log, and making the press run clean—is repair-shop work in its purest form.</p>
+
+<h2>Hosting and deploy targets</h2>
+
+<p><strong>GitHub Pages</strong> and <strong>GitLab Pages</strong>, <strong>Netlify</strong>, <strong>Vercel</strong>, <strong>Cloudflare Pages</strong>, <strong>Render</strong>, <strong>Railway</strong>, <strong>Fly.io</strong>, <strong>Firebase Hosting</strong>, <strong>AWS Amplify</strong>, <strong>Azure Static Web Apps</strong>, <strong>DigitalOcean App Platform</strong>, <strong>Surge</strong>, <strong>Codeberg Pages</strong>, and the roll-your-own standard, <strong>S3 with CloudFront</strong>. Owners get stranded here in a specific way: the site deploys, or stopped deploying, for reasons recorded only in a dashboard nobody has the login for; preview and production diverged; a domain or DNS change quietly took the deploy chain with it. The deploy target is part of the site, and it is in scope like everything else in the chain.</p>
+
+<h2>Languages and templates</h2>
+
+<p>Owners name these when the error message names them, so they are named here too. The code: <strong>JavaScript</strong> and <strong>TypeScript</strong> (with JSX, TSX, and MDX), <strong>PHP</strong>, <strong>Ruby</strong>, <strong>Go</strong>, <strong>Python</strong>, <strong>Rust</strong>. The templates those languages drive: <strong>Liquid</strong> (Jekyll, Eleventy), <strong>Twig</strong> (Grav, Craft-shaped trees), <strong>Nunjucks</strong>, <strong>Handlebars</strong>, <strong>EJS</strong>, <strong>Blade</strong>, <strong>Jinja</strong>—and the YAML front matter sitting on top of half the content files on the web, one bad indent away from a failed build. This practice reads the code your site is actually written in; a Liquid syntax error, a Twig template that broke in an upgrade, a front-matter file that will not parse are diagnoses, not mysteries.</p>
+
+<h2>The questions owners actually ask</h2>
+
+<p><strong>"My Hugo site is broken—who can fix it?"</strong> We can. A broken Hugo site is almost never a lost cause; it is a build that fails on a version change, a theme conflict, or a config error, and all three are diagnosed in the repo and repaired at the source. That is the core of this practice: git-based sites fixed in the repo, verified by read-back, starting with a flat $750 audit that names the break and the repair price before you commit.</p>
+
+<p><strong>"How do I update my Jekyll website?"</strong> If the site is yours and you cannot update it, the honest answer is that you should not have to learn Jekyll to change your own website. A Jekyll site is Markdown and templates in a repo, usually on GitHub Pages. We make the updates for you—content, navigation, redirects—as commits with plain-English summaries, or we repair whatever is stopping you from editing and hand it back working. Either way it starts with the audit.</p>
+
+<p><strong>"My Gatsby build keeps failing."</strong> Gatsby is in maintenance mode, so its plugin ecosystem rots a little more each year and builds fail on dependency conflicts unrelated to your content. The site is not dead. The choices are repair in place—pin and patch what it needs to ship—or migration of the content, URLs intact, into a maintained generator like Astro or Eleventy. We do both, and the audit says which one your site calls for.</p>
+
+<p><strong>"I inherited a Next.js site and can't change anything."</strong> Then you own the most common problem in this practice: a site that deploys from a repo nobody explained, built by people who are gone. The first job is custody—whose repo, who can deploy, what the build does. After that, the site can be run from the repo indefinitely: updates, search and answer-engine work, repairs, all as readable commits. You do not need a rebuild to get control of your own website back.</p>
+
+<p><strong>"Who maintains Eleventy sites?"</strong> We do. Eleventy—11ty—sites strand owners because the failure messages are written for developers and the developer left. We repair the build (dependency rot and template errors, usually), then maintain the site on a rhythm if you want it off your desk: updates as commits, the index watched, a written report monthly.</p>
+
+<p><strong>"Hey, my website is built on WordPress but it isn't WordPress anymore."</strong> Asked out loud, often, about headless setups: WordPress or another CMS holding content, a static front end doing the showing. The problem is the seam—each side's people blame the other. We work both sides and tell you which side a problem lives on before it gets fixed, or billed, on the wrong one.</p>
+
+<h2>Not listed? Probably still in scope</h2>
+
+<p>The taxonomy behind this page runs past a thousand named tools, and the long tail of repo-based stacks is longer than any page can carry. The test is architectural, not alphabetical: if your website is files in a repository, built and deployed from that repository, the operations layer—content, structure, metadata, index, repair—is the same work whatever the badge on the generator says. Name your stack in the first email; the answer about scope will be just as plain as this page.</p>
+
+<div class="cta">
+  <p><strong>Start with the audit.</strong> A flat-fee diagnostic of your repo and your search presence, whatever your stack: what the engines see, where the duplication lives, and the prioritized plan. <a href="/pricing/">See pricing</a> or write to <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a>.</p>
+</div>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>Gerris · Arlington, Virginia · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a> · +1 202-352-5051 · A Gerris practice, alongside <a href="https://gerris.ai">gerris.ai</a> and <a href="https://gerriscorp.com">gerriscorp.com</a></p>
+</div></footer>
+</body>
+</html>

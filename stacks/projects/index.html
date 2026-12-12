@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Static Site Generators and Frameworks: A Reference Directory</title>
+<meta name="description" content="A reference directory of static site generators and repo-based frameworks—Jekyll, Hugo, Eleventy, Astro, Next.js, Nuxt, Gatsby, Zola, Pelican, and the long tail.">
+<link rel="canonical" href="https://gerris.io/stacks/projects/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gerris.io">
+<meta property="og:title" content="Static Site Generators and Frameworks: A Reference Directory">
+<meta property="og:description" content="A reference directory of static site generators and repo-based frameworks—Jekyll, Hugo, Eleventy, Astro, Next.js, Nuxt, Gatsby, Zola, Pelican, and the long tail.">
+<meta property="og:url" content="https://gerris.io/stacks/projects/">
+<meta property="og:image" content="https://gerris.io/social-card.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerris.io: repo-native website operations. Content and search for Git-based sites.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Static Site Generators and Frameworks: A Reference Directory">
+<meta name="twitter:description" content="A reference directory of static site generators and repo-based frameworks—Jekyll, Hugo, Eleventy, Astro, Next.js, Nuxt, Gatsby, Zola, Pelican, and the long tail.">
+<meta name="twitter:image" content="https://gerris.io/social-card.svg">
+<meta name="theme-color" content="#bc4c00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://gerris.io/stacks/projects/#webpage",
+  "url": "https://gerris.io/stacks/projects/",
+  "name": "Static Site Generators and Frameworks: A Reference Directory",
+  "description": "A reference directory of static site generators and repo-based frameworks—Jekyll, Hugo, Eleventy, Astro, Next.js, Nuxt, Gatsby, Zola, Pelican, and the long tail.",
+  "isPartOf": {
+    "@id": "https://gerris.io/#website"
+  },
+  "about": {
+    "@id": "https://gerris.io/#organization"
+  },
+  "inLanguage": "en"
+}
+</script>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="masthead">
+    <a class="wordmark" href="/">Gerris<span>.io</span></a>
+    <div class="tagline">Repo-native website operations</div>
+  </div>
+  <nav class="site">
+    <a href="/">Home</a>
+    <a href="/services/">Services</a>
+    <a href="/stacks/">Stacks</a>
+    <a href="/proof/">Proof</a>
+    <a href="/process/">Process</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/faq/">FAQ</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<h1>Static site generators and frameworks</h1>
+
+<p class="lede">A static site generator takes the files in a repository—Markdown content, templates, data—and builds the finished website out of them. The frameworks extend the same machinery into server-rendered and hybrid applications. This page is the reference layer under the <a href="/stacks/">stacks overview</a>: each project defined, and linked to its own source.</p>
+
+<p class="small">The reference directory: <a href="/stacks/headless/">Headless CMS</a> · <a href="/stacks/languages/">Languages</a> · <a href="/stacks/repos/">Repos &amp; forges</a> · <a href="/stacks/projects/">Generators &amp; frameworks</a> · <a href="/stacks/platforms/">Hosting platforms</a></p>
+
+<h2>Site generators</h2>
+
+<p><strong><a href="https://jekyllrb.com/">Jekyll</a></strong>—the original blog-aware static site generator, written by GitHub co-founder Tom Preston-Werner in 2008. It is Ruby software, templates in Liquid, content in Markdown, and it is native to GitHub Pages, which builds Jekyll sites without any setup. Jekyll defined the genre's conventions—front matter, layouts, collections—and a vast long tail of blogs, documentation, and small organizational sites still runs on it.</p>
+
+<p><strong><a href="https://gohugo.io/">Hugo</a></strong>—a generator written in Go, created by Steve Francia in 2013 and now led by Bjørn Erik Pedersen, famous for speed: it builds thousands of pages in milliseconds because the whole tool is one compiled binary. Hugo powers large documentation estates and content-heavy sites where build time is a real constraint, and its single-file distribution makes it the generator least dependent on a working language ecosystem.</p>
+
+<p><strong><a href="https://www.11ty.dev/">Eleventy</a></strong>—also written 11ty, a zero-config generator created by Zach Leatherman in 2017. It runs on Node.js and accepts nearly every template language at once—Liquid, Nunjucks, Markdown, and more—which makes it the natural landing place for sites migrating away from older generators. Eleventy is deliberately unopinionated: it builds what the files say and ships no client-side framework of its own.</p>
+
+<p><strong><a href="https://astro.build/">Astro</a></strong>—a framework from the Astro Technology Company, built by the team behind Snowpack and released in 2021, organized around islands architecture: pages ship as plain HTML with near-zero JavaScript, and interactive components hydrate only where they are placed. It has become the default recommendation for content sites that outgrew their first generator, and it absorbs content from Markdown, MDX, and headless backends alike.</p>
+
+<p><strong><a href="https://www.gatsbyjs.com/">Gatsby</a></strong>—a React-based generator created by Kyle Mathews in 2015, built around a GraphQL data layer that unifies content from files, APIs, and CMSs into one queryable graph. Gatsby Inc. was acquired by Netlify in 2023 and the framework is now in maintenance mode; a large installed base of Gatsby sites remains in production, aging on an ecosystem that is no longer moving.</p>
+
+<p><strong><a href="https://hexo.io/">Hexo</a></strong>—a blog-focused generator written in Node.js, created by Tommy Chen in 2012. It is fast, plugin-driven, and especially popular in the Chinese developer community, where a large share of personal technical blogs run on it. A Hexo site is recognizable by its theme-driven structure and its Markdown workflow.</p>
+
+<p><strong><a href="https://www.getzola.org/">Zola</a></strong>—a generator written in Rust by Vincent Prouillet and distributed, like Hugo, as a single binary with no dependencies. It uses the Tera template language and integrates its own Sass compilation and search indexing. Zola appeals to owners and developers who want Hugo's deployment simplicity with a smaller, more opinionated feature set.</p>
+
+<p><strong><a href="https://getpelican.com/">Pelican</a></strong>—a Python generator begun by Alexis Métaireau in 2010, named as an anagram of "calepin," the French word for a notebook. It writes content in Markdown or reStructuredText, templates in Jinja, and is a fixture of the Python community's blogs and project sites—sites usually maintained by the same person who wrote them, in the language they already use.</p>
+
+<p><strong><a href="https://middlemanapp.com/">Middleman</a></strong>—a Ruby site builder by Thomas Reynolds, from the Rails era, which applies Rails conventions and tooling to static output. It was the professional's choice for marketing sites in the early 2010s and persists in agencies and consultancies whose stacks grew up around Ruby; its sites tend to be well-built and increasingly surrounded by a retired ecosystem.</p>
+
+<p><strong><a href="https://www.bridgetownrb.com/">Bridgetown</a></strong>—a modern generator in the Jekyll lineage, created by Jared White as a fork when Jekyll's development slowed. It is Ruby, progressively enhanced with modern tooling, and positioned explicitly as the continuation of the Jekyll idea for people who want that model on a maintained codebase.</p>
+
+<p><strong><a href="https://metalsmith.io/">Metalsmith</a></strong>—a pluggable Node.js site pipeline originating at the Segment company: instead of a fixed generator, every step of the build is a plugin transforming files, so the tool is assembled to the site rather than the other way around. Metalsmith underlies a quiet population of bespoke sites whose builds only their authors fully understand.</p>
+
+<p><strong><a href="https://lume.land/">Lume</a></strong>—a generator for the Deno runtime, created by Óscar Otero in Spain. It takes Eleventy's multi-template philosophy into the Deno ecosystem, with a plugin architecture and no npm dependency tree. Lume sites are recent, developer-maintained, and built by people who chose their runtime deliberately.</p>
+
+<h2>Meta-frameworks</h2>
+
+<p><strong><a href="https://nextjs.org/">Next.js</a></strong>—Vercel's React meta-framework, the most widely used system in this directory. It renders pages statically, on the server, or incrementally in any mixture, which means a Next.js property can be anything from a pure static site to a full application. Its size in the market is the point for owners: a Next.js site is never exotic, and its problems are the industry's standard problems.</p>
+
+<p><strong><a href="https://nuxt.com/">Nuxt</a></strong>—the Vue ecosystem's meta-framework, created by the French company NuxtLabs (acquired by Vercel in 2025). It gives Vue applications the same rendering spectrum as Next.js gives React—static generation through full server rendering—and is the default choice wherever the front-end team is a Vue team.</p>
+
+<p><strong><a href="https://svelte.dev/">SvelteKit</a></strong>—the application framework for Svelte, Rich Harris's compiler-first interface library, now maintained under Vercel. Svelte compiles components into small, direct JavaScript at build time rather than shipping a framework runtime, and SvelteKit adds routing, rendering modes, and deployment adapters. Its sites are typically fast, modern, and maintained by developers who chose performance on purpose.</p>
+
+<h2>Documentation generators</h2>
+
+<p><strong><a href="https://docusaurus.io/">Docusaurus</a></strong>—Meta's React-based documentation generator, the standard tool for open-source project documentation. It versions docs alongside releases, translates them, and searches them; its sites are recognizable across thousands of projects. A Docusaurus estate's characteristic problem is scale: versioned copies of everything, indexed side by side.</p>
+
+<p><strong><a href="https://www.mkdocs.org/">MkDocs</a></strong>—a Python documentation generator by Tom Christie, which builds a site from Markdown files and a single configuration file. Paired with the Material theme by Martin Donath, it is the other standard of the documentation world—heavily used in engineering organizations whose writing already lives in Markdown next to the code.</p>
+
+<p><strong><a href="https://vitepress.dev/">VitePress</a></strong>—the Vue team's documentation generator, built on Vite and Vue and maintained under Evan You's direction as the successor to VuePress. It is the default for Vue-ecosystem documentation and a growing share of everyone else's, chosen for build speed and a clean default presentation.</p>
+
+<p><strong><a href="https://starlight.astro.build/">Starlight</a></strong>—Astro's documentation framework, built by the Astro team with Chris Swithinbank leading. It applies Astro's near-zero-JavaScript model to documentation, with search, navigation, and internationalization built in. Starlight is the newest of the documentation standards and the one most often chosen for a documentation migration today.</p>
+
+<div class="cta">
+  <p><strong>Start with the audit.</strong> A flat-fee diagnostic of your repo and your search presence, whatever your stack: what the engines see, where the duplication lives, and the prioritized plan. <a href="/pricing/">See pricing</a> or write to <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a>.</p>
+</div>
+
+<p class="small"><strong>Suggested next:</strong> <a href="/stacks/platforms/">Hosting and deploy platforms</a>—where the site these projects build actually gets published, and what each platform's custody looks like.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>Gerris · Arlington, Virginia · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a> · +1 202-352-5051 · A Gerris practice, alongside <a href="https://gerris.ai">gerris.ai</a> and <a href="https://gerriscorp.com">gerriscorp.com</a></p>
+</div></footer>
+</body>
+</html>

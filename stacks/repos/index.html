@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Version Control Systems and Code Hosts: A Reference Directory</title>
+<meta name="description" content="A reference directory of version control systems and the hosts that hold the repositories—Git, GitHub, GitLab, Bitbucket, Codeberg, SourceHut, Mercurial, and Fossil.">
+<link rel="canonical" href="https://gerris.io/stacks/repos/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gerris.io">
+<meta property="og:title" content="Version Control Systems and Code Hosts: A Reference Directory">
+<meta property="og:description" content="A reference directory of version control systems and the hosts that hold the repositories—Git, GitHub, GitLab, Bitbucket, Codeberg, SourceHut, Mercurial, and Fossil.">
+<meta property="og:url" content="https://gerris.io/stacks/repos/">
+<meta property="og:image" content="https://gerris.io/social-card.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerris.io: repo-native website operations. Content and search for Git-based sites.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Version Control Systems and Code Hosts: A Reference Directory">
+<meta name="twitter:description" content="A reference directory of version control systems and the hosts that hold the repositories—Git, GitHub, GitLab, Bitbucket, Codeberg, SourceHut, Mercurial, and Fossil.">
+<meta name="twitter:image" content="https://gerris.io/social-card.svg">
+<meta name="theme-color" content="#bc4c00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://gerris.io/stacks/repos/#webpage",
+  "url": "https://gerris.io/stacks/repos/",
+  "name": "Version Control Systems and Code Hosts: A Reference Directory",
+  "description": "A reference directory of version control systems and the hosts that hold the repositories—Git, GitHub, GitLab, Bitbucket, Codeberg, SourceHut, Mercurial, and Fossil.",
+  "isPartOf": {
+    "@id": "https://gerris.io/#website"
+  },
+  "about": {
+    "@id": "https://gerris.io/#organization"
+  },
+  "inLanguage": "en"
+}
+</script>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="masthead">
+    <a class="wordmark" href="/">Gerris<span>.io</span></a>
+    <div class="tagline">Repo-native website operations</div>
+  </div>
+  <nav class="site">
+    <a href="/">Home</a>
+    <a href="/services/">Services</a>
+    <a href="/stacks/">Stacks</a>
+    <a href="/proof/">Proof</a>
+    <a href="/process/">Process</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/faq/">FAQ</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<h1>Version control and the hosts that hold the code</h1>
+
+<p class="lede">A repo-based website lives in a repository: a version-controlled folder whose history is the site's memory. The owner's problem in this family is rarely the software—it is custody. Whose account holds the repo, who can merge, who can deploy. This page is the reference layer under the <a href="/stacks/">stacks overview</a>: the systems and the hosts, defined and linked.</p>
+
+<p class="small">The reference directory: <a href="/stacks/headless/">Headless CMS</a> · <a href="/stacks/languages/">Languages</a> · <a href="/stacks/repos/">Repos &amp; forges</a> · <a href="/stacks/projects/">Generators &amp; frameworks</a> · <a href="/stacks/platforms/">Hosting platforms</a></p>
+
+<h2>The version control systems</h2>
+
+<p><strong><a href="https://git-scm.com/">Git</a></strong>—the distributed version control system written by Linus Torvalds in 2005, after the Linux kernel project lost its free license to the proprietary BitKeeper, and now maintained by the Git project under Junio Hamano. Every commit is a snapshot, every clone is a full copy of the history, and work happens on branches that merge. Git is the substrate under nearly every entry in this directory: a repo-based website is, in practice, a Git repository.</p>
+
+<p><strong><a href="https://www.mercurial-scm.org/">Mercurial</a></strong>—Git's oldest surviving peer, created by Matt Mackall in the same spring of 2005 for the same kernel problem. It is distributed like Git, written mostly in Python with Rust components, and was long favored for a cleaner command design. It survives in large engineering organizations—Meta's internal tooling descends from it—and in the corners of the open-source world that never moved.</p>
+
+<p><strong><a href="https://subversion.apache.org/">Subversion</a></strong>—the Apache project's centralized version control system, begun at CollabNet in 2000 as CVS's successor. One central repository holds the history and everyone checks out a working copy. It is legacy for new work but still load-bearing in enterprises, and it remains the system underneath WordPress.org's plugin and theme directories—so a long tail of the WordPress world still commits in SVN.</p>
+
+<p><strong><a href="https://fossil-scm.org/">Fossil</a></strong>—a distributed version control system by D. Richard Hipp, the author of SQLite, and the system SQLite itself is developed in. Uniquely, the single Fossil binary bundles version control with a wiki, a ticket tracker, and a forum, all stored in the repository. It is a small, coherent world: everything about a project in one self-contained file.</p>
+
+<p><strong><a href="https://pijul.org/">Pijul</a></strong> and <strong><a href="https://darcs.net/">Darcs</a></strong>—the patch-theory line of version control. Darcs, created by physicist David Roundy in 2003, treats history as a set of patches whose order can be rearranged mathematically; Pijul, written in Rust, is its principled successor, built to make merges provably correct rather than heuristic. Both are niche, and both exist because their authors considered Git's merge model a compromise worth refusing.</p>
+
+<h2>The hosts and forges</h2>
+
+<p><strong><a href="https://github.com/">GitHub</a></strong>—the largest code host in the world, founded in San Francisco in 2008 and owned by Microsoft since 2018. It hosts the repository and surrounds it with the working machinery of modern sites: pull requests, GitHub Actions for builds, GitHub Pages for hosting, and Copilot. For most repo-based websites, GitHub is where custody lives—which is why the first question about any such site is whether the repo sits in the owner's organization or in a departed developer's personal account.</p>
+
+<p><strong><a href="https://about.gitlab.com/">GitLab</a></strong>—an open-core DevSecOps platform from GitLab Inc., founded by Dmitriy Zaporozhets and Sytse Sijbrandij. It can be used as a hosted service or installed on your own servers, and it integrates the full pipeline—hosting, CI/CD runners, and GitLab Pages—in one application. It is the standard alternative for organizations that want GitHub's shape without GitHub's custody.</p>
+
+<p><strong><a href="https://bitbucket.org/">Bitbucket</a></strong>—Atlassian's Git hosting service, acquired in 2010 and built to sit natively beside Jira and Confluence. Its CI system, Bitbucket Pipelines, runs builds from a file in the repo. Bitbucket sites cluster in companies whose project management already lives in Atlassian's tools; it once also hosted Mercurial, and its 2020 shutdown of Mercurial support stranded a generation of repositories.</p>
+
+<p><strong><a href="https://azure.microsoft.com/en-us/products/devops/repos">Azure Repos</a></strong>—Microsoft's Git hosting inside Azure DevOps, the enterprise suite that also carries Boards, Pipelines, and Artifacts. It additionally hosts TFVC, Microsoft's older centralized system, in maintenance. Azure Repos estates are usually corporate: the repo exists because the company's whole engineering process was already inside Azure DevOps.</p>
+
+<p><strong><a href="https://codeberg.org/">Codeberg</a></strong>—a free, nonprofit code forge run by Codeberg e.V., a Berlin association, and powered by the Forgejo software. It hosts open-source projects at no charge as a matter of mission, and it is the most prominent address in the movement of projects leaving commercial hosts for community infrastructure.</p>
+
+<p><strong><a href="https://sourcehut.org/">SourceHut</a></strong>—a minimalist forge built by Drew DeVault, offering Git and Mercurial hosting, mailing-list-driven collaboration, and CI, with a deliberate no-JavaScript ethos and a paid-account model. It is the hacker's forge: everything works from email and plain web pages, and nothing about it resembles GitHub on purpose.</p>
+
+<p><strong><a href="https://about.gitea.com/">Gitea</a></strong>—a lightweight, self-hosted Git service written in Go and distributed as a single binary, forked from the earlier Gogs project and maintained by its community. It gives a small team or an individual a private GitHub-shaped forge on a cheap server in minutes, and a long tail of private website repositories lives on personal Gitea installs.</p>
+
+<p><strong><a href="https://forgejo.org/">Forgejo</a></strong>—a community fork of Gitea created in 2022, when Gitea's stewardship passed to a company and part of the community chose to keep the project under nonprofit governance. Forgejo is the software that runs Codeberg, and it is developed in the open by the community that uses it—a forge whose own custody is the argument for it.</p>
+
+<p><strong><a href="https://radicle.xyz/">Radicle</a></strong>—a peer-to-peer code collaboration network built on Git, written in Rust. Repositories are replicated between users' machines and identified cryptographically, with no central server to hold or lose them. It is the sovereign end of the spectrum: custody problems disappear because custody is never surrendered, at the price of an ecosystem still being built.</p>
+
+<div class="cta">
+  <p><strong>Start with the audit.</strong> A flat-fee diagnostic of your repo and your search presence, whatever your stack: what the engines see, where the duplication lives, and the prioritized plan. <a href="/pricing/">See pricing</a> or write to <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a>.</p>
+</div>
+
+<p class="small"><strong>Suggested next:</strong> <a href="/stacks/languages/">The languages behind repo-based websites</a>—what the code inside the repository is written in, and what each language means for the site's upkeep.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>Gerris · Arlington, Virginia · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a> · +1 202-352-5051 · A Gerris practice, alongside <a href="https://gerris.ai">gerris.ai</a> and <a href="https://gerriscorp.com">gerriscorp.com</a></p>
+</div></footer>
+</body>
+</html>

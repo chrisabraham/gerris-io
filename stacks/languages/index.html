@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programming Languages Behind Repo-Based Websites, Explained</title>
+<meta name="description" content="A reference directory of the languages behind repo-based websites—JavaScript, TypeScript, PHP, Ruby, Go, Python, Rust—and what each means for a site's upkeep.">
+<link rel="canonical" href="https://gerris.io/stacks/languages/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gerris.io">
+<meta property="og:title" content="Programming Languages Behind Repo-Based Websites, Explained">
+<meta property="og:description" content="A reference directory of the languages behind repo-based websites—JavaScript, TypeScript, PHP, Ruby, Go, Python, Rust—and what each means for a site's upkeep.">
+<meta property="og:url" content="https://gerris.io/stacks/languages/">
+<meta property="og:image" content="https://gerris.io/social-card.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerris.io: repo-native website operations. Content and search for Git-based sites.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Programming Languages Behind Repo-Based Websites, Explained">
+<meta name="twitter:description" content="A reference directory of the languages behind repo-based websites—JavaScript, TypeScript, PHP, Ruby, Go, Python, Rust—and what each means for a site's upkeep.">
+<meta name="twitter:image" content="https://gerris.io/social-card.svg">
+<meta name="theme-color" content="#bc4c00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://gerris.io/stacks/languages/#webpage",
+  "url": "https://gerris.io/stacks/languages/",
+  "name": "Programming Languages Behind Repo-Based Websites, Explained",
+  "description": "A reference directory of the languages behind repo-based websites—JavaScript, TypeScript, PHP, Ruby, Go, Python, Rust—and what each means for a site's upkeep.",
+  "isPartOf": {
+    "@id": "https://gerris.io/#website"
+  },
+  "about": {
+    "@id": "https://gerris.io/#organization"
+  },
+  "inLanguage": "en"
+}
+</script>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="masthead">
+    <a class="wordmark" href="/">Gerris<span>.io</span></a>
+    <div class="tagline">Repo-native website operations</div>
+  </div>
+  <nav class="site">
+    <a href="/">Home</a>
+    <a href="/services/">Services</a>
+    <a href="/stacks/">Stacks</a>
+    <a href="/proof/">Proof</a>
+    <a href="/process/">Process</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/faq/">FAQ</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<h1>The languages behind repo-based websites</h1>
+
+<p class="lede">An owner usually learns his site's language from an error message. The language decides what kind of site it is, what its build depends on, and what its upkeep feels like. This page is the reference layer under the <a href="/stacks/">stacks overview</a>: each language defined, with what it implies for the site written in it.</p>
+
+<p class="small">The reference directory: <a href="/stacks/headless/">Headless CMS</a> · <a href="/stacks/languages/">Languages</a> · <a href="/stacks/repos/">Repos &amp; forges</a> · <a href="/stacks/projects/">Generators &amp; frameworks</a> · <a href="/stacks/platforms/">Hosting platforms</a></p>
+
+<h2>The working languages</h2>
+
+<p><strong><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">JavaScript</a></strong>—the browser's native language, created at Netscape in 1995 and standardized as ECMAScript. Through Node.js it also became the build and server language of the largest generator family: Eleventy, Astro, Next.js, Gatsby, and most of the modern toolchain are JavaScript. A JavaScript site implies npm, a package.json, and a node_modules folder of dependencies—which means its upkeep is largely dependency upkeep, and its builds age at the speed of that ecosystem.</p>
+
+<p><strong><a href="https://www.typescriptlang.org/">TypeScript</a></strong>—Microsoft's typed superset of JavaScript, released in 2012 under Anders Hejlsberg's team. It compiles to ordinary JavaScript and has become the default dialect of modern repositories: Astro, Next.js, Payload, and most new frameworks are written in it. A TypeScript site implies a compile step in the build, and type errors—failures that are really the code describing itself wrong—are a standard class of broken build.</p>
+
+<p><strong><a href="https://www.php.net/">PHP</a></strong>—the server language created by Rasmus Lerdorf in the mid-1990s, still running most of the web's database-driven sites: WordPress, Drupal, and Laravel, plus the flat-file family—Grav, Kirby, Statamic—and generators like Jigsaw. A PHP site implies a server whose PHP version matters: the jump from PHP 7 to PHP 8 broke older code across the web, and a site pinned to an old version is a site whose hosting has an expiration date.</p>
+
+<p><strong><a href="https://www.ruby-lang.org/">Ruby</a></strong>—the language designed by Yukihiro Matsumoto in Japan in 1995, famous through Ruby on Rails and, for repo sites, through Jekyll, Middleman, and Bridgetown. A Ruby site implies gems, a Gemfile, and Bundler; older Jekyll sites frequently pin older Rubies, so the first repair is often persuading a modern machine and an old site to agree on a version.</p>
+
+<p><strong><a href="https://go.dev/">Go</a></strong>—Google's compiled language, released in 2009 by Robert Griesemer, Rob Pike, and Ken Thompson. Its web significance is the single-binary tool: Hugo and the Caddy server are Go programs distributed as one file with no runtime to install. A Go-based stack implies almost no language upkeep at all—the binary is the toolchain, and it either runs or the config is wrong.</p>
+
+<p><strong><a href="https://www.python.org/">Python</a></strong>—the general-purpose language created by Guido van Rossum in the Netherlands in 1991. In the repo world it drives the Pelican and Nikola generators, the MkDocs documentation system, and the Django and Flask frameworks. A Python site implies virtual environments and pip; its characteristic failure is version drift, where the site builds on the maintainer's Python and not on anyone else's.</p>
+
+<p><strong><a href="https://www.rust-lang.org/">Rust</a></strong>—the systems language begun at Mozilla and now governed by the Rust Foundation, known for performance with memory safety. Its web role is tooling: the Zola generator is a single Rust binary, and a growing share of the JavaScript toolchain is being rewritten in it. A Rust-based tool implies a compiled artifact—fast, self-contained, and indifferent to what else is installed.</p>
+
+<h2>Compile-to-JavaScript languages</h2>
+
+<p><strong><a href="https://coffeescript.org/">CoffeeScript</a></strong>—Jeremy Ashkenas's Ruby-flavored dialect of 2009, which pioneered syntax that JavaScript itself later adopted. It is legacy now: it survives inside older site toolchains and asset pipelines, where it strands owners because the compiled output is JavaScript nobody wrote and the source is a language few current developers read.</p>
+
+<p><strong><a href="https://elm-lang.org/">Elm</a></strong>—Evan Czaplicki's purely functional language of 2012, which compiles to JavaScript and is famous for producing no runtime exceptions. Elm front ends are small, stable, and rare; an Elm site implies a tiny hiring pool and code that almost never breaks for the usual reasons.</p>
+
+<p><strong><a href="https://rescript-lang.org/">ReScript</a></strong>—the successor to ReasonML and BuckleScript, an OCaml-family language that compiles to unusually clean, readable JavaScript. It is used by teams who want a sound type system without TypeScript's compromises; a ReScript codebase implies a deliberate, developer-driven shop and a specialized maintainer.</p>
+
+<p><strong><a href="https://www.purescript.org/">PureScript</a></strong>—a Haskell-family language, created by Phil Freeman, that compiles to JavaScript and brings Haskell's type system with it. It occupies the same niche as Elm—small, rigorous front ends—and implies the same maintenance profile: excellent code, few candidates to maintain it.</p>
+
+<p><strong><a href="https://clojurescript.org/">ClojureScript</a></strong>—Clojure, Rich Hickey's Lisp for the Java platform, compiled to JavaScript instead. It powers a loyal minority of web applications through frameworks like Reagent and re-frame. A ClojureScript site implies JVM tooling underneath a JavaScript surface—two ecosystems to understand before anything can be fixed.</p>
+
+<p><strong><a href="https://dart.dev/">Dart</a></strong>—Google's language of 2011, built for the Flutter interface toolkit and able to compile to JavaScript or run natively. On the web it appears in Flutter Web applications and a few generators. A Dart site implies a Google-ecosystem bet: well-tooled, and outside the mainstream of repo-based sites.</p>
+
+<div class="cta">
+  <p><strong>Start with the audit.</strong> A flat-fee diagnostic of your repo and your search presence, whatever your stack: what the engines see, where the duplication lives, and the prioritized plan. <a href="/pricing/">See pricing</a> or write to <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a>.</p>
+</div>
+
+<p class="small"><strong>Suggested next:</strong> <a href="/stacks/headless/">Headless CMS and API content backends</a>—where the content lives when it is not in the repository, and how it reaches the site.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>Gerris · Arlington, Virginia · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a> · +1 202-352-5051 · A Gerris practice, alongside <a href="https://gerris.ai">gerris.ai</a> and <a href="https://gerriscorp.com">gerriscorp.com</a></p>
+</div></footer>
+</body>
+</html>

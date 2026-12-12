@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hosting and Deploy Platforms for Repo Sites, A Reference List</title>
+<meta name="description" content="A reference directory of the hosting and deploy platforms that publish repo-based websites—GitHub Pages, Netlify, Vercel, Cloudflare Pages, Render, and their peers.">
+<link rel="canonical" href="https://gerris.io/stacks/platforms/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gerris.io">
+<meta property="og:title" content="Hosting and Deploy Platforms for Repo Sites, A Reference List">
+<meta property="og:description" content="A reference directory of the hosting and deploy platforms that publish repo-based websites—GitHub Pages, Netlify, Vercel, Cloudflare Pages, Render, and their peers.">
+<meta property="og:url" content="https://gerris.io/stacks/platforms/">
+<meta property="og:image" content="https://gerris.io/social-card.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerris.io: repo-native website operations. Content and search for Git-based sites.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hosting and Deploy Platforms for Repo Sites, A Reference List">
+<meta name="twitter:description" content="A reference directory of the hosting and deploy platforms that publish repo-based websites—GitHub Pages, Netlify, Vercel, Cloudflare Pages, Render, and their peers.">
+<meta name="twitter:image" content="https://gerris.io/social-card.svg">
+<meta name="theme-color" content="#bc4c00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://gerris.io/stacks/platforms/#webpage",
+  "url": "https://gerris.io/stacks/platforms/",
+  "name": "Hosting and Deploy Platforms for Repo Sites, A Reference List",
+  "description": "A reference directory of the hosting and deploy platforms that publish repo-based websites—GitHub Pages, Netlify, Vercel, Cloudflare Pages, Render, and their peers.",
+  "isPartOf": {
+    "@id": "https://gerris.io/#website"
+  },
+  "about": {
+    "@id": "https://gerris.io/#organization"
+  },
+  "inLanguage": "en"
+}
+</script>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="masthead">
+    <a class="wordmark" href="/">Gerris<span>.io</span></a>
+    <div class="tagline">Repo-native website operations</div>
+  </div>
+  <nav class="site">
+    <a href="/">Home</a>
+    <a href="/services/">Services</a>
+    <a href="/stacks/">Stacks</a>
+    <a href="/proof/">Proof</a>
+    <a href="/process/">Process</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/faq/">FAQ</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<h1>Hosting and deploy platforms</h1>
+
+<p class="lede">The platform is where the repository becomes a website: it watches the repo, runs the build, and serves the result. Each platform keeps its own dashboard, its own build settings, and its own copy of the deploy keys—so the platform is part of the site's custody, not a commodity under it. This page is the reference layer under the <a href="/stacks/">stacks overview</a>: each platform defined, and linked to its own source.</p>
+
+<p class="small">The reference directory: <a href="/stacks/headless/">Headless CMS</a> · <a href="/stacks/languages/">Languages</a> · <a href="/stacks/repos/">Repos &amp; forges</a> · <a href="/stacks/projects/">Generators &amp; frameworks</a> · <a href="/stacks/platforms/">Hosting platforms</a></p>
+
+<h2>Static hosting from a repository</h2>
+
+<p><strong><a href="https://pages.github.com/">GitHub Pages</a></strong>—GitHub's free static hosting, served directly from a repository since 2008. It builds Jekyll sites natively and any other generator through GitHub Actions, and it is the default home of open-source project sites, documentation, and personal sites across the industry. A GitHub Pages site's settings live in the repo's own settings panel, which makes its custody the clearest of any platform here: whoever holds the repo holds the site.</p>
+
+<p><strong><a href="https://docs.gitlab.com/ee/user/project/pages/">GitLab Pages</a></strong>—GitLab's equivalent, in which any generator at all can publish, provided the project's CI configuration builds it. Because the build recipe lives in a file inside the repository rather than in dashboard settings, a GitLab Pages site carries its deployment instructions with it—the most portable arrangement in this family.</p>
+
+<p><strong><a href="https://www.netlify.com/">Netlify</a></strong>—the platform that named the Jamstack, founded by Christian Bach and Mathias Biilmann and run from San Francisco. It connects to a Git repository, builds on every push, and surrounds the static output with forms, functions, and edge processing. Netlify defined the modern git-connected workflow that the rest of this page imitates, and it remains a default host for generator-based sites.</p>
+
+<p><strong><a href="https://vercel.com/">Vercel</a></strong>—the company of Guillermo Rauch, maker of Next.js, offering git-connected deployment on a global edge network. It is the native home of Next.js and a general host for frameworks of every kind, with preview deployments for every pull request as its signature feature. A Vercel estate's settings live in the Vercel dashboard and the project's configuration, in the account that created them.</p>
+
+<p><strong><a href="https://pages.cloudflare.com/">Cloudflare Pages</a></strong>—static and full-stack hosting from Cloudflare, the American network company whose proxy sits in front of a large share of the web. Pages connects to GitHub or GitLab, builds on push, and serves from Cloudflare's edge, with the Workers platform underneath for dynamic behavior. It is frequently the platform a site ends up on when its DNS already lives at Cloudflare.</p>
+
+<p><strong><a href="https://firebase.google.com/products/hosting">Firebase Hosting</a></strong>—Google's static hosting, part of the Firebase platform Google acquired in 2014. It serves static sites over a global CDN with a command-line deploy rather than a git connection in its classic form, and it is usually found where the rest of the product—authentication, database, functions—already lives in Firebase.</p>
+
+<p><strong><a href="https://aws.amazon.com/amplify/">AWS Amplify Hosting</a></strong>—Amazon's git-connected hosting service, which builds repositories and serves them on CloudFront. It is the AWS-native way to publish a repo-based site, chosen most often by organizations already standardized on AWS, whose accounts and permissions then govern the site like any other piece of their infrastructure.</p>
+
+<p><strong><a href="https://azure.microsoft.com/en-us/products/app-service/static">Azure Static Web Apps</a></strong>—Microsoft's Jamstack hosting service, which deploys from GitHub through Actions and pairs static front ends with Azure Functions APIs. It is the Microsoft-ecosystem counterpart to Amplify, and it appears wherever an organization's identity, billing, and compliance already run through Azure.</p>
+
+<p><strong><a href="https://surge.sh/">Surge</a></strong>—one-command static publishing from the command line: type a command in a folder of built files and the site is on the web. Surge has no dashboard culture and almost no ceremony, which made it a favorite of front-end developers for prototypes and small sites—and means a Surge site's existence may be recorded nowhere but a developer's memory.</p>
+
+<h2>App platforms and the substrate</h2>
+
+<p><strong><a href="https://render.com/">Render</a></strong>—a San Francisco platform founded by Anurag Goel, offering static sites and running services from Git in one place. Render is part of the generation that rebuilt Heroku's promise with modern pricing and infrastructure, and it hosts the dynamic half of many repo estates alongside the static half.</p>
+
+<p><strong><a href="https://railway.com/">Railway</a></strong>—an American git-push app platform that deploys backends, databases, and sites from a repository with minimal configuration. It is used heavily for the services behind sites—APIs, workers, and small applications—rather than for static publishing itself.</p>
+
+<p><strong><a href="https://fly.io/">Fly.io</a></strong>—a Chicago platform that runs applications as lightweight virtual machines in data centers near their users, deployed from the command line and a configuration file in the repo. Fly hosts the genuinely dynamic parts of an estate: anything that must compute on request rather than serve files.</p>
+
+<p><strong><a href="https://www.digitalocean.com/products/app-platform">DigitalOcean App Platform</a></strong>—the git-connected platform of DigitalOcean, the developer-focused cloud provider. It builds and runs static sites and services from a repository under one specification, and it is the common choice for estates that want a platform's convenience inside a simpler, flatter cloud bill.</p>
+
+<p><strong><a href="https://www.heroku.com/">Heroku</a></strong>—the original git-push platform, founded in 2007 and owned by Salesforce since 2010: push to a Git remote and the application runs. Heroku created the workflow every platform on this page descends from. Its free tier ended in 2022 and the platform has been in slow decline since, leaving a long tail of older applications still running on the machinery that taught the industry how deployment should feel.</p>
+
+<p><strong><a href="https://aws.amazon.com/s3/">Amazon S3 with CloudFront</a></strong>—the roll-your-own static host: built files placed in an S3 storage bucket and served through Amazon's CloudFront content delivery network. There is no dashboard for the site as such—only buckets, distributions, and permissions inside AWS. Half the platforms in this directory are, underneath, a managed version of this arrangement; the estates that run it directly are usually the ones with an infrastructure team of their own.</p>
+
+<div class="cta">
+  <p><strong>Start with the audit.</strong> A flat-fee diagnostic of your repo and your search presence, whatever your stack: what the engines see, where the duplication lives, and the prioritized plan. <a href="/pricing/">See pricing</a> or write to <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a>.</p>
+</div>
+
+<p class="small"><strong>Suggested next:</strong> <a href="/stacks/repos/">Version control and the hosts that hold the code</a>—where the repository these platforms publish from actually lives, and whose account holds it.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>Gerris · Arlington, Virginia · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a> · +1 202-352-5051 · A Gerris practice, alongside <a href="https://gerris.ai">gerris.ai</a> and <a href="https://gerriscorp.com">gerriscorp.com</a></p>
+</div></footer>
+</body>
+</html>

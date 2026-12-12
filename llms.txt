@@ -20,6 +20,8 @@ Generators: Jekyll, Hugo, Eleventy (11ty), Astro, Next.js, Nuxt, SvelteKit, Gats
 - [Process](https://gerris.io/process/): Read, branch, commit, verify.
 - [Pricing](https://gerris.io/pricing/): Audit $750 flat; one-problem repair $500 flat; whole-site repair $750 flat; holistic revisions on inquiry; stewardship from $500/mo. No refunds; fees are earned by the work.
 - [FAQ](https://gerris.io/faq/): For owners of Hugo, Jekyll, Eleventy, Next.js, Astro, and Gatsby sites—including broken builds, failing deploys, and inherited sites—plus documentation properties.
+- [Blog](https://gerris.io/blog/): Notes from the repair shop for git-based websites—stuck JavaScript sites, broken builds and pipelines, programmatic duplication, and the stewardship that keeps a repo site running.
+- [Stuck With a JavaScript Site](https://gerris.io/blog/stuck-with-a-javascript-site/): The first note—how owners get sold a JavaScript site and end up stuck with it, and the repair and stewardship the practice does about it.
 
 Full text of every page, word for word: [llms-full.txt](https://gerris.io/llms-full.txt)
 

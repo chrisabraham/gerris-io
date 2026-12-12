@@ -239,10 +239,17 @@ Every page on this site, on one page, for people. The machine version is sitemap
 Home —Your website lives in a repository. We run it from there. 
 Services —AEO/AIO content management, duplication repair, holistic revisions, deployment repair, stewardship. 
 Stacks —The ecosystem the practice works in, family by family. 
+Headless CMS —The reference directory of headless CMS and API-first content backends. 
+Languages —The reference directory of the languages behind repo-based websites. 
+Repos & Forges —The reference directory of version control systems and code hosts. 
+Generators & Frameworks —The reference directory of static site generators and meta-frameworks. 
+Hosting Platforms —The reference directory of hosting and deploy platforms for repo sites. 
 Proof —Fleet exhibits—the verified revisions, the rescue, the standing commit record. 
 Process —Read, branch, commit, verify. 
 Pricing —The $750 audit, flat repairs, stewardship from $500/mo. 
 FAQ —Questions from owners of Git-based websites, answered in their words. 
+Blog —Notes from the repair shop for git-based websites. 
+Stuck With a JavaScript Site —How owners end up stuck with a JavaScript site, and what the repair shop does about it. 
 Start with the audit. A flat $750 diagnostic of your repo and your search presence, with the plan in writing. Pricing · chris@gerriscorp.com 
 Suggested next: Home —the front door—who Gerris is, who Chris Abraham is, and what this practice does.
 
@@ -402,3 +409,42 @@ Heroku—the original git-push platform, founded in 2007 and owned by Salesforce
 Amazon S3 with CloudFront—the roll-your-own static host: built files placed in an S3 storage bucket and served through Amazon's CloudFront content delivery network. There is no dashboard for the site as such—only buckets, distributions, and permissions inside AWS. Half the platforms in this directory are, underneath, a managed version of this arrangement; the estates that run it directly are usually the ones with an infrastructure team of their own.
 Start with the audit. A flat-fee diagnostic of your repo and your search presence, whatever your stack: what the engines see, where the duplication lives, and the prioritized plan. See pricing or write to chris@gerriscorp.com.
 Suggested next: Version control and the hosts that hold the code —where the repository these platforms publish from actually lives, and whose account holds it.
+
+
+---
+
+# Blog: Notes From the Repair Shop for Git-Based Websites
+Source: https://gerris.io/blog/
+
+Blog 
+Notes from the repair shop for git-based websites. Gerris fixes and runs websites that live in code repositories—GitHub, GitLab, Bitbucket—and this blog is where the practice writes about that work: how owners end up stuck with the site they were sold, what breaks in a build or a pipeline, how programmatic duplication drags a site's search presence down, and the stewardship that keeps a repo site current. Notes are added as the work produces them. 
+Stuck With a JavaScript Site 
+December 12, 2026 · Chris Abraham 
+How owners end up frozen out of a JavaScript site they were sold—and what the repair shop does about it: repair at the code level, then stewardship instead of a rebuild. 
+Start with the audit. A flat $750 diagnostic of your repo and your search presence, with the plan in writing. Pricing · chris@gerriscorp.com 
+Suggested next: Services —the work itself, in full: content management, duplication repair, deployment repair, stewardship.
+
+
+---
+
+# Stuck With a JavaScript Site: Notes From the Repair Shop
+Source: https://gerris.io/blog/stuck-with-a-javascript-site/
+
+Stuck With a JavaScript Site 
+December 12, 2026 · Chris Abraham 
+A common way to end up owning a website: the site is sold as a JavaScript site—modern, fast, future-proof—it launches, and then it freezes. Every change needs a developer. The developer moves on. The agency that replaced them asks where the WordPress login is. The site still runs, but nobody the owner can reach knows how to change it. There are a lot of people who get sold on a JS site and then just feel stuck, and this practice exists for that owner. 
+How a site gets stuck 
+The build fails after a version bump and nobody on staff reads the error. A theme was installed in 2021 and its maintainer moved on. The generator itself was abandoned mid-version—Gatsby in maintenance mode, Gridsome and Scully unmaintained—and every update since has been a risk nobody wants to take, so the site froze. Or the developer who chose the stack left, and the agency that replaced them keeps asking where the WordPress login is. 
+The breaks themselves are characteristic: a build that fails on a dependency two years out of date, a pipeline that stopped deploying and nobody noticed, a theme update that took the layout with it, a generator upgrade that quietly broke a hundred pages. The agency that sold the site is gone, and the owner is left holding a repo they cannot ship from. 
+A repair shop, not a dev shop 
+Chris Abraham, who runs this practice, puts it the way he puts it to clients: "I'm not a web developer, I'm not a UX guy—I'm a repair shop. I fix git AMGs." Gerris fixes, repairs, and updates the site you have. It does not build new products and it does not do UX work. The boundary is plain: repair, not new development—make the site you already have work again, and keep it working. 
+The repair is diagnosed at the code level, in the build configuration, the dependency tree, the templates, and the deploy pipeline. Failed builds are made green, pipelines are restored, stale dependencies are brought current, and busted themes are fixed at the template level so the repair survives the next deploy. Whole deployments are fixed, repaired, and updated, shipped as commits, with the read-back to prove the site builds and deploys clean. 
+The repair is only the first half 
+Stuck sites usually carry a second problem under the first. Generated sites rot in a specific way: templated near-duplicates by the thousand, clone pages differing by one variable, thin index bloat that dilutes everything the owner actually wants ranked. The pattern is diagnosed in the tree, not page by page—which templates generate the clones, which data files feed them, which sets should be consolidated, redirected, noindexed, or deleted—and the repair happens at the template and data level, so the fix holds the next time the site builds. 
+The content also needs running. Search now answers questions before it sends visitors, so the practice manages a repo site's content for AEO and AIO: pages structured so an answer engine can extract the answer, coverage mapped against the questions buyers actually ask, and the citation record checked the way a ranking report used to be. On a flat-file site this work is done at the source, in the tree, where it stays fixed. 
+Stewardship is the product 
+The answer to a stuck site is not a rebuild. A rebuild is another sale, another stack, and another freeze a few years later. What a repo site needs after the repair is stewardship: new pages written into the tree in the site's own format, stale pages revised in place, redirects tended as URLs move, Search Console and index coverage watched, and the build kept honest—on a standing rhythm, proposed as branches or commits with plain-English summaries, published on the owner's word, and reported monthly in writing. The repo's history becomes the complete record of everything done to the site. 
+How the work arrives 
+Work is proposed, never imposed. Substantive changes are prepared on a branch, and where the pipeline provides them—as Vercel and Netlify do—every change carries a preview URL, so the owner can inspect the exact rendered result, page by page, before anything merges. The owner reads the diff, does the QA, and pulls the merge lever. A change is not called done when it is pushed; it is done when it has been read back live and checked. 
+Stuck with a site like this? Start with the audit—a flat $750 read of your repo and your search presence, with the plan in writing. Pricing · chris@gerriscorp.com 
+Suggested next: Services —the work itself, in full: content management, duplication repair, deployment repair, stewardship.

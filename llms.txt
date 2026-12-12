@@ -1,0 +1,16 @@
+# Gerris.io—Repo-Native Website Operations
+
+> Gerris is the content-and-search operations practice for websites that live in code repositories (GitHub, GitLab, Bitbucket) and deploy from them (GitHub Pages, Netlify, Vercel, Cloudflare Pages). AEO/AIO content management, programmatic duplication and clone repair, holistic sitewide revisions, repo stewardship, and migration of content into git. Every change is a commit; every result is verified by read-back.
+
+## Pages
+
+- [Home](https://gerris.io/): Your website lives in a repository. We run it from there.
+- [Services](https://gerris.io/services/): AEO/AIO content management; programmatic duplication & clone repair; holistic sitewide revisions; repo content updates & stewardship; migration of content into git.
+- [Proof](https://gerris.io/proof/): Fleet exhibits—the 682-file verified revision, the 14 GB worktree rescue, the standing daily commit record.
+- [Process](https://gerris.io/process/): Read, branch, commit, verify.
+- [Pricing](https://gerris.io/pricing/): Audit $750 flat; one-problem repair $500 flat; whole-site repair $750 flat; holistic revisions on inquiry; stewardship from $500/mo. No refunds; fees are earned by the work.
+- [FAQ](https://gerris.io/faq/): For owners of Hugo, Jekyll, Eleventy, Next.js, Astro, and documentation properties.
+
+## Contact
+
+Chris Abraham, Gerris · Arlington, Virginia · chris@gerriscorp.com · +1 202-352-5051

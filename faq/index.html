@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ—Gerris.io: Questions from Owners of Git-Based Websites</title>
+<meta name="description" content="Answers for owners of Hugo, Jekyll, Eleventy, Next.js, and Astro sites and documentation properties: access, safety, generators, headless setups, duplication, and what repo-native operations cover.">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="masthead">
+    <a class="wordmark" href="/">Gerris<span>.io</span></a>
+    <div class="tagline">Repo-native website operations</div>
+  </div>
+  <nav class="site">
+    <a href="/">Home</a>
+    <a href="/services/">Services</a>
+    <a href="/proof/">Proof</a>
+    <a href="/process/">Process</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/faq/">FAQ</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<h1>FAQ</h1>
+
+<p class="lede">For owners of Git-based websites—the questions that come up before the audit, answered the way they are answered in email.</p>
+
+<details>
+  <summary>My site is Hugo / Jekyll / Eleventy / Next.js / Astro. Is it in scope?</summary>
+  <p>Yes—those are the home generators of this practice, along with SvelteKit, Gatsby, and plain hand-maintained HTML. If the site builds from a repository of files, whatever the framework, the operations layer is the same: content, structure, metadata, and index, managed in the tree. The practice's own fleet runs several of these stacks side by side.</p>
+</details>
+
+<details>
+  <summary>What access do you need?</summary>
+  <p>Repository access at the level the work requires—read access for the audit; write access on a branch, or collaborator access, for engagements. Search Console and analytics read access for the search side. Nothing else: no hosting root, no registrar, no credentials beyond the work. Access is granted by you, can be scoped to a single repo, and can be revoked the day the engagement ends.</p>
+</details>
+
+<details>
+  <summary>Can a change break my site?</summary>
+  <p>Changes are built before they deploy, proposed as diffs for your approval on anything substantive, and every commit can be reverted in one step—that is the structural advantage of Git over a live dashboard, where a bad edit is simply gone over. The verification step exists because "it built" is not the same as "it worked": live pages are fetched and checked after every push.</p>
+</details>
+
+<details>
+  <summary>My documentation site / wiki is enormous. Does that change anything?</summary>
+  <p>It makes the repo approach worth more, not less. Doc properties—Docusaurus, MkDocs, VitePress, GitBook-shaped trees, and hand-rolled wikis—suffer the classic scale diseases: orphaned pages, stale versions indexed beside current ones, redirect archaeology, and search presence diluted by thousands of thin utility pages. All of it is pattern work in a tree, which is precisely what this practice does. Size is scoped in the audit and priced flat.</p>
+</details>
+
+<details>
+  <summary>What is programmatic duplication, and how do I know if I have it?</summary>
+  <p>Pages generated from templates and data that differ from each other by one variable—a city name, a tag, a product attribute—until the site carries hundreds or thousands of near-clones. The symptoms: index coverage far larger than your real page count, Search Console reporting crawled-not-indexed in bulk, and your important pages competing against your own thin ones. The audit counts it exactly: real pages versus generated pages, and which template produces which set.</p>
+</details>
+
+<details>
+  <summary>Do you work with headless and API-driven setups?</summary>
+  <p>Yes. Where content lives in a headless CMS and the repo holds the presentation, the operations work splits accordingly: content structure and answer-readiness on the CMS side, templates, metadata, and build behavior on the repo side. Where a git-based CMS (Decap, Tina, Keystatic) commits edits back to the repo, the whole thing is one tree again, and simpler for it.</p>
+</details>
+
+<details>
+  <summary>Is this development? Will you build my new feature?</summary>
+  <p>No, and that boundary is deliberate. This is the content-and-search operations layer: what the site says, how it is structured, and how engines read it. Feature development, application work, and design builds belong to your developers. What this practice hands them, when a fix is genuinely code, is a written, evidence-backed specification—defined question, cause, and acceptance test—instead of a ticket that says "SEO stuff."</p>
+</details>
+
+<details>
+  <summary>Why flat pricing instead of hourly?</summary>
+  <p>Because repo work is definable. A change that touches 682 files sounds enormous and prices absurdly by the hour; defined as one engineered revision, it is a flat fee and a day's work. Flat pricing also puts the risk where it belongs: if a scoped job runs long, that is the practice's problem, not a meter running on your desk.</p>
+</details>
+
+<details>
+  <summary>What do I receive at the end of an engagement?</summary>
+  <p>The commits, the written reports, and the verification record—plus a repository whose history explains itself. There is nothing to export and nothing held back. Clients who leave take every improvement with them; that is stated here because it is the term the practice would want in writing from its own vendors.</p>
+</details>
+
+<div class="cta">
+  <p><strong>A question not covered here?</strong> Ask it directly: <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a>. The audit—flat $750—is where most engagements begin: <a href="/pricing/">pricing</a>.</p>
+</div>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>Gerris · Arlington, Virginia · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a> · +1 202-352-5051 · A Gerris practice, alongside <a href="https://gerris.ai">gerris.ai</a> and <a href="https://gerriscorp.com">gerriscorp.com</a></p>
+</div></footer>
+</body>
+</html>

@@ -1,52 +1,72 @@
+/* Gerris — gerris.io. Sibling of gerris.ai: same design language, one
+   stylesheet, no frameworks. Color-coded for the .io variation — the
+   old-school I/O identity: burnt orange primary, harvest amber, warm
+   espresso ink, peach tints, monospace terminal accents where the .ai
+   site carries its tech touches. */
 :root{
-  --ink:#191919;
-  --paper:#fdfdfa;
-  --muted:#5a5a52;
-  --accent:#14532d;
-  --accent-soft:#e8f0e9;
-  --rule:#d8d8ce;
-  --max:44rem;
+  --brand:#bc4c00; --brand-dark:#96400a; --amber:#e9a13b;
+  --ink:#2a170c; --deep:#7a3c14; --pale:#f3d9c2;
+  --bar:#f3e7db; --rule:#ddc9b4; --bg:#fffdfb; --tint:#faf2e9;
+  --text:#1f150e; --muted:#6f5a49;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{
-  margin:0;background:var(--paper);color:var(--ink);
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  font-size:1.0625rem;line-height:1.6;
-}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
-header.site{border-bottom:2px solid var(--ink);padding:1.1rem 0 .9rem}
-.masthead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.4rem 1.5rem}
-.wordmark{font-family:Georgia,"Times New Roman",serif;font-size:1.7rem;font-weight:700;letter-spacing:.01em;color:var(--ink);text-decoration:none}
-.wordmark span{color:var(--accent)}
-.tagline{color:var(--muted);font-size:.92rem}
-nav.site{margin-top:.65rem;display:flex;flex-wrap:wrap;gap:.2rem 1.15rem}
-nav.site a{color:var(--ink);text-decoration:none;font-size:.95rem;border-bottom:1px solid transparent}
-nav.site a:hover{border-bottom-color:var(--accent);color:var(--accent)}
-main{padding:2rem 0 1rem}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:2.05rem;line-height:1.2;margin:.2rem 0 1rem}
-h2{font-family:Georgia,"Times New Roman",serif;font-size:1.35rem;line-height:1.3;margin:2.1rem 0 .6rem;padding-top:1.1rem;border-top:1px solid var(--rule)}
-h2:first-of-type{border-top:none;padding-top:0}
-h3{font-size:1.05rem;margin:1.4rem 0 .35rem}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;color:var(--text);background:var(--bg);
+  font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--deep);text-underline-offset:.15em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+::selection{background:var(--brand);color:#fff}
+img{max-width:100%;height:auto}
+/* header — mirrors gerris.ai: sticky bar, brand left, pill nav right */
+header.site{position:sticky;top:0;background:rgba(255,253,251,.96);border-bottom:1px solid var(--rule);z-index:5}
+header.site .wrap{display:flex;align-items:center;gap:.8rem;padding:.65rem 1.25rem;flex-wrap:wrap}
+.masthead{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.wordmark{display:block;font-size:1.45rem;font-weight:800;color:var(--brand);letter-spacing:-.01em;line-height:1.15;text-decoration:none}
+.wordmark span{font-family:var(--mono);font-weight:700;color:var(--ink);letter-spacing:0}
+.tagline{display:block;font-size:.72rem;font-weight:600;color:var(--muted);letter-spacing:.02em;line-height:1.3}
+@media (max-width:40rem){.tagline{display:none}}
+nav.site{margin-left:auto;display:flex;gap:.25rem;flex-wrap:wrap}
+nav.site a{display:block;padding:.45rem .75rem;border-radius:.5rem;text-decoration:none;font-weight:600;color:var(--ink);font-size:1rem}
+nav.site a:hover{background:var(--tint)}
+/* body copy */
+main{padding:3.2rem 0 1rem}
+main p,main li{max-width:68ch}
+h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.12;letter-spacing:-.02em;margin:0 0 1.1rem;max-width:22ch}
+h2{font-size:1.7rem;line-height:1.25;letter-spacing:-.01em;margin:2.6rem 0 .6rem}
+h3{font-size:1.15rem;margin:1.4rem 0 .5rem}
 p{margin:.55rem 0}
-.lede{font-size:1.16rem;line-height:1.55}
+.lede{font-size:1.18rem;color:#43301e;max-width:56ch;margin:0 0 1.8rem;line-height:1.6}
 ul,ol{margin:.5rem 0 .8rem;padding-left:1.3rem}
 li{margin:.3rem 0}
-a{color:var(--accent)}
-strong{font-weight:650}
-.exhibit{background:var(--accent-soft);border:1px solid var(--rule);border-left:3px solid var(--accent);padding:.9rem 1.1rem;margin:1rem 0}
-.exhibit p{margin:.3rem 0}
-.exhibit .fig{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86rem;color:var(--muted)}
+strong{font-weight:700}
+/* exhibit — mirrors the .ai field-note card: white card, 4px brand top
+   border; the .fig label is the terminal touch, monospace and uppercase */
+.exhibit{background:#fff;border:1px solid var(--rule);border-top:4px solid var(--brand);border-radius:0 0 .6rem .6rem;padding:1.1rem 1.2rem;margin:1.2rem 0}
+.exhibit p{margin:.3rem 0;color:var(--muted)}
+.exhibit p strong{color:var(--text)}
+.exhibit .fig{font-family:var(--mono);font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin:0 0 .4rem}
+/* tables + prices */
 table{border-collapse:collapse;width:100%;margin:.8rem 0 1.2rem;font-size:.98rem}
-th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid var(--rule);vertical-align:top}
-th{font-family:Georgia,"Times New Roman",serif}
-.price{font-weight:650;white-space:nowrap}
-details{border-bottom:1px solid var(--rule);padding:.55rem 0}
-summary{cursor:pointer;font-weight:650}
-details p{color:#2c2c28}
-.cta{border:1px solid var(--ink);padding:1rem 1.2rem;margin:2rem 0 1rem;background:#fff}
-.cta p{margin:.25rem 0}
-footer.site{border-top:2px solid var(--ink);margin-top:2.5rem;padding:1rem 0 2rem;color:var(--muted);font-size:.9rem}
-footer.site a{color:var(--muted)}
-.small{font-size:.9rem;color:var(--muted)}
-code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;background:#f0f0e8;padding:.05em .3em;border-radius:3px}
+th,td{text-align:left;padding:.6rem .6rem;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:700;color:var(--ink);border-bottom:2px solid var(--brand)}
+.price{font-weight:800;color:var(--ink);white-space:nowrap}
+/* faq — mirrors gerris.ai details treatment */
+details{border-bottom:1px solid var(--rule);padding:1rem 0}
+summary{cursor:pointer;font-weight:700;font-size:1.08rem;color:var(--ink)}
+details p{color:var(--muted);margin:.6rem 0 .2rem;max-width:64ch}
+/* cta — mirrors the .ai cta band, in deep burnt orange */
+.cta{background:var(--brand-dark);color:#fff;border-radius:.9rem;padding:1.4rem 1.5rem;margin:2.4rem 0 1rem}
+.cta p{margin:.25rem 0;color:#ffe8d2;max-width:62ch}
+.cta strong{color:#fff}
+.cta a{color:var(--amber);font-weight:700}
+/* footer — mirrors gerris.ai: dark ink band, pale links */
+footer.site{background:var(--ink);color:#d8c3ae;padding:2.6rem 0 2rem;margin-top:2.5rem;font-size:.95rem}
+footer.site a{color:var(--pale)}
+footer.site p{margin:0;max-width:78ch}
+.small{font-size:.88rem;color:var(--muted)}
+/* terminal accents */
+code{font-family:var(--mono);font-size:.9em;background:var(--tint);color:var(--brand-dark);padding:.05em .3em;border-radius:3px}
+@media (max-width:640px){ main{padding:2.2rem 0 1rem} nav.site{margin-left:0} }

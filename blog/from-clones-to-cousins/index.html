@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From Clones to Cousins: Differentiating Programmatic Pages</title>
+<meta name="description" content="One template, a thousand cloned pages, and an index that keeps only one of them. How Gerris differentiates programmatic pages in passes, clones to cousins.">
+<link rel="canonical" href="https://gerris.io/blog/from-clones-to-cousins/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gerris.io">
+<meta property="og:title" content="From Clones to Cousins: Differentiating Programmatic Pages">
+<meta property="og:description" content="One template, a thousand cloned pages, and an index that keeps only one of them. How Gerris differentiates programmatic pages in passes, clones to cousins.">
+<meta property="og:url" content="https://gerris.io/blog/from-clones-to-cousins/">
+<meta property="og:image" content="https://gerris.io/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerris.io: repo-native website operations. Content and search for Git-based sites.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="From Clones to Cousins: Differentiating Programmatic Pages">
+<meta name="twitter:description" content="One template, a thousand cloned pages, and an index that keeps only one of them. How Gerris differentiates programmatic pages in passes, clones to cousins.">
+<meta name="twitter:image" content="https://gerris.io/social-card.png">
+<meta name="theme-color" content="#bc4c00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://gerris.io/blog/from-clones-to-cousins/#article",
+  "url": "https://gerris.io/blog/from-clones-to-cousins/",
+  "headline": "From Clones to Cousins",
+  "description": "One template, a thousand cloned pages, and an index that keeps only one of them. How Gerris differentiates programmatic pages in passes, clones to cousins.",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "author": {
+    "@id": "https://gerris.io/#chris-abraham"
+  },
+  "publisher": {
+    "@id": "https://gerris.io/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://gerris.io/#website"
+  },
+  "image": "https://gerris.io/social-card.png",
+  "inLanguage": "en"
+}
+</script>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="masthead">
+    <a class="wordmark" href="/">Gerris<span>.io</span></a>
+    <div class="tagline">Repo-native website operations</div>
+  </div>
+  <nav class="site">
+    <a href="/">Home</a>
+    <a href="/services/">Services</a>
+    <a href="/stacks/">Stacks</a>
+    <a href="/proof/">Proof</a>
+    <a href="/process/">Process</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/faq/">FAQ</a>
+    <a href="/blog/">Blog</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<h1>From Clones to Cousins</h1>
+
+<p class="small">December 12, 2026 · Chris Abraham</p>
+
+<p class="lede">A site generated from templates can publish a thousand location pages that differ only in the name of the town, and Google will index one of them and set the rest aside as duplicates. The pages exist, they are crawled, and they do no work—the duplication is why they are not indexed. The repair is not a thousand editing sessions. On a site that lives in a repository, changing the template and the data changes every page at once. Gerris differentiates cloned page sets in passes—clones, identical twins, fraternal twins, siblings, cousins—until each page carries enough of its own facts to be indexed on its own and collected by AI crawlers as its own source.</p>
+
+<h2>Two kinds of change</h2>
+
+<p>Hosted builders reward incremental change. On Squarespace, a page is edited in a page editor, one at a time, and a correction that applies to a thousand pages is a thousand separate edits, each with its own chance to drift from the others. The platform assumes a site that changes a page at a time.</p>
+
+<p>Headless and flat-file sites invert that arrangement. The pages are output. The inputs are a template and a data record for each page, held in a repository. A change to the template is a change to every page the template generates, reviewed as one diff and shipped as one commit. The differentiation work is done once, at the level where the pages are made, and the whole set moves together.</p>
+
+<h2>What the index does with duplicates</h2>
+
+<p>Google does not keep duplicates in the index as a courtesy. When a set of pages is substantially the same document, the crawler groups them, selects one as canonical, and indexes that one. The rest are reported in Search Console under statuses such as "Duplicate without user-selected canonical" and "Crawled—currently not indexed." They have been seen. They are not in the index.</p>
+
+<p>The selection is Google's, not the owner's, and it need not land on the page the owner would have chosen. AI crawlers read the set the same way: a thousand near-identical pages are one source repeated, and an answer engine collecting sources finds nothing in the set it could not collect from the single indexed copy.</p>
+
+<h2>The exhibit: a thousand pages, one document</h2>
+
+<p>The engagement this method comes from is the insurance-quote site in Exhibit 5 on this site's proof page—a national site built in Next.js and deployed on Vercel, with about a thousand programmatic pages. Location and service pages were generated from templates and personalized at the minimum level a rough search-and-replace can manage. The town name changed. The phone number changed. The copy, the structure, and the detail did not.</p>
+
+<p>The detail work had never been done. No page carried content written for its own location—no local highlights, no location awareness, nothing that was true of that place alone. The structured data had been copied along with the template, the same schema block on every page. Schema cannot be cloned. A structured-data block is a set of factual claims about the page it sits on—this business, this address, this service area. Generated from a page's own record, it can be accurate on every page. Copied onto a thousand pages, it is accurate on at most one of them, and it tells the engines the set is one document.</p>
+
+<h2>The ladder</h2>
+
+<p>The repair differentiates the set in passes, and the passes follow a kinship scale. The pages start as clones: one document generated a thousand times, differing only in substituted variables.</p>
+
+<p>The first passes make them identical twins. The template gains real structure—headings, sections, and fields that exist to hold per-page facts—and the data records are filled in, so two pages can share a layout and differ in everything the layout carries. The next passes make them fraternal twins, and then siblings: the location's own facts enter the page, local content is written for that place instead of swapped into it, and each page's structured data is generated from that page's record. Siblings share the family template. Their substance is their own.</p>
+
+<p>The end state is cousins. The pages are related by template and by little else: each carries its own local record, its own detail, and its own structured data, and there is a document on each URL that exists nowhere else in the set. A page like that can be indexed on its own, because the index is being offered something it does not already have.</p>
+
+<h2>How the passes ship</h2>
+
+<p>Each pass is a template and data change in the repository, prepared on a branch with preview URLs, reviewed by the owner, and merged on the owner's word—the method shown in Exhibit 5. Because the change is made where the pages are generated, it holds at the next build. No one hand-edits a thousand pages, and no later deploy quietly undoes the repair.</p>
+
+<h2>What a cousin gets</h2>
+
+<p>When the passes are done, the set has stopped competing with itself for one canonical slot. Each location page carries its own facts, so a search engine can index it for its own place, and an AI crawler collecting sources can take that page as the record of that place. The claim for the method is exactly that: each page is given the differences that let it stand as its own indexable document.</p>
+
+<div class="cta">
+  <p><strong>Cloned pages by the thousand?</strong> Start with the audit—a flat $750 read of your repo and your search presence, with the plan in writing. <a href="/pricing/">Pricing</a> · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a></p>
+</div>
+
+<p class="next"><strong>Suggested next:</strong> <a href="/proof/">Proof</a>—the exhibits, including Exhibit 5, the insurance-quote engagement this method comes from, run on the client's own pipeline.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>Gerris · Arlington, Virginia · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a> · +1 202-352-5051 · A Gerris practice, alongside <a href="https://gerris.ai">gerris.ai</a> and <a href="https://gerriscorp.com">gerriscorp.com</a></p>
+</div>  <div class="wrap">
+    <div class="ml-embedded" data-form="ElPrLi"></div>
+  </div>
+</footer>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2863978');
+</script>
+<!-- End MailerLite Universal -->
+</body>
+</html>

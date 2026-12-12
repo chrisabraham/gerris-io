@@ -18,6 +18,8 @@ Generators: Jekyll, Hugo, Eleventy (11ty), Astro, Next.js, Nuxt, SvelteKit, Gats
 
 Full text of every page, word for word: [llms-full.txt](https://gerris.io/llms-full.txt)
 
+- [Sitemap](https://gerris.io/sitemap/): Every page on the site, on one page, for people.
+
 ## Contact
 
 Chris Abraham, Gerris · Arlington, Virginia · chris@gerriscorp.com · +1 202-352-5051

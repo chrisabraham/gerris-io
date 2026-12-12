@@ -5,10 +5,10 @@
 
 ---
 
-# Gerris—Repo-Native Website Operations: Content &amp; Search for Git-Based Sites
+# Gerris — Repo-Native Website Operations, Git-Based Sites
 Source: https://gerris.io/
 
-Gerris—Repo-Native Website Operations: Content & Search for Git-Based Sites 
+Gerris — Repo-Native Website Operations, Git-Based Sites 
 Repo-native website operations 
 Your website lives in a repository. We run it from there. 
 Your site is not a dashboard. It is a codebase—flat files, templates, and a build pipeline on GitHub, GitLab, or Bitbucket, deployed to GitHub Pages, Netlify, Vercel, or Cloudflare Pages. Gerris is the content-and-search operations practice for sites built that way: we manage what the site says and how search engines and answer engines read it, working directly in the repo, in the open, as commits you can read. See the services See pricing 
@@ -40,10 +40,10 @@ Start with the audit. A flat-fee diagnostic of your repo and your search presenc
 
 ---
 
-# Services—Gerris.io: AEO/AIO Content Management, Duplication Repair, Holistic Revisions
+# Repo Website Services: Content, Search, Repair &amp; Stewardship
 Source: https://gerris.io/services/
 
-Services—Gerris.io: AEO/AIO Content Management, Duplication Repair, Holistic Revisions 
+Repo Website Services: Content, Search, Repair & Stewardship 
 Services 
 Everything below is work on a Git-based website—the words, the structure, the metadata, the internal links, the index, and the machinery that ships it when that machinery breaks. Think of it as a repair shop for git-based sites, not a dev shop: we fix, repair, and update the site you have—we don't build new products or do UX work. Your repo is the workshop; every deliverable lands as commits you can read. 
 AEO/AIO content management 
@@ -68,10 +68,10 @@ Every engagement starts with the audit —a flat $750 diagnostic before any larg
 
 ---
 
-# Stacks—Gerris.io: Hugo, Jekyll, Eleventy, Astro, Next.js, and Every Repo-Based Stack We Work In
+# Stacks We Work In: Hugo, Jekyll, Eleventy, Astro, Next.js
 Source: https://gerris.io/stacks/
 
-Stacks—Gerris.io: Hugo, Jekyll, Eleventy, Astro, Next.js, and Every Repo-Based Stack We Work In 
+Stacks We Work In: Hugo, Jekyll, Eleventy, Astro, Next.js 
 The stacks we work in 
 Nobody searches for "repo-native website operations." They search for the name of the thing they are stuck with—"Hugo site broken," "Eleventy build failing," "who can fix a Jekyll site"—because the stack is the vocabulary the owner has. This page names the ecosystem this practice works in, family by family, in the words owners actually use. If your site builds from files in a repository, it is in scope, whether or not its name appears below. 
 Static site generators 
@@ -107,10 +107,10 @@ Start with the audit. A flat-fee diagnostic of your repo and your search presenc
 
 ---
 
-# Proof—Gerris.io: Fleet Exhibits from Repo-Native Operations
+# Proof of Work: Repo-Native Operations Exhibits &amp; Results
 Source: https://gerris.io/proof/
 
-Proof—Gerris.io: Fleet Exhibits from Repo-Native Operations 
+Proof of Work: Repo-Native Operations Exhibits & Results 
 Proof 
 This practice runs its own fleet the way it proposes to run yours—every property a repository, every change a commit, every claim checkable against the record. Three exhibits from the practice's own sites, verifiable in the commit history, and two more from client work, anonymized the way client work is always presented here. 
 Exhibit 1—The 682-file revision 
@@ -142,10 +142,10 @@ Your site can be run this way. The audit is the first step—a flat $750 read of
 
 ---
 
-# Process—Gerris.io: Read, Branch, Commit, Verify
+# Our Process: Read, Branch, Commit, Verify — How Work Ships
 Source: https://gerris.io/process/
 
-Process—Gerris.io: Read, Branch, Commit, Verify 
+Our Process: Read, Branch, Commit, Verify — How Work Ships 
 Process: read, branch, commit, verify 
 Four steps, the same on a one-line correction and a six-hundred-file revision. The process is the product: it is why work in a repository can be trusted in a way dashboard work cannot. 
 1. Read 
@@ -163,10 +163,10 @@ Begin at step one. The audit is a flat $750. Pricing · chris@gerriscorp.com
 
 ---
 
-# Pricing—Gerris.io: The $750 Audit, Flat Repairs, Revisions on Inquiry
+# Pricing: $750 Audit, Flat Repairs, Stewardship from $500/mo
 Source: https://gerris.io/pricing/
 
-Pricing—Gerris.io: The $750 Audit, Flat Repairs, Revisions on Inquiry 
+Pricing: $750 Audit, Flat Repairs, Stewardship from $500/mo 
 Pricing 
 Defined work carries a defined price. The card below is the standing one; engagements are quoted against it, in writing, before anything begins. Engagement Price What it is The Repo & Search Audit $750 flat The entry point for everything. A full read of your repository, build, index state, and answer-engine presence: what the engines see, where the duplication and thin content live, what is broken, and the prioritized plan with an owner for each item. Delivered as a written report. Yours to keep and hand to anyone, whether or not we work together afterward. One-problem repair $500 flat One defined problem, fixed: the redirect chain, the sitemap fault, the template that generates the clones, the metadata standard missing on one section. Scoped in writing, shipped as commits, verified by read-back. Whole-site repair $750 flat The defined repair applied across the whole property—every template, every section, the full tree—when the problem is sitewide but the fix is known. Holistic revisions On inquiry Sitewide changes of substance: restructures, rebrands, code removals, duplication consolidation across thousands of pages, migrations of content into git. Scoped against the audit, priced flat per revision, never by the hour. If the work cannot be defined, it is not quoted until it can be. Stewardship From $500/mo The standing service: content updates in the repo, AEO/AIO presence management, Search Console watch, redirect care, and a written monthly report of everything done. Cancel on a month's notice; the repo and its history are yours throughout. 
 Terms, plainly 
@@ -178,10 +178,10 @@ Order the audit. Write to chris@gerriscorp.com with your repo or site URL and th
 
 ---
 
-# FAQ—Gerris.io: Questions from Owners of Git-Based Websites
+# FAQ: Answers for Owners of Git-Based Websites, in Their Words
 Source: https://gerris.io/faq/
 
-FAQ—Gerris.io: Questions from Owners of Git-Based Websites 
+FAQ: Answers for Owners of Git-Based Websites, in Their Words 
 FAQ 
 For owners of Git-based websites—the questions that come up before the audit, answered the way they are answered in email. 
 My site is Hugo / Jekyll / Eleventy / Next.js / Astro. Is it in scope? 
@@ -219,3 +219,20 @@ Hey—my website is built on Hugo and I can't update it. What do I do?
 My content is in WordPress but my site is a static front end. Who handles that? 
 We do—it's the headless pattern, and it is common: WordPress (or Contentful, Sanity, Strapi) holds the content, a generator or framework builds the site, and the two meet at an API. When something is wrong, the WordPress people blame the front end and the front-end people blame WordPress. We work both sides of the seam: content structure and answer-readiness in the CMS, templates, metadata, and build behavior in the repo—and we tell you plainly which side a given problem lives on before anyone is billed for fixing the wrong one. 
 A question not covered here? Ask it directly: chris@gerriscorp.com . The audit—flat $750—is where most engagements begin: pricing .
+
+
+---
+
+# Sitemap: Every Page on the Repo-Native Operations Site
+Source: https://gerris.io/sitemap/
+
+Sitemap: Every Page on the Repo-Native Operations Site 
+Sitemap 
+Every page on this site, on one page, for people. The machine version is sitemap.xml . 
+Home —Your website lives in a repository. We run it from there. 
+Services —AEO/AIO content management, duplication repair, holistic revisions, deployment repair, stewardship. 
+Stacks —The ecosystem the practice works in, family by family. 
+Proof —Fleet exhibits—the verified revisions, the rescue, the standing commit record. 
+Process —Read, branch, commit, verify. 
+Pricing —The $750 audit, flat repairs, stewardship from $500/mo. 
+FAQ —Questions from owners of Git-based websites, answered in their words.

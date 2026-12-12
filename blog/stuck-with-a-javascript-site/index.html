@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stuck With a JavaScript Site: Notes From the Repair Shop</title>
+<meta name="description" content="Sold a JavaScript site and now stuck with it? How owners get frozen out of their own repo sites—and how the repair shop repairs and stewards them.">
+<link rel="canonical" href="https://gerris.io/blog/stuck-with-a-javascript-site/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gerris.io">
+<meta property="og:title" content="Stuck With a JavaScript Site: Notes From the Repair Shop">
+<meta property="og:description" content="Sold a JavaScript site and now stuck with it? How owners get frozen out of their own repo sites—and how the repair shop repairs and stewards them.">
+<meta property="og:url" content="https://gerris.io/blog/stuck-with-a-javascript-site/">
+<meta property="og:image" content="https://gerris.io/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerris.io: repo-native website operations. Content and search for Git-based sites.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stuck With a JavaScript Site: Notes From the Repair Shop">
+<meta name="twitter:description" content="Sold a JavaScript site and now stuck with it? How owners get frozen out of their own repo sites—and how the repair shop repairs and stewards them.">
+<meta name="twitter:image" content="https://gerris.io/social-card.png">
+<meta name="theme-color" content="#bc4c00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://gerris.io/blog/stuck-with-a-javascript-site/#article",
+  "url": "https://gerris.io/blog/stuck-with-a-javascript-site/",
+  "headline": "Stuck With a JavaScript Site",
+  "description": "Sold a JavaScript site and now stuck with it? How owners get frozen out of their own repo sites—and how the repair shop repairs and stewards them.",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "author": {
+    "@id": "https://gerris.io/#chris-abraham"
+  },
+  "publisher": {
+    "@id": "https://gerris.io/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://gerris.io/#website"
+  },
+  "image": "https://gerris.io/social-card.png",
+  "inLanguage": "en"
+}
+</script>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="masthead">
+    <a class="wordmark" href="/">Gerris<span>.io</span></a>
+    <div class="tagline">Repo-native website operations</div>
+  </div>
+  <nav class="site">
+    <a href="/">Home</a>
+    <a href="/services/">Services</a>
+    <a href="/stacks/">Stacks</a>
+    <a href="/proof/">Proof</a>
+    <a href="/process/">Process</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/faq/">FAQ</a>
+    <a href="/blog/">Blog</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<h1>Stuck With a JavaScript Site</h1>
+
+<p class="small">December 12, 2026 · Chris Abraham</p>
+
+<p class="lede">A common way to end up owning a website: the site is sold as a JavaScript site—modern, fast, future-proof—it launches, and then it freezes. Every change needs a developer. The developer moves on. The agency that replaced them asks where the WordPress login is. The site still runs, but nobody the owner can reach knows how to change it. There are a lot of people who get sold on a JS site and then just feel stuck, and this practice exists for that owner.</p>
+
+<h2>How a site gets stuck</h2>
+
+<p>The build fails after a version bump and nobody on staff reads the error. A theme was installed in 2021 and its maintainer moved on. The generator itself was abandoned mid-version—Gatsby in maintenance mode, Gridsome and Scully unmaintained—and every update since has been a risk nobody wants to take, so the site froze. Or the developer who chose the stack left, and the agency that replaced them keeps asking where the WordPress login is.</p>
+
+<p>The breaks themselves are characteristic: a build that fails on a dependency two years out of date, a pipeline that stopped deploying and nobody noticed, a theme update that took the layout with it, a generator upgrade that quietly broke a hundred pages. The agency that sold the site is gone, and the owner is left holding a repo they cannot ship from.</p>
+
+<h2>A repair shop, not a dev shop</h2>
+
+<p>Chris Abraham, who runs this practice, puts it the way he puts it to clients: "I'm not a web developer, I'm not a UX guy—I'm a repair shop. I fix git AMGs." Gerris fixes, repairs, and updates the site you have. It does not build new products and it does not do UX work. The boundary is plain: repair, not new development—make the site you already have work again, and keep it working.</p>
+
+<p>The repair is diagnosed at the code level, in the build configuration, the dependency tree, the templates, and the deploy pipeline. Failed builds are made green, pipelines are restored, stale dependencies are brought current, and busted themes are fixed at the template level so the repair survives the next deploy. Whole deployments are fixed, repaired, and updated, shipped as commits, with the read-back to prove the site builds and deploys clean.</p>
+
+<h2>The repair is only the first half</h2>
+
+<p>Stuck sites usually carry a second problem under the first. Generated sites rot in a specific way: templated near-duplicates by the thousand, clone pages differing by one variable, thin index bloat that dilutes everything the owner actually wants ranked. The pattern is diagnosed in the tree, not page by page—which templates generate the clones, which data files feed them, which sets should be consolidated, redirected, noindexed, or deleted—and the repair happens at the template and data level, so the fix holds the next time the site builds.</p>
+
+<p>The content also needs running. Search now answers questions before it sends visitors, so the practice manages a repo site's content for AEO and AIO: pages structured so an answer engine can extract the answer, coverage mapped against the questions buyers actually ask, and the citation record checked the way a ranking report used to be. On a flat-file site this work is done at the source, in the tree, where it stays fixed.</p>
+
+<h2>Stewardship is the product</h2>
+
+<p>The answer to a stuck site is not a rebuild. A rebuild is another sale, another stack, and another freeze a few years later. What a repo site needs after the repair is stewardship: new pages written into the tree in the site's own format, stale pages revised in place, redirects tended as URLs move, Search Console and index coverage watched, and the build kept honest—on a standing rhythm, proposed as branches or commits with plain-English summaries, published on the owner's word, and reported monthly in writing. The repo's history becomes the complete record of everything done to the site.</p>
+
+<h2>How the work arrives</h2>
+
+<p>Work is proposed, never imposed. Substantive changes are prepared on a branch, and where the pipeline provides them—as Vercel and Netlify do—every change carries a preview URL, so the owner can inspect the exact rendered result, page by page, before anything merges. The owner reads the diff, does the QA, and pulls the merge lever. A change is not called done when it is pushed; it is done when it has been read back live and checked.</p>
+
+<div class="cta">
+  <p><strong>Stuck with a site like this?</strong> Start with the audit—a flat $750 read of your repo and your search presence, with the plan in writing. <a href="/pricing/">Pricing</a> · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a></p>
+</div>
+
+<p class="next"><strong>Suggested next:</strong> <a href="/services/">Services</a>—the work itself, in full: content management, duplication repair, deployment repair, stewardship.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>Gerris · Arlington, Virginia · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a> · +1 202-352-5051 · A Gerris practice, alongside <a href="https://gerris.ai">gerris.ai</a> and <a href="https://gerriscorp.com">gerriscorp.com</a></p>
+</div>  <div class="wrap">
+    <div class="ml-embedded" data-form="ElPrLi"></div>
+  </div>
+</footer>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2863978');
+</script>
+<!-- End MailerLite Universal -->
+</body>
+</html>

@@ -3,6 +3,8 @@
 # assistants alike. Crawlers are welcomed, not tolerated: the services
 # sold here include making other sites this readable.
 
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
 User-agent: *
 Allow: /
 

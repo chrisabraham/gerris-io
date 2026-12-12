@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://gerris.io/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://gerris.io/services/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://gerris.io/about/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://gerris.io/stacks/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://gerris.io/stacks/headless/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://gerris.io/stacks/languages/</loc><lastmod>2026-12-12</lastmod></url>

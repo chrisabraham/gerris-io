@@ -70,6 +70,22 @@ Suggested next: Process —how every engagement runs—read, branch, commit, ver
 
 ---
 
+# About Gerris.io: The Repair Shop for Git-Based Websites
+
+Gerris.io is the door of the Gerris practice that opens on one kind of property: a website that lives in a git repository. It exists because the same owner kept arriving with the same problem—a site built in a modern JavaScript stack by an agency that has since moved on, a repo nobody on staff can run, a build nobody dares touch, and content that needs changing anyway. A generalist consultancy buries that owner in a menu. This site is the opposite of a menu: one trade, done in the open, at published prices.
+
+A repair shop, not a dev shop. The practice does not design products and does not do UX. It repairs, updates, and stewards the site you already have—failed builds made green, pipelines restored, clone floods thinned, a decade of pages revised in one engineered pass. The working line in the shop is that we fix git AMGs: exotic machinery, dealer gone, owner holding a machine too good to scrap. Repair is a bounded trade and the boundary is the point—the shop takes the jobs a dev shop will not stay for, and leaves the building of new things to builders.
+
+The fleet is the proving ground. Nothing here is theory. The Gerris fleet—gerris.ai, gerriscorp.com, the weblog at chrisabraham.net, a daily news site, a podcast archive—runs as flat files in git repositories, revised in place as the facts change: several hundred files in a single day when a standard changes, every change read back after it lands. The shop sells the discipline it runs on its own properties every morning, and the proof page carries the exhibits.
+
+Who is behind it. Gerris.io is run by Chris Abraham, of Gerris Corp in Arlington, Virginia. He has been building websites since 1994 and working in search since 1998, and the work has concentrated where this site lives: in repositories, at the level of templates, data files, and build pipelines. His wider consultancy record is at christopherabraham.com, and the practice's AI-search work—how answer engines describe a business, and fixing what they get wrong—lives at gerris.ai. This site stays on the repo trade.
+
+Why its own site. A vertical gets its own door or it gets absorbed. Repo work has its own vocabulary, its own failure modes, and its own price card, so it has its own site: services stated for the stacks they run on, a reference directory of the ecosystem, and notes from the shop as the work teaches them. If your site lives in a repo, this is the front door built for it.
+
+How the work gets done. One operator, on purpose. The person who reads your repository is the person who writes your report—Chris Abraham, with heavy automation doing the crawling, diffing, and revision passes under his direction, and every result read back by a human before it ships. Engagements are few at a time and the record of each one is the repo itself: commits you can read, in plain English, forever. That is the whole org chart, and it is why the prices can be flat.
+
+Every engagement starts with the audit—a flat $750 diagnostic before any larger work is quoted.
+
 # Stacks We Work In: Hugo, Jekyll, Eleventy, Astro, Next.js
 Source: https://gerris.io/stacks/
 

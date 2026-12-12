@@ -25,6 +25,13 @@ Full text of every page, word for word: [llms-full.txt](https://gerris.io/llms-f
 
 - [Sitemap](https://gerris.io/sitemap/): Every page on the site, on one page, for people.
 
+## Elsewhere
+
+- [Gerris](https://gerris.ai/): the AI search visibility practice; Gerris.io is its repo-native website operations vertical.
+- [Gerris Corp](https://gerriscorp.com/): the wider consultancy.
+- [Christopher Abraham](https://christopherabraham.com/): Chris Abraham's SEO consultancy site.
+- [Chris Abraham's weblog](https://chrisabraham.net/): the weblog, which carries the full roster of Chris's sites and projects.
+
 ## Contact
 
 Chris Abraham, Gerris · Arlington, Virginia · chris@gerriscorp.com · +1 202-352-5051

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#2a170c"/>
+<rect width="1200" height="14" fill="#bc4c00"/>
+<text x="80" y="215" font-family="Arial,Helvetica,sans-serif" font-size="110" font-weight="800" fill="#ffffff">Gerris<tspan fill="#e9a13b">.io</tspan></text>
+<text x="84" y="300" font-family="Arial,Helvetica,sans-serif" font-size="46" font-weight="700" fill="#f3d9c2">Repo-Native Website Operations</text>
+<text x="84" y="368" font-family="Arial,Helvetica,sans-serif" font-size="31" fill="#d8c3ae">Content &amp; search for Git-based sites</text>
+<text x="84" y="418" font-family="monospace" font-size="27" fill="#e9a13b">GitHub &#183; GitLab &#183; Bitbucket</text>
+<text x="84" y="545" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#d8c3ae">The repair shop for websites that live in repositories &#183; Arlington, Virginia</text>
+</svg>

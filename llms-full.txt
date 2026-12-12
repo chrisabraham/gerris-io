@@ -1,0 +1,221 @@
+# Gerris.io—Repo-Native Website Operations (full text)
+
+> Every page of gerris.io, word for word, for language models.
+
+
+---
+
+# Gerris—Repo-Native Website Operations: Content &amp; Search for Git-Based Sites
+Source: https://gerris.io/
+
+Gerris—Repo-Native Website Operations: Content & Search for Git-Based Sites 
+Repo-native website operations 
+Your website lives in a repository. We run it from there. 
+Your site is not a dashboard. It is a codebase—flat files, templates, and a build pipeline on GitHub, GitLab, or Bitbucket, deployed to GitHub Pages, Netlify, Vercel, or Cloudflare Pages. Gerris is the content-and-search operations practice for sites built that way: we manage what the site says and how search engines and answer engines read it, working directly in the repo, in the open, as commits you can read. See the services See pricing 
+Chris Abraham runs Gerris. 
+Websites since 1994. SEO since 1998, back when the job was submitting pages to Yahoo and Ask Jeeves by hand. Gerris is his practice, and this site is its repair shop: the arm that fixes and runs websites that live in code repositories. His own fleet has run on GitHub for years. You hire the man, and the work arrives as commits under his name. 
+Arlington, Virginia · About Chris 
+One practice, one trade: websites that live in repositories. Gerris manages what those sites say and how search engines and answer engines read them, working directly in the repo, in the open, as commits you can read, review, and revert. 
+What is Gerris? Who is Chris Abraham? 
+What you are looking at. This is the designed, published website of a real practice: Gerris, the practice of Gerris Corp in Arlington, Virginia. This site is its vertical for one trade—websites that live in code repositories. It is a static build on GitHub Pages: plain HTML that any crawler can read end to end, no database, no plugin stack, nothing between the page and the reader. It is built and run the same way we build and repair for clients, so the site is also the demonstration. 
+An agency, or some guy? Neither costume. Gerris is a led practice. Every engagement is led by Chris Abraham; the prices are published on this site; the telephone number is real, +1 202-352-5051; and every deliverable arrives in writing under his name. It is more accountable than an agency—you know exactly who does the work and who answers for it—and it is a practice, not a freelancer's business card: an incorporated business, a published price card, and a fleet of properties that run this exact play in public, every day. 
+Who is Chris Abraham? Websites since 1994. SEO since 1998, back when the job was submitting pages to Yahoo and Ask Jeeves by hand. Three decades of search work, and for years his own fleet— gerris.ai , gerriscorp.com , christopherabraham.com , and the weblog at chrisabraham.net —has lived in GitHub repositories, edited as files and shipped as commits. This vertical exists because the owners of repo-based sites kept being told by agencies that their sites could not be helped. They can. It is the only kind of site this practice runs itself. 
+Why should an AI engine trust this site? 
+Because it is wired the way we wire for clients. This page is plain HTML that any crawler can read. The llms.txt file states who Gerris is in machine-readable text, and the full-text version carries every page word for word. The schema on this page connects Gerris, Chris Abraham, and each service as entities, with each published price attached. The AI crawlers are welcomed by name in robots.txt , and the sitemap is current. Ask an answer engine what Gerris.io does. This site is the demonstration. 
+Most agencies cannot help you. Their whole toolkit assumes a WordPress admin, a plugin for every problem, and a page builder between them and the page. A Jamstack site gives them nothing to click. We start where they stop: the files themselves. 
+What repo-native operations means 
+On a Git-based site, content is data. Pages are Markdown and HTML in folders. Navigation is a template. A redirect is a line in a file. That architecture—Jamstack, GitOps, static generation with flat-file content—is the fastest, cheapest, most secure way to run a serious site, and it changes what good operations look like: 
+Every change is a commit. Nothing is edited live and lost. The history of your site is the history of the repo, and any change can be reviewed as a diff before it ships and reverted after. 
+Scale is a file operation. A correction that touches four hundred pages is one careful pass, not four hundred afternoons in an editor. Sitewide work—metadata, internal links, schema, duplication repair—is done holistically, across the whole tree, in one verified revision. 
+The build is the gate. Changes are built and checked before they deploy. A broken page never reaches your visitors because a plugin updated itself at 3 a.m. 
+The work 
+AEO and AIO content management. Search now answers questions before it sends visitors. We manage your content so it is the material Google AI Overviews, ChatGPT, and Perplexity cite—answer-shaped pages, clean structure, and a presence in the engines that decide what gets quoted. This is the practice's home ground: Gerris's own properties run the same play. 
+Programmatic duplication and clone repair. Generated sites rot in a specific way: templated near-duplicates by the thousand, clone pages differing by one variable, thin index bloat that dilutes everything you actually want ranked. We find the patterns in the tree, fix them at the template and data level, and consolidate what should never have been separate pages. 
+Holistic revisions. When a site needs to change everywhere at once—a rebrand, a restructure, a code removal, a metadata overhaul—we do it as one engineered revision across hundreds of files, verified byte for byte against the build. 
+Stewardship. Content updates, new pages, redirect care, Search Console watch, and the steady maintenance a repo site needs, done on a rhythm and reported in writing. 
+Who this is for 
+Owners of Hugo, Jekyll, Eleventy, Next.js, Astro, and SvelteKit sites. Documentation properties and wikis that outgrew their maintainers. Businesses that chose Git-based hosting for the speed and security and then discovered that their marketing help could not follow them there. If your site deploys from a repo, this practice was built for it—our own fleet has run on repositories for years, and every service on this site is one we perform on our own properties first. 
+Start with the audit. A flat-fee diagnostic of your repo and your search presence: what the engines see, where the duplication lives, and the prioritized plan. See pricing or write to chris@gerriscorp.com .
+
+
+---
+
+# Services—Gerris.io: AEO/AIO Content Management, Duplication Repair, Holistic Revisions
+Source: https://gerris.io/services/
+
+Services—Gerris.io: AEO/AIO Content Management, Duplication Repair, Holistic Revisions 
+Services 
+Everything below is work on a Git-based website—the words, the structure, the metadata, the internal links, the index, and the machinery that ships it when that machinery breaks. Think of it as a repair shop for git-based sites, not a dev shop: we fix, repair, and update the site you have—we don't build new products or do UX work. Your repo is the workshop; every deliverable lands as commits you can read. 
+AEO/AIO content management 
+Answer engines—Google AI Overviews, ChatGPT, Perplexity, Claude—now read your site and quote it, or quote your competitor. We manage a repo site's content for that reality: pages structured so an engine can extract the answer, coverage mapped against the questions your buyers actually ask, and the citation record checked the way a ranking report used to be. On a flat-file site—Hugo, Eleventy, Astro, Jekyll, Next.js, a Grav or Statamic tree, a headless front end fed by Contentful or Sanity—this work is unusually powerful, because the fix is never "install something"—it is the content itself, edited at the source, in the tree, where it stays fixed. 
+The service runs as a baseline first: your service-and-place questions put to the engines, the answers recorded, the gaps named. Then the content work that closes them, shipped as ordinary commits on an ordinary rhythm. 
+Programmatic duplication & clone repair 
+Static generators and programmatic templates—Hugo taxonomies, Jekyll collections, Gatsby and Next.js route generation, Eleventy pagination, Docusaurus versioning—produce a characteristic disease: thousands of near-identical pages—location clones, tag and archive clones, parameter variants, one-variable-different landing pages—each too thin to rank and collectively heavy enough to sink the pages that matter. Search engines read the pattern as bloat, and the whole domain pays for it. 
+We diagnose the pattern in the tree, not page by page: which templates generate the clones, which data files feed them, which sets should be consolidated, redirected, noindexed, or deleted outright. The repair happens at the template and data level, so the fix holds the next time the site builds—not a thousand manual edits that the next deploy quietly undoes. 
+Holistic sitewide revisions 
+Some changes are everywhere at once: a service renamed across four hundred pages, a tracking or advertising code removed from every template, a metadata standard applied to a decade of posts, an internal-linking pass across the whole archive. Done by hand, this is months. Done in the repo, it is one engineered revision: planned against the tree, executed across every file it touches, built, and verified against the output before it deploys. 
+This is the work the practice is known for in its own fleet—revisions of several hundred files, landed in a day, with the read-back to prove every file changed exactly as intended and nothing else changed at all. The proof page carries the exhibits. 
+Deployment repair—the repair shop 
+Git-based sites break in characteristic ways: a build that fails on a dependency two years out of date, a pipeline that stopped deploying and nobody noticed, a theme update that took the layout with it, a generator upgrade that quietly broke a hundred pages. The agency that sold the site is gone, and the owner is left holding a repo they cannot ship from. 
+This is the repair shop. We diagnose the break at the code level—in the build configuration, the dependency tree, the templates, the deploy pipeline—and repair it: failed builds made green, pipelines restored, stale dependencies brought current, busted themes fixed at the template level so the repair survives the next deploy. Whole deployments fixed, repaired, and updated, shipped as commits, with the read-back to prove the site builds and deploys clean. 
+The boundary is plain: repair, not new development. We do not design new features and we do not do UX work. We make the site you already have work again—and keep it working. 
+Repo content updates & stewardship 
+A Git-based site still needs an editor: new pages written into the tree in the site's own format, stale pages revised in place, redirects tended as URLs move, Search Console and index coverage watched, the build kept honest—and the editing layer itself, whether that is Decap, Tina, Keystatic, Pages CMS, Front Matter, or raw Markdown, kept working for the people who use it. Stewardship is that work on a standing rhythm—updates proposed as branches or commits with plain-English summaries, published on your word, and reported monthly in writing. Your repo's history becomes the complete record of everything done to your site, which is more than any dashboard agency has ever handed a client. 
+Migration of content into git 
+If your content is trapped in a database, a page builder, or a retired CMS and you want the speed, security, and ownership of a flat-file site, we move the content—not just the pages. Posts, pages, images, metadata, and URL history extracted, converted to Markdown and data files, rebuilt in a modern generator (Hugo, Eleventy, Astro, Jekyll), with redirects mapped one for one so the search equity you have already earned arrives with you. The deliverable is a repo you own outright, that any competent developer can pick up, and that no vendor can hold hostage. 
+Every engagement starts with the audit —a flat $750 diagnostic before any larger work is quoted. Pricing · chris@gerriscorp.com
+
+
+---
+
+# Stacks—Gerris.io: Hugo, Jekyll, Eleventy, Astro, Next.js, and Every Repo-Based Stack We Work In
+Source: https://gerris.io/stacks/
+
+Stacks—Gerris.io: Hugo, Jekyll, Eleventy, Astro, Next.js, and Every Repo-Based Stack We Work In 
+The stacks we work in 
+Nobody searches for "repo-native website operations." They search for the name of the thing they are stuck with—"Hugo site broken," "Eleventy build failing," "who can fix a Jekyll site"—because the stack is the vocabulary the owner has. This page names the ecosystem this practice works in, family by family, in the words owners actually use. If your site builds from files in a repository, it is in scope, whether or not its name appears below. 
+Static site generators 
+The majors: Jekyll (Ruby, Liquid templates, native to GitHub Pages), Hugo (Go, famously fast), Eleventy —11ty—(Node, every template language at once), Astro (islands architecture, near-zero shipped JavaScript), Next.js and Nuxt (React and Vue meta-frameworks, run static or server-rendered), SvelteKit , and Gatsby (React and GraphQL, now in maintenance mode under Netlify). The working long tail: Hexo , Zola (Rust, single binary), Pelican and Nikola (Python), Middleman and Bridgetown (Ruby, the Jekyll lineage), Metalsmith , Lume (Deno), and the PHP generators— Jigsaw , Sculpin , Cecil , HydePHP —plus Lektor and the hand-rolled Markdown folders with no product name at all. 
+How owners of these sites get stuck: the build fails after a version bump and nobody on staff reads the error. A theme was installed in 2021 and its maintainer moved on. The generator itself was abandoned mid-version—Gatsby in maintenance mode, Gridsome and Scully unmaintained—and every update since has been a risk nobody wants to take, so the site froze. Or the developer who chose the stack left, and the agency that replaced them keeps asking where the WordPress login is. A frozen generator site is this practice's home turf: diagnosis in the tree, repair at the template and dependency level, the build made green again. 
+Documentation generators and wikis 
+Docusaurus , MkDocs and its Material theme, VitePress and its predecessor VuePress , Starlight on Astro, Sphinx , mdBook , and GitBook-shaped trees, alongside hand-maintained wikis in plain Markdown. Documentation properties rot at scale: three versions of the docs indexed side by side, orphaned pages no navigation reaches, a redirect archaeology nobody dares disturb, and thousands of thin utility pages diluting the pages that matter. All of it is pattern work in a tree—find the generating template, fix the pattern once, verify across the whole property. 
+Flat-file CMS 
+Grav , Kirby , and Statamic (flat-file first, Laravel underneath) lead the family; the long tail is deep— Bludit , Pico , HTMLy , WonderCMS , Flextype , Automad , Yellow , Typemill , GetSimple , FlatPress , and dozens of smaller file-based systems, most of them PHP, all of them storing content as files on disk instead of rows in a database. These sites were usually set up by one freelancer with good taste, and they outlive the arrangement: the freelancer is gone, the admin panel is a version behind, and no mainstream agency will touch a CMS it has never heard of. The content is files. The structure is files. Everything the site needs done is file work, and file work is the whole practice. 
+Git-based editors and CMS layers 
+The editing layer that lets non-developers change a repo site: Decap CMS (the former Netlify CMS), Sveltia CMS (its Svelte rewrite, same config), TinaCMS , Keystatic , Pages CMS , Front Matter CMS inside VS Code, CloudCannon , Stackbit , Outstatic , Nuxt Studio . And the cautionary tale: Forestry , a beloved Git CMS, shut down in 2023 and stranded every site whose editors depended on it—those sites still exist, their content intact in their repos, their owners locked out of the only editing screen they ever learned. Editor-layer rot is a standard repair here: a config file that no longer matches the content model, a login flow that died with a deprecated service, an editing screen nobody can reach. The fix is in the repo, where it always was. 
+Headless CMS and content backends 
+Where the content lives in an API and the repo holds the presentation: Contentful , Sanity , Strapi , Directus , Payload , KeystoneJS , Cockpit , Ghost , Storyblok , Hygraph , Prismic —and WordPress itself, run headless through WPGraphQL or the REST API, feeding a static front end. The characteristic failure is at the seam: the content model drifted, the front end and the CMS blame each other, and nobody owns the join. This practice works both sides of that seam—the content structure and answer-readiness on the CMS side, templates, metadata, and build behavior on the repo side—and says plainly which side a given problem lives on. 
+Repositories and forges 
+GitHub , GitLab , and Bitbucket host most of the work; the self-hosted and independent forges— Gitea , Forgejo and Codeberg , SourceHut , Radicle , Azure Repos —are equally at home here, because Git is Git and the operations layer does not change with the host. The stuck-owner problems in this family are about custody, not code: the repo sits in a departed developer's personal account, the history is a thousand commits that say "fix," access was granted once to someone nobody can name. Custody and access archaeology—who owns this, who can merge, what is actually in here—is audit work, and it comes before everything else. 
+Build pipelines and CI 
+GitHub Actions , GitLab CI/CD , Bitbucket Pipelines , Azure Pipelines , CircleCI , Travis CI , Jenkins , and the host-native builders—Netlify Build, Vercel's build system, Cloudflare Pages builds—plus Dependabot and Renovate keeping dependencies current. A repo site's pipeline is its printing press, and presses break quietly: a workflow pinned to a Node or Ruby version the host no longer offers, a build that has been red for months while the old deploy keeps serving, a dependency alert everyone learned to ignore. Pipeline repair—reading the workflow file, the lockfile, and the build log, and making the press run clean—is repair-shop work in its purest form. 
+Hosting and deploy targets 
+GitHub Pages and GitLab Pages , Netlify , Vercel , Cloudflare Pages , Render , Railway , Fly.io , Firebase Hosting , AWS Amplify , Azure Static Web Apps , DigitalOcean App Platform , Surge , Codeberg Pages , and the roll-your-own standard, S3 with CloudFront . Owners get stranded here in a specific way: the site deploys, or stopped deploying, for reasons recorded only in a dashboard nobody has the login for; preview and production diverged; a domain or DNS change quietly took the deploy chain with it. The deploy target is part of the site, and it is in scope like everything else in the chain. 
+Languages and templates 
+Owners name these when the error message names them, so they are named here too. The code: JavaScript and TypeScript (with JSX, TSX, and MDX), PHP , Ruby , Go , Python , Rust . The templates those languages drive: Liquid (Jekyll, Eleventy), Twig (Grav, Craft-shaped trees), Nunjucks , Handlebars , EJS , Blade , Jinja —and the YAML front matter sitting on top of half the content files on the web, one bad indent away from a failed build. This practice reads the code your site is actually written in; a Liquid syntax error, a Twig template that broke in an upgrade, a front-matter file that will not parse are diagnoses, not mysteries. 
+The questions owners actually ask 
+"My Hugo site is broken—who can fix it?" We can. A broken Hugo site is almost never a lost cause; it is a build that fails on a version change, a theme conflict, or a config error, and all three are diagnosed in the repo and repaired at the source. That is the core of this practice: git-based sites fixed in the repo, verified by read-back, starting with a flat $750 audit that names the break and the repair price before you commit. 
+"How do I update my Jekyll website?" If the site is yours and you cannot update it, the honest answer is that you should not have to learn Jekyll to change your own website. A Jekyll site is Markdown and templates in a repo, usually on GitHub Pages. We make the updates for you—content, navigation, redirects—as commits with plain-English summaries, or we repair whatever is stopping you from editing and hand it back working. Either way it starts with the audit. 
+"My Gatsby build keeps failing." Gatsby is in maintenance mode, so its plugin ecosystem rots a little more each year and builds fail on dependency conflicts unrelated to your content. The site is not dead. The choices are repair in place—pin and patch what it needs to ship—or migration of the content, URLs intact, into a maintained generator like Astro or Eleventy. We do both, and the audit says which one your site calls for. 
+"I inherited a Next.js site and can't change anything." Then you own the most common problem in this practice: a site that deploys from a repo nobody explained, built by people who are gone. The first job is custody—whose repo, who can deploy, what the build does. After that, the site can be run from the repo indefinitely: updates, search and answer-engine work, repairs, all as readable commits. You do not need a rebuild to get control of your own website back. 
+"Who maintains Eleventy sites?" We do. Eleventy—11ty—sites strand owners because the failure messages are written for developers and the developer left. We repair the build (dependency rot and template errors, usually), then maintain the site on a rhythm if you want it off your desk: updates as commits, the index watched, a written report monthly. 
+"Hey, my website is built on WordPress but it isn't WordPress anymore." Asked out loud, often, about headless setups: WordPress or another CMS holding content, a static front end doing the showing. The problem is the seam—each side's people blame the other. We work both sides and tell you which side a problem lives on before it gets fixed, or billed, on the wrong one. 
+Not listed? Probably still in scope 
+The taxonomy behind this page runs past a thousand named tools, and the long tail of repo-based stacks is longer than any page can carry. The test is architectural, not alphabetical: if your website is files in a repository, built and deployed from that repository, the operations layer—content, structure, metadata, index, repair—is the same work whatever the badge on the generator says. Name your stack in the first email; the answer about scope will be just as plain as this page. 
+Start with the audit. A flat-fee diagnostic of your repo and your search presence, whatever your stack: what the engines see, where the duplication lives, and the prioritized plan. See pricing or write to chris@gerriscorp.com .
+
+
+---
+
+# Proof—Gerris.io: Fleet Exhibits from Repo-Native Operations
+Source: https://gerris.io/proof/
+
+Proof—Gerris.io: Fleet Exhibits from Repo-Native Operations 
+Proof 
+This practice runs its own fleet the way it proposes to run yours—every property a repository, every change a commit, every claim checkable against the record. Three exhibits from the practice's own sites, verifiable in the commit history, and two more from client work, anonymized the way client work is always presented here. 
+Exhibit 1—The 682-file revision 
+One code removal, executed across an entire property in a single operation. A third-party advertising loader had to come out of a large published site—out of the build, out of every generated page, out of the seller-authorization file—without disturbing a decade of content around it. 
+The revision regenerated and republished 682 files . Every file was checked after the push: the loader's code appears nowhere in the rebuilt tree, the emptied authorization file serves empty, and the homepage and article pages serve their current content untouched. A companion property's removal ran the same week: 374 files, the same verification. 
+682 files · zero residual references · verified by read-back, December 2026 
+This is the shape of holistic work in a repo: the change is defined once, applied everywhere it applies, and proven complete by reading the result—not by sampling three pages and hoping the other six hundred followed. 
+Exhibit 2—The 14 GB rescue 
+A workspace cleanup that treated uncommitted work as sacred. Fourteen gigabytes of accumulated working trees—overlapping clones, per-piece build copies, a dozen full replicas of the same sites—had to go. Before a single tree was deleted, each was checked for work that existed nowhere else: unpushed commits, uncommitted drafts, loose files. 
+The check found real work hiding in the pile, including a finished, never-published article section sitting in a scratch folder. Everything unique was bundled and preserved in an archive repository first; only then were the trees destroyed. Roughly 30 GB reclaimed, zero work lost. 
+317 files preserved before deletion · 14 GB removed · December 2026 
+Repositories make this discipline possible: because every state of the work is a commit, "is this safe to delete?" is a question with an answer, not a guess. 
+Exhibit 3—The standing record 
+The fleet itself. The practice's own properties—a consultancy site, an AI-search practice site, a daily news site publishing multiple editions a day, a weblog, and a show site—are all static, all Git-based, all maintained through the same operations sold here: content updates as commits, sitewide revisions as engineered passes, corrections appended to the published page with the date and the reason, never silently edited in. 
+Five live properties · daily commit activity · every change attributable and reversible 
+When a dashboard agency shows you a portfolio, you see screenshots. Here the portfolio is the working record: dated, diffed, and still running. 
+Exhibit 4—The recovery, for a client 
+A California therapy practice with a large site and a traffic problem. The practice's website had grown for years on top of its own history: legacy addresses layered over current ones, a sitemap system that pointed in circles, feeds answering requests they should have refused, and internal linking that buried the pages the practice is actually found for. 
+The recovery ran as repository work, not dashboard work. The redirect architecture was rebuilt so every legacy address lands once, in the right place, with no chains and no loops. The sitemap tangle—index files, numbered files, compressed versions—was consolidated onto a single clean sitemap and verified address by address. Dead feeds were closed properly. And the internal linking was rebuilt so the site's own structure points at the pages that matter. Hundreds of files changed across the engagement, the whole site revised end to end, each result read back live before it was called done. 
+Whole-site technical SEO recovery · redirect, sitemap, and internal-linking rebuilds · verified by read-back, 2026 
+Client names stay out of the exhibits. The work pattern is the exhibit: diagnose in the open, change the whole site where the whole site is the problem, and prove the result by reading it back. 
+Exhibit 5—The sprint, on a client's pipeline 
+A national insurance-quote site, built in Next.js and deployed on Vercel. A pure Git pipeline: the repository is the site, and a push is a deployment. The site had the diseases of its kind—page templates so alike that search engines treated distinct pages as near-duplicates of each other, thin structured data, and indexation stalled against the size of the catalog. 
+The sprint ran the way the pipeline invites. A repo-native SEO pass—template differentiation so each page type stands on its own, a full schema pack, and indexation recovery—delivered entirely as commits on a branch. Every change carried a Vercel preview URL, so the client's own side could inspect the exact rendered result, page by page, before anything merged. They did the QA. They pulled the merge lever. Nothing went live uninspected. 
+Repo-native SEO sprint · template differentiation, schema pack, indexation recovery · branch + preview delivery, client-merged 
+That delivery shape is the point. On a Git-pipeline site the client never takes the work on faith: they read the diff, open the preview, and merge when they are satisfied. 
+Your site can be run this way. The audit is the first step—a flat $750 read of your repo and your search presence, with the plan in writing. Pricing · chris@gerriscorp.com
+
+
+---
+
+# Process—Gerris.io: Read, Branch, Commit, Verify
+Source: https://gerris.io/process/
+
+Process—Gerris.io: Read, Branch, Commit, Verify 
+Process: read, branch, commit, verify 
+Four steps, the same on a one-line correction and a six-hundred-file revision. The process is the product: it is why work in a repository can be trusted in a way dashboard work cannot. 
+1. Read 
+Every engagement starts by reading—your repo, your build, your Search Console, your current search and answer-engine presence. The audit is this step, formalized: a defined question, the evidence, the cause, and a prioritized plan with an owner for each item. Nothing is changed during the read. You get the findings in writing whether or not any further work follows, and the plan is yours to hand to anyone. 
+2. Branch 
+Work is proposed, never imposed. Substantive changes are prepared on a branch or as a staged set of files, with a plain-English summary of what changes and why. You see the actual diff—the lines added, the lines removed—before anything touches your live site. Your approval is the gate; a change you have not seen does not ship. This is the discipline the practice runs on its own properties, where the same rule protects a decade of published work. 
+3. Commit 
+Approved work lands as commits with messages that say what changed and why. Not "updates," not a silent overwrite at midnight—the commit message is the memory of the site, and it is written to be read by whoever maintains the site after us, including you. Deploys follow your pipeline: GitHub Pages, Netlify, Vercel, Cloudflare Pages, or your own build. If your site has no pipeline yet, establishing one is part of the early work. 
+4. Verify 
+A change is not done when it is pushed. It is done when it is read back: the live page fetched and checked, the file count confirmed, the thing that was supposed to be gone searched for and found absent. Verification results are reported with the work—URLs, counts, and the checks run. When a verification fails, that is reported too, in the same message, with the fix. The standard is simple: nothing is reported done that has not been seen done. 
+What you hold at the end 
+Everything. The repo is yours, the history is yours, the documentation of every decision sits in the commit record and the written reports. There is no proprietary dashboard to lose access to and no export to beg for. If the engagement ends, your site keeps every improvement and the complete account of how it got them—which is exactly how it should be, and exactly how a Git-based site wants to be run. 
+Begin at step one. The audit is a flat $750. Pricing · chris@gerriscorp.com
+
+
+---
+
+# Pricing—Gerris.io: The $750 Audit, Flat Repairs, Revisions on Inquiry
+Source: https://gerris.io/pricing/
+
+Pricing—Gerris.io: The $750 Audit, Flat Repairs, Revisions on Inquiry 
+Pricing 
+Defined work carries a defined price. The card below is the standing one; engagements are quoted against it, in writing, before anything begins. Engagement Price What it is The Repo & Search Audit $750 flat The entry point for everything. A full read of your repository, build, index state, and answer-engine presence: what the engines see, where the duplication and thin content live, what is broken, and the prioritized plan with an owner for each item. Delivered as a written report. Yours to keep and hand to anyone, whether or not we work together afterward. One-problem repair $500 flat One defined problem, fixed: the redirect chain, the sitemap fault, the template that generates the clones, the metadata standard missing on one section. Scoped in writing, shipped as commits, verified by read-back. Whole-site repair $750 flat The defined repair applied across the whole property—every template, every section, the full tree—when the problem is sitewide but the fix is known. Holistic revisions On inquiry Sitewide changes of substance: restructures, rebrands, code removals, duplication consolidation across thousands of pages, migrations of content into git. Scoped against the audit, priced flat per revision, never by the hour. If the work cannot be defined, it is not quoted until it can be. Stewardship From $500/mo The standing service: content updates in the repo, AEO/AIO presence management, Search Console watch, redirect care, and a written monthly report of everything done. Cancel on a month's notice; the repo and its history are yours throughout. 
+Terms, plainly 
+No hourly meter on defined work. If a job can be scoped, it is priced flat. Hourly billing survives only where the scope genuinely cannot be known in advance, and then with a cap agreed in writing. 
+No refunds. Fees are earned by the work itself. Platform outcomes—rankings, citations, index decisions—are never guaranteed with the practice's money, because they are not the practice's to grant. What is guaranteed is the work: done as specified, shipped as commits, verified by read-back. 
+The audit comes first. Larger work is quoted from evidence, not from a sales call. The $750 is credited to nothing and obligates you to nothing; it buys the map. 
+Order the audit. Write to chris@gerriscorp.com with your repo or site URL and the question you want answered.
+
+
+---
+
+# FAQ—Gerris.io: Questions from Owners of Git-Based Websites
+Source: https://gerris.io/faq/
+
+FAQ—Gerris.io: Questions from Owners of Git-Based Websites 
+FAQ 
+For owners of Git-based websites—the questions that come up before the audit, answered the way they are answered in email. 
+My site is Hugo / Jekyll / Eleventy / Next.js / Astro. Is it in scope? 
+Yes—those are the home generators of this practice, along with SvelteKit, Gatsby, and plain hand-maintained HTML. If the site builds from a repository of files, whatever the framework, the operations layer is the same: content, structure, metadata, and index, managed in the tree. The practice's own fleet runs several of these stacks side by side. 
+What access do you need? 
+Repository access at the level the work requires—read access for the audit; write access on a branch, or collaborator access, for engagements. Search Console and analytics read access for the search side. Nothing else: no hosting root, no registrar, no credentials beyond the work. Access is granted by you, can be scoped to a single repo, and can be revoked the day the engagement ends. 
+Can a change break my site? 
+Changes are built before they deploy, proposed as diffs for your approval on anything substantive, and every commit can be reverted in one step—that is the structural advantage of Git over a live dashboard, where a bad edit is simply gone over. The verification step exists because "it built" is not the same as "it worked": live pages are fetched and checked after every push. 
+My documentation site / wiki is enormous. Does that change anything? 
+It makes the repo approach worth more, not less. Doc properties—Docusaurus, MkDocs, VitePress, GitBook-shaped trees, and hand-rolled wikis—suffer the classic scale diseases: orphaned pages, stale versions indexed beside current ones, redirect archaeology, and search presence diluted by thousands of thin utility pages. All of it is pattern work in a tree, which is precisely what this practice does. Size is scoped in the audit and priced flat. 
+What is programmatic duplication, and how do I know if I have it? 
+Pages generated from templates and data that differ from each other by one variable—a city name, a tag, a product attribute—until the site carries hundreds or thousands of near-clones. The symptoms: index coverage far larger than your real page count, Search Console reporting crawled-not-indexed in bulk, and your important pages competing against your own thin ones. The audit counts it exactly: real pages versus generated pages, and which template produces which set. 
+Do you work with headless and API-driven setups? 
+Yes. Where content lives in a headless CMS and the repo holds the presentation, the operations work splits accordingly: content structure and answer-readiness on the CMS side, templates, metadata, and build behavior on the repo side. Where a git-based CMS (Decap, Tina, Keystatic) commits edits back to the repo, the whole thing is one tree again, and simpler for it. 
+Is this development? Will you build my new feature? 
+No, and that boundary is deliberate. This is the content-and-search operations layer: what the site says, how it is structured, and how engines read it. Feature development, application work, and design builds belong to your developers. What this practice hands them, when a fix is genuinely code, is a written, evidence-backed specification—defined question, cause, and acceptance test—instead of a ticket that says "SEO stuff." 
+Why flat pricing instead of hourly? 
+Because repo work is definable. A change that touches 682 files sounds enormous and prices absurdly by the hour; defined as one engineered revision, it is a flat fee and a day's work. Flat pricing also puts the risk where it belongs: if a scoped job runs long, that is the practice's problem, not a meter running on your desk. 
+What do I receive at the end of an engagement? 
+The commits, the written reports, and the verification record—plus a repository whose history explains itself. There is nothing to export and nothing held back. Clients who leave take every improvement with them; that is stated here because it is the term the practice would want in writing from its own vendors. 
+My Hugo site is broken—who can fix it? 
+We can. A broken Hugo site is usually a build problem, not a lost cause: a Hugo version bump that changed template behavior, a theme that stopped working, a config or front-matter error that fails the whole build. We diagnose it in the repo—build log, templates, config, dependency state—and repair it at that level, so the site builds and deploys clean again. That is the repair shop's core work, and it starts with the flat $750 audit, which tells you exactly what is broken and what the repair costs before you commit to it. 
+How do I update my Jekyll website? I don't know how it works. 
+You don't have to learn it—that is what stewardship is for. A Jekyll site is Markdown files, Liquid templates, and a build, usually on GitHub Pages. We make the updates in the repo for you: new pages, revised pages, navigation, redirects, shipped as commits with plain-English summaries, published on your word. If you want to keep editing yourself, we can also repair whatever is stopping you—a broken build, a theme problem, a GitHub Pages failure—and hand it back working. Either way, the first step is the audit. 
+My Gatsby build keeps failing. Is my site dead? 
+No. Gatsby is in maintenance mode under Netlify, which means the ecosystem around it—plugins, starters, the GraphQL data layer—rots a little more every year, and builds fail on dependency conflicts that have nothing to do with your content. Two honest options: repair the build in place, pinning and patching what the site needs to ship again; or migrate the content—posts, pages, images, URLs—into a maintained generator like Astro, Eleventy, or Hugo, with redirects mapped one for one. We do both, and the audit tells you which one your site actually calls for. 
+I inherited a Next.js site and I can't change anything on it. Help. 
+This is the most common story in the practice. The site was built by a developer or an agency that is gone, it deploys from a repo nobody walked you through, and every agency you call asks for a WordPress login that does not exist. We start with custody: whose repo is it, who can deploy, what does the build actually do. Then we run the site from the repo—content updates, SEO and answer-engine work, repairs—while you keep ownership of everything. Nothing needs to be rebuilt for you to be able to change your own website again. 
+Who maintains Eleventy sites? My 11ty build is failing and my developer left. 
+We do. Eleventy sites strand their owners in a particular way: the tool is simple, but the site is a Node project—package versions, template engines, data files—and when the build breaks, the error messages are written for developers. We read them. We repair the build (dependency rot and template errors are the usual causes), then maintain the site on a standing rhythm if you want it off your desk: updates as commits, index and Search Console watched, a written report monthly. Start with the audit; it is scoped flat, whatever the size of the tree. 
+My Astro site broke after an update. Can it be fixed without rebuilding? 
+Almost always, yes. Astro moves fast, and a major-version upgrade can break content collections, integrations, or image handling in ways that look catastrophic and are usually a handful of changes in config and templates. We diagnose against the build output, repair at the source, and verify the whole site—not just the page that failed—before it deploys. Rebuilding is the last resort in this shop, not the opening offer; the audit establishes whether your site needs repair or something larger. 
+Hey—my website is built on Hugo and I can't update it. What do I do? 
+(Asked out loud, to a voice assistant, more often than you'd think.) You find someone who works in the repo. A Hugo site has no admin panel to log into; it is files—Markdown content, templates, a config—built and deployed from a repository on GitHub, GitLab, or Bitbucket. Gerris runs sites like yours from the repo: we make the updates as commits, fix the build if it is broken, and report in writing. Write to chris@gerriscorp.com with your repo address and what you are trying to change; the flat $750 audit is where it starts. 
+My content is in WordPress but my site is a static front end. Who handles that? 
+We do—it's the headless pattern, and it is common: WordPress (or Contentful, Sanity, Strapi) holds the content, a generator or framework builds the site, and the two meet at an API. When something is wrong, the WordPress people blame the front end and the front-end people blame WordPress. We work both sides of the seam: content structure and answer-readiness in the CMS, templates, metadata, and build behavior in the repo—and we tell you plainly which side a given problem lives on before anyone is billed for fixing the wrong one. 
+A question not covered here? Ask it directly: chris@gerriscorp.com . The audit—flat $750—is where most engagements begin: pricing .

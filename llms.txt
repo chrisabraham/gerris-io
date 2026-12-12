@@ -16,6 +16,8 @@ Generators: Jekyll, Hugo, Eleventy (11ty), Astro, Next.js, Nuxt, SvelteKit, Gats
 - [Pricing](https://gerris.io/pricing/): Audit $750 flat; one-problem repair $500 flat; whole-site repair $750 flat; holistic revisions on inquiry; stewardship from $500/mo. No refunds; fees are earned by the work.
 - [FAQ](https://gerris.io/faq/): For owners of Hugo, Jekyll, Eleventy, Next.js, Astro, and Gatsby sites—including broken builds, failing deploys, and inherited sites—plus documentation properties.
 
+Full text of every page, word for word: [llms-full.txt](https://gerris.io/llms-full.txt)
+
 ## Contact
 
 Chris Abraham, Gerris · Arlington, Virginia · chris@gerriscorp.com · +1 202-352-5051

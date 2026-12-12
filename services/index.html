@@ -26,7 +26,7 @@
 
 <h1>Services</h1>
 
-<p class="lede">Everything below is work on the content-and-search layer of a Git-based website—the words, the structure, the metadata, the internal links, the index. Not development. Your repo is the workshop; every deliverable lands as commits you can read.</p>
+<p class="lede">Everything below is work on a Git-based website—the words, the structure, the metadata, the internal links, the index, and the machinery that ships it when that machinery breaks. Think of it as a repair shop for git-based sites, not a dev shop: we fix, repair, and update the site you have—we don't build new products or do UX work. Your repo is the workshop; every deliverable lands as commits you can read.</p>
 
 <h2>AEO/AIO content management</h2>
 
@@ -45,6 +45,14 @@
 <p>Some changes are everywhere at once: a service renamed across four hundred pages, a tracking or advertising code removed from every template, a metadata standard applied to a decade of posts, an internal-linking pass across the whole archive. Done by hand, this is months. Done in the repo, it is one engineered revision: planned against the tree, executed across every file it touches, built, and verified against the output before it deploys.</p>
 
 <p>This is the work the practice is known for in its own fleet—revisions of several hundred files, landed in a day, with the read-back to prove every file changed exactly as intended and nothing else changed at all. <a href="/proof/">The proof page</a> carries the exhibits.</p>
+
+<h2>Deployment repair—the repair shop</h2>
+
+<p>Git-based sites break in characteristic ways: a build that fails on a dependency two years out of date, a pipeline that stopped deploying and nobody noticed, a theme update that took the layout with it, a generator upgrade that quietly broke a hundred pages. The agency that sold the site is gone, and the owner is left holding a repo they cannot ship from.</p>
+
+<p>This is the repair shop. We diagnose the break at the code level—in the build configuration, the dependency tree, the templates, the deploy pipeline—and repair it: failed builds made green, pipelines restored, stale dependencies brought current, busted themes fixed at the template level so the repair survives the next deploy. Whole deployments fixed, repaired, and updated, shipped as commits, with the read-back to prove the site builds and deploys clean.</p>
+
+<p>The boundary is plain: repair, not new development. We do not design new features and we do not do UX work. We make the site you already have work again—and keep it working.</p>
 
 <h2>Repo content updates &amp; stewardship</h2>
 

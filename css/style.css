@@ -96,3 +96,6 @@ main.flush{padding-top:0}
 .proof{background:var(--bar);border-bottom:1px solid var(--rule);padding:.85rem 0;font-size:.95rem}
 .proof p{margin:0;max-width:none}
 @media (max-width:640px){ .hero{padding:3rem 0 2.4rem} }
+
+.next{border-top:1px solid var(--rule);padding-top:1rem;margin-top:2rem;font-size:.95rem;color:var(--muted)}
+.next strong{color:var(--ink)}

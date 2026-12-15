@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Gerris — Notes From the Repair Shop</title>
+  <link href="https://gerris.io/blog/"/>
+  <link rel="self" href="https://gerris.io/atom.xml"/>
+  <id>https://gerris.io/blog/</id>
+  <updated>2026-12-12T14:00:00-05:00</updated>
+  <subtitle>Notes from the repair shop for git-based websites: stuck JavaScript sites, broken builds and pipelines, programmatic duplication, and repo stewardship.</subtitle>
+  <entry>
+    <title>From Clones to Cousins: Differentiating Programmatic Pages</title>
+    <link href="https://gerris.io/blog/from-clones-to-cousins/"/>
+
+    <id>https://gerris.io/blog/from-clones-to-cousins/</id>
+    <published>2026-12-12T14:00:00-05:00</published>
+    <updated>2026-12-12T14:00:00-05:00</updated>
+    <summary>One template, a thousand cloned pages, and an index that keeps only one of them. How Gerris differentiates programmatic pages in passes, clones to cousins.</summary>
+  </entry>
+  <entry>
+    <title>Stuck With a JavaScript Site: Notes From the Repair Shop</title>
+    <link href="https://gerris.io/blog/stuck-with-a-javascript-site/"/>
+
+    <id>https://gerris.io/blog/stuck-with-a-javascript-site/</id>
+    <published>2026-12-12T14:00:00-05:00</published>
+    <updated>2026-12-12T14:00:00-05:00</updated>
+    <summary>Sold a JavaScript site and now stuck with it? How owners get frozen out of their own repo sites—and how the repair shop repairs and stewards them.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,23 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Gerris \u2014 Notes From the Repair Shop",
+  "home_page_url": "https://gerris.io/blog/",
+  "feed_url": "https://gerris.io/feed.json",
+  "description": "Notes from the repair shop for git-based websites: stuck JavaScript sites, broken builds and pipelines, programmatic duplication, and repo stewardship.",
+  "items": [
+    {
+      "id": "https://gerris.io/blog/from-clones-to-cousins/",
+      "url": "https://gerris.io/blog/from-clones-to-cousins/",
+      "title": "From Clones to Cousins: Differentiating Programmatic Pages",
+      "summary": "One template, a thousand cloned pages, and an index that keeps only one of them. How Gerris differentiates programmatic pages in passes, clones to cousins.",
+      "date_published": "2026-12-12T14:00:00-05:00"
+    },
+    {
+      "id": "https://gerris.io/blog/stuck-with-a-javascript-site/",
+      "url": "https://gerris.io/blog/stuck-with-a-javascript-site/",
+      "title": "Stuck With a JavaScript Site: Notes From the Repair Shop",
+      "summary": "Sold a JavaScript site and now stuck with it? How owners get frozen out of their own repo sites\u2014and how the repair shop repairs and stewards them.",
+      "date_published": "2026-12-12T14:00:00-05:00"
+    }
+  ]
+}

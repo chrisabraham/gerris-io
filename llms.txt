@@ -23,6 +23,8 @@ Generators: Jekyll, Hugo, Eleventy (11ty), Astro, Next.js, Nuxt, SvelteKit, Gats
 - [FAQ](https://gerris.io/faq/): For owners of Hugo, Jekyll, Eleventy, Next.js, Astro, and Gatsby sites—including broken builds, failing deploys, and inherited sites—plus documentation properties.
 - [Blog](https://gerris.io/blog/): Notes from the repair shop for git-based websites—stuck JavaScript sites, broken builds and pipelines, programmatic duplication, and the stewardship that keeps a repo site running.
 - [Stuck With a JavaScript Site](https://gerris.io/blog/stuck-with-a-javascript-site/): The first note—how owners get sold a JavaScript site and end up stuck with it, and the repair and stewardship the practice does about it.
+- [The Holiday Handover](https://gerris.io/blog/the-holiday-handover/): The third note—when a developer disappears in December, the git access checklist that decides whether a site survives: repo ownership, deploy keys, GitHub Pages settings, and who actually holds the keys.
+- [January Rescue](https://gerris.io/blog/january-rescue/): The fourth note—how a site abandoned after a holiday redesign is recovered from its repository, diagnosis first, as repair of the site that exists and never a redesign pitch.
 - [From Clones to Cousins](https://gerris.io/blog/from-clones-to-cousins/): The second note—how cloned programmatic pages are differentiated in passes at the template and data level, from clones to cousins, until each page stands as its own indexable document.
 
 Full text of every page, word for word: [llms-full.txt](https://gerris.io/llms-full.txt)

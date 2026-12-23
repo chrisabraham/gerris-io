@@ -5,8 +5,22 @@
     <link>https://gerris.io/blog/</link>
     <description>Notes from the repair shop for git-based websites: stuck JavaScript sites, broken builds and pipelines, programmatic duplication, and repo stewardship.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:00:00 -0500</lastBuildDate>
     <atom:link href="https://gerris.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Holiday Handover: When Your Developer Disappears</title>
+      <link>https://gerris.io/blog/the-holiday-handover/</link>
+      <guid isPermaLink="true">https://gerris.io/blog/the-holiday-handover/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:00:00 -0500</pubDate>
+      <description>When your developer disappears in December, your site survives on access: repo ownership, deploy keys, and Pages settings. My git handover checklist.</description>
+    </item>
+    <item>
+      <title>January Rescue: Recovering an Abandoned Site From Its Repo</title>
+      <link>https://gerris.io/blog/january-rescue/</link>
+      <guid isPermaLink="true">https://gerris.io/blog/january-rescue/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:00:00 -0500</pubDate>
+      <description>A holiday redesign gets abandoned in January and the site is left broken. I recover it from the repo—diagnosis first, repair, no redesign pitch.</description>
+    </item>
     <item>
       <title>From Clones to Cousins: Differentiating Programmatic Pages</title>
       <link>https://gerris.io/blog/from-clones-to-cousins/</link>

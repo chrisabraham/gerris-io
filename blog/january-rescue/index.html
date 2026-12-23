@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MSBLNHVG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>January Rescue: Recovering an Abandoned Site From Its Repo</title>
+<meta name="description" content="A holiday redesign gets abandoned in January and the site is left broken. I recover it from the repo—diagnosis first, repair, no redesign pitch.">
+<link rel="canonical" href="https://gerris.io/blog/january-rescue/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gerris.io">
+<meta property="og:title" content="January Rescue: Recovering an Abandoned Site From Its Repo">
+<meta property="og:description" content="A holiday redesign gets abandoned in January and the site is left broken. I recover it from the repo—diagnosis first, repair, no redesign pitch.">
+<meta property="og:url" content="https://gerris.io/blog/january-rescue/">
+<meta property="og:image" content="https://gerris.io/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerris.io: repo-native website operations. Content and search for Git-based sites.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="January Rescue: Recovering an Abandoned Site From Its Repo">
+<meta name="twitter:description" content="A holiday redesign gets abandoned in January and the site is left broken. I recover it from the repo—diagnosis first, repair, no redesign pitch.">
+<meta name="twitter:image" content="https://gerris.io/social-card.png">
+<meta name="theme-color" content="#bc4c00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://gerris.io/blog/january-rescue/#article",
+  "url": "https://gerris.io/blog/january-rescue/",
+  "headline": "January Rescue",
+  "description": "A holiday redesign gets abandoned in January and the site is left broken. I recover it from the repo—diagnosis first, repair, no redesign pitch.",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "author": {
+    "@id": "https://gerris.io/#chris-abraham"
+  },
+  "publisher": {
+    "@id": "https://gerris.io/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://gerris.io/#website"
+  },
+  "image": "https://gerris.io/social-card.png",
+  "inLanguage": "en"
+}
+</script>
+<link rel="stylesheet" href="/css/style.css">
+<link rel="alternate" type="application/rss+xml" title="Gerris — Notes From the Repair Shop (RSS)" href="/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Gerris — Notes From the Repair Shop (Atom)" href="/atom.xml">
+<link rel="alternate" type="application/feed+json" title="Gerris — Notes From the Repair Shop (JSON Feed)" href="/feed.json">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="masthead">
+    <a class="wordmark" href="/">Gerris<span>.io</span></a>
+    <div class="tagline">Repo-native website operations</div>
+  </div>
+  <nav class="site">
+    <a href="/">Home</a>
+    <a href="/services/">Services</a>
+    <a href="/stacks/">Stacks</a>
+    <a href="/proof/">Proof</a>
+    <a href="/process/">Process</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/faq/">FAQ</a>
+    <a href="/about/">About</a>
+    <a href="/blog/">Blog</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<h1>January Rescue</h1>
+
+<p class="small">December 22, 2026 · Chris Abraham</p>
+
+<p class="lede">Every January I hear some version of the same story. A redesign was promised for the holidays. Work started, the old site came apart, the new one went halfway up—and then the project stopped. The developer went quiet, the agency moved on, and the owner came back from the break to a site that is neither the old one nor the new one. I am a mechanic for git-based websites—I fix git AMGs—and a half-finished redesign abandoned in a repository is not a disaster. It is a diagnosis away from being a repair.</p>
+
+<h2>What an abandoned redesign actually looks like</h2>
+
+<p>It rarely looks like nothing. It looks like a branch that was never merged, or worse, a merge that was. The homepage carries the new design and the inside pages carry the old one. The navigation points at pages that were planned and never written. The build fails on a dependency the redesign needed and the old site never did. Or the build passes and the deploy quietly serves a site with placeholder text, broken images, and a contact page that goes nowhere. The owner sees a mess and assumes the site has to start over. I see a repository, and a repository remembers everything—including the site as it was before anyone touched it.</p>
+
+<h2>Diagnosis first: the repo tells the story</h2>
+
+<p>My first job is not to fix anything. It is to read the history. The commit log shows when the redesign started, what it changed, and where it stopped. I find the last commit where the site was whole—the last known good state—and I mark it. Everything after that commit is evidence: which templates were replaced, which pages were deleted, which settings moved. That read is the diagnosis, and I put it in writing before I change a line, because an owner who has just been abandoned deserves to know exactly what state their site is in and exactly what I propose to do about it.</p>
+
+<p>The diagnosis answers three questions. Can the last good version be restored cleanly? What did the redesign change that is worth keeping? And what is broken right now, in the live site, that a visitor or a search engine can see? The answers decide the repair. Sometimes the right move is a straight restoration. Sometimes the redesign got far enough that finishing its mechanical work—wiring the navigation, replacing the placeholders, making the build green—is less disruptive than rolling back. I do not decide that on taste. The repo decides it, on evidence.</p>
+
+<h2>The recovery: repair, from the repo</h2>
+
+<p>If we restore, the work is a revert or a fresh branch from the last good commit, published and verified live—your old site back, whole, with the redesign preserved on its own branch where it harms nothing. Nothing is deleted. If the redesign's author ever resurfaces, their work is still there to be judged. If we finish instead, the work is mechanical, not creative: I fix the build, complete the template changes the redesign started, write or restore the pages the navigation promises, and remove every trace of placeholder text before anything ships.</p>
+
+<p>Either way, the repair ships as commits you can read, on a branch you can preview, and it is not done when I say it is done. It is done when the live site has been read back and checked—pages loading, links resolving, forms working, the build green. A site that was abandoned once should never again rest on somebody's assurance that it is fine.</p>
+
+<h2>What I will not pitch you</h2>
+
+<p>I am not a web developer and I am not a designer, and January is when owners get sold a second redesign to fix the first one. I will not do that. My trade is the site that exists: diagnose it, repair it, get it whole and publishing again. If the recovered site later needs design work, that is another trade and another person, and I will say so plainly. What I will not do is use a bad December as an opening to sell you a new website. The site you already paid for is sitting in the repo. My job is to hand it back to you working.</p>
+
+<h2>After the rescue</h2>
+
+<p>An abandoned site usually has a second wound under the first: it was only ever one person deep. So the rescue ends with custody. The repo under your account, the access list written down, the deploy path documented—the handover that should have happened before the holidays, done now, while the lesson is fresh. After that, stewardship is the standing answer: the build kept honest, the content kept current, and a written record of every change, so no January ever starts with a mystery again.</p>
+
+<div class="cta">
+  <p><strong>Come back to a broken site?</strong> Start with the audit—a flat $750 read of your repo and your search presence, with the plan in writing. <a href="/pricing/">Pricing</a> · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a></p>
+</div>
+
+<p class="next"><strong>Suggested next:</strong> <a href="/blog/the-holiday-handover/">The Holiday Handover</a>—the git access checklist that decides whether your site survives a developer disappearing in December.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>Gerris · Arlington, Virginia · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a> · +1 202-352-5051 · A Gerris practice, alongside <a href="https://gerris.ai">gerris.ai</a> and <a href="https://gerriscorp.com">gerriscorp.com</a></p>
+</div>  <div class="wrap">
+    <div class="ml-embedded" data-form="ElPrLi"></div>
+  </div>
+</footer>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2863978');
+</script>
+<!-- End MailerLite Universal -->
+</body>
+</html>

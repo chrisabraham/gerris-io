@@ -267,6 +267,8 @@ FAQ —Questions from owners of Git-based websites, answered in their words.
 Blog —Notes from the repair shop for git-based websites. 
 Stuck With a JavaScript Site —How owners end up stuck with a JavaScript site, and what the repair shop does about it. 
 From Clones to Cousins —How cloned programmatic pages are differentiated in passes until each page indexes on its own. 
+The Holiday Handover —The git access checklist that decides whether your site survives a developer disappearing in December. 
+January Rescue —How a site abandoned after a holiday redesign is recovered from its repository. 
 Start with the audit. A flat $750 diagnostic of your repo and your search presence, with the plan in writing. Pricing · chris@gerriscorp.com 
 Suggested next: Home —the front door—who Gerris is, who Chris Abraham is, and what this practice does.
 
@@ -435,6 +437,12 @@ Source: https://gerris.io/blog/
 
 Blog 
 Notes from the repair shop for git-based websites. Gerris fixes and runs websites that live in code repositories—GitHub, GitLab, Bitbucket—and this blog is where the practice writes about that work: how owners end up stuck with the site they were sold, what breaks in a build or a pipeline, how programmatic duplication drags a site's search presence down, and the stewardship that keeps a repo site current. Notes are added as the work produces them. 
+The Holiday Handover 
+December 22, 2026 · Chris Abraham 
+When your developer disappears in December, your site survives on access—repo ownership, deploy keys, GitHub Pages settings, and who actually holds the keys. 
+January Rescue 
+December 22, 2026 · Chris Abraham 
+How a site abandoned after a holiday redesign gets recovered from its repository—diagnosis first, then repair of the site that exists, never a redesign pitch. 
 From Clones to Cousins 
 December 12, 2026 · Chris Abraham 
 How a thousand cloned programmatic pages get differentiated in passes—clones, identical twins, fraternal twins, siblings, cousins—until each page carries its own facts and indexes on its own. 
@@ -497,3 +505,54 @@ What a cousin gets
 When the passes are done, the set has stopped competing with itself for one canonical slot. Each location page carries its own facts, so a search engine can index it for its own place, and an AI crawler collecting sources can take that page as the record of that place. The claim for the method is exactly that: each page is given the differences that let it stand as its own indexable document. 
 Cloned pages by the thousand? Start with the audit—a flat $750 read of your repo and your search presence, with the plan in writing. Pricing · chris@gerriscorp.com 
 Suggested next: Proof —the exhibits, including Exhibit 5, the insurance-quote engagement this method comes from, run on the client's own pipeline.
+
+
+---
+
+# The Holiday Handover: When Your Developer Disappears
+Source: https://gerris.io/blog/the-holiday-handover/
+
+The Holiday Handover 
+December 22, 2026 · Chris Abraham 
+December is when developers disappear. They take the holiday, they change jobs, they close the laptop on the last working day of the year and do not open it again. None of that has to hurt your site. What hurts your site is finding out, in that same week, that the repository, the deploy keys, and the hosting settings were all in that one person's name. I am a mechanic for git-based websites—I fix git AMGs—and the first thing I check on any rescue is not the code. It is who holds the keys. 
+The site is fine. The access is the emergency 
+A site that lives in a repository does not vanish when a developer does. The files are still there. The history is still there. The last good version is still there, commit by commit. What can vanish is your ability to touch any of it. If the repo sits under the developer's personal account, if the deploy pipeline runs on their credentials, and if the domain points where it points because of a setting only they can change, then you own a website the way you own a car someone else has the only key to. It runs until it needs something. Then it stops. 
+That is why I treat a handover as an access job before it is a code job. The checklist below is the one I run. It takes an afternoon when everyone is still answering email. In January, with a mailbox going unanswered, the same checklist can take weeks—and some items on it cannot be recovered at all. 
+The checklist: who actually holds the keys 
+Repo ownership. The repository should live under an account or organization you control—not the developer's personal account, and not an agency's. If I am a collaborator, that is fine. If I am the owner and you are a collaborator on your own site, that is backwards, and December is the month to fix it, while a transfer is still a friendly click instead of a dispute. 
+Admin access, named and counted. Write down every person with admin rights on the repo, the hosting project, and the domain. Not "the dev handles that"—names. If the honest answer is one name, and it is not yours, your site has a single point of failure wearing a Santa hat. 
+Deploy keys and credentials. A deploy key, an SSH key, a personal access token, an API token for the host—somewhere in the setup there is a credential that lets the pipeline publish your site. Find out what it is, where it lives, and whose it is. A token issued on a departed developer's account can be revoked the day their account closes, and your next deploy fails for a reason nobody on your side can see. 
+GitHub Pages and hosting settings. Which branch publishes? Is there a custom domain set, and is HTTPS enforced? Is the build a GitHub Actions workflow or the host's own builder? These settings are a handful of screens, and they are the difference between a site I can republish in an hour and a site I can only look at. Screenshot them. Export what can be exported. Settings nobody wrote down get rebuilt from memory, and memory is the worst backup there is. 
+Domain and DNS. The registrar account is the deepest key of all. Whoever holds the domain can point the site anywhere. Confirm the domain is registered to you or your business, that the registrar login is one you can get into, and that the DNS records are documented. A repo can be re-created. A domain lost to a lapsed account in someone else's name is a different and much uglier conversation. 
+Secrets the build needs. If the build uses environment variables or repository secrets—an API key for a form service, a token for a search index—list them by name and say where each one comes from. I do not need the values in an email. I need to know they exist, so a rebuilt pipeline does not deploy a site with dead forms and nobody knows why. 
+What I do when the keys are already missing 
+Sometimes I get the call after the disappearance, and then the work is triage. If you are a collaborator, I can often still clone the repo, preserve the full history, and get the site publishing again from an account you own. If you hold the domain, DNS is leverage: control of the domain proves control of the business behind the site in most recovery conversations. What I cannot do is conjure access nobody ever gave you. A repo under a stranger's personal account, with no collaborator seat for you and no domain in your name, is not a repair job. It is a negotiation. The checklist exists so you never have to have it. 
+Do the handover before you need it 
+None of this requires the developer to leave. It is the same list I want in place before I do any standing work on a site: your repo, your host, your domain, my access granted by you and revocable by you. That arrangement protects both of us. You can dismiss me with a settings change, and I can do my job without holding your business hostage in my account. When a developer resists that arrangement, the resistance itself is information. 
+So before the year closes, spend the afternoon. Transfer what should be transferred. Write down who holds what. Then, whoever disappears in December—developer, agency, or me—your site survives it, because the keys were never in one person's pocket. 
+Not sure who holds your keys? Start with the audit—a flat $750 read of your repo and your search presence, with the plan in writing. Pricing · chris@gerriscorp.com 
+Suggested next: January Rescue—what happens when the handover never happened and a site comes back from the holidays broken and abandoned. 
+
+
+---
+
+# January Rescue: Recovering an Abandoned Site From Its Repo
+Source: https://gerris.io/blog/january-rescue/
+
+January Rescue 
+December 22, 2026 · Chris Abraham 
+Every January I hear some version of the same story. A redesign was promised for the holidays. Work started, the old site came apart, the new one went halfway up—and then the project stopped. The developer went quiet, the agency moved on, and the owner came back from the break to a site that is neither the old one nor the new one. I am a mechanic for git-based websites—I fix git AMGs—and a half-finished redesign abandoned in a repository is not a disaster. It is a diagnosis away from being a repair. 
+What an abandoned redesign actually looks like 
+It rarely looks like nothing. It looks like a branch that was never merged, or worse, a merge that was. The homepage carries the new design and the inside pages carry the old one. The navigation points at pages that were planned and never written. The build fails on a dependency the redesign needed and the old site never did. Or the build passes and the deploy quietly serves a site with placeholder text, broken images, and a contact page that goes nowhere. The owner sees a mess and assumes the site has to start over. I see a repository, and a repository remembers everything—including the site as it was before anyone touched it. 
+Diagnosis first: the repo tells the story 
+My first job is not to fix anything. It is to read the history. The commit log shows when the redesign started, what it changed, and where it stopped. I find the last commit where the site was whole—the last known good state—and I mark it. Everything after that commit is evidence: which templates were replaced, which pages were deleted, which settings moved. That read is the diagnosis, and I put it in writing before I change a line, because an owner who has just been abandoned deserves to know exactly what state their site is in and exactly what I propose to do about it. 
+The diagnosis answers three questions. Can the last good version be restored cleanly? What did the redesign change that is worth keeping? And what is broken right now, in the live site, that a visitor or a search engine can see? The answers decide the repair. Sometimes the right move is a straight restoration. Sometimes the redesign got far enough that finishing its mechanical work—wiring the navigation, replacing the placeholders, making the build green—is less disruptive than rolling back. I do not decide that on taste. The repo decides it, on evidence. 
+The recovery: repair, from the repo 
+If we restore, the work is a revert or a fresh branch from the last good commit, published and verified live—your old site back, whole, with the redesign preserved on its own branch where it harms nothing. Nothing is deleted. If the redesign's author ever resurfaces, their work is still there to be judged. If we finish instead, the work is mechanical, not creative: I fix the build, complete the template changes the redesign started, write or restore the pages the navigation promises, and remove every trace of placeholder text before anything ships. 
+Either way, the repair ships as commits you can read, on a branch you can preview, and it is not done when I say it is done. It is done when the live site has been read back and checked—pages loading, links resolving, forms working, the build green. A site that was abandoned once should never again rest on somebody's assurance that it is fine. 
+What I will not pitch you 
+I am not a web developer and I am not a designer, and January is when owners get sold a second redesign to fix the first one. I will not do that. My trade is the site that exists: diagnose it, repair it, get it whole and publishing again. If the recovered site later needs design work, that is another trade and another person, and I will say so plainly. What I will not do is use a bad December as an opening to sell you a new website. The site you already paid for is sitting in the repo. My job is to hand it back to you working. 
+After the rescue 
+An abandoned site usually has a second wound under the first: it was only ever one person deep. So the rescue ends with custody. The repo under your account, the access list written down, the deploy path documented—the handover that should have happened before the holidays, done now, while the lesson is fresh. After that, stewardship is the standing answer: the build kept honest, the content kept current, and a written record of every change, so no January ever starts with a mystery again. 
+Come back to a broken site? Start with the audit—a flat $750 read of your repo and your search presence, with the plan in writing. Pricing · chris@gerriscorp.com 
+Suggested next: The Holiday Handover—the git access checklist that decides whether your site survives a developer disappearing in December. 

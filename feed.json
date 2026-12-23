@@ -6,6 +6,20 @@
   "description": "Notes from the repair shop for git-based websites: stuck JavaScript sites, broken builds and pipelines, programmatic duplication, and repo stewardship.",
   "items": [
     {
+      "id": "https://gerris.io/blog/the-holiday-handover/",
+      "url": "https://gerris.io/blog/the-holiday-handover/",
+      "title": "The Holiday Handover: When Your Developer Disappears",
+      "summary": "When your developer disappears in December, your site survives on access: repo ownership, deploy keys, and Pages settings. My git handover checklist.",
+      "date_published": "2026-12-22T14:00:00-05:00"
+    },
+    {
+      "id": "https://gerris.io/blog/january-rescue/",
+      "url": "https://gerris.io/blog/january-rescue/",
+      "title": "January Rescue: Recovering an Abandoned Site From Its Repo",
+      "summary": "A holiday redesign gets abandoned in January and the site is left broken. I recover it from the repo\u2014diagnosis first, repair, no redesign pitch.",
+      "date_published": "2026-12-22T14:00:00-05:00"
+    },
+    {
       "id": "https://gerris.io/blog/from-clones-to-cousins/",
       "url": "https://gerris.io/blog/from-clones-to-cousins/",
       "title": "From Clones to Cousins: Differentiating Programmatic Pages",

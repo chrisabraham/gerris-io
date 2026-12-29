@@ -50,28 +50,53 @@ Suggested next: Proof —the exhibits—what this work looks like when it is don
 # Repo Website Services: Content, Search, Repair &amp; Stewardship
 Source: https://gerris.io/services/
 
-Repo Website Services: Content, Search, Repair & Stewardship 
-Services 
-Everything below is work on a Git-based website—the words, the structure, the metadata, the internal links, the index, and the machinery that ships it when that machinery breaks. Think of it as a repair shop for git-based sites, not a dev shop: we fix, repair, and update the site you have—we don't build new products or do UX work. Your repo is the workshop; every deliverable lands as commits you can read. 
-AEO/AIO content management 
-Answer engines—Google AI Overviews, ChatGPT, Perplexity, Claude—now read your site and quote it, or quote your competitor. We manage a repo site's content for that reality: pages structured so an engine can extract the answer, coverage mapped against the questions your buyers actually ask, and the citation record checked the way a ranking report used to be. On a flat-file site—Hugo, Eleventy, Astro, Jekyll, Next.js, a Grav or Statamic tree, a headless front end fed by Contentful or Sanity—this work is unusually powerful, because the fix is never "install something"—it is the content itself, edited at the source, in the tree, where it stays fixed. 
-The service runs as a baseline first: your service-and-place questions put to the engines, the answers recorded, the gaps named. Then the content work that closes them, shipped as ordinary commits on an ordinary rhythm. 
-Programmatic duplication & clone repair 
-Static generators and programmatic templates—Hugo taxonomies, Jekyll collections, Gatsby and Next.js route generation, Eleventy pagination, Docusaurus versioning—produce a characteristic disease: thousands of near-identical pages—location clones, tag and archive clones, parameter variants, one-variable-different landing pages—each too thin to rank and collectively heavy enough to sink the pages that matter. Search engines read the pattern as bloat, and the whole domain pays for it. 
-We diagnose the pattern in the tree, not page by page: which templates generate the clones, which data files feed them, which sets should be consolidated, redirected, noindexed, or deleted outright. The repair happens at the template and data level, so the fix holds the next time the site builds—not a thousand manual edits that the next deploy quietly undoes. 
-Holistic sitewide revisions 
-Some changes are everywhere at once: a service renamed across four hundred pages, a tracking or advertising code removed from every template, a metadata standard applied to a decade of posts, an internal-linking pass across the whole archive. Done by hand, this is months. Done in the repo, it is one engineered revision: planned against the tree, executed across every file it touches, built, and verified against the output before it deploys. 
-This is the work the practice is known for in its own fleet—revisions of several hundred files, landed in a day, with the read-back to prove every file changed exactly as intended and nothing else changed at all. The proof page carries the exhibits. 
-Deployment repair—the repair shop 
-Git-based sites break in characteristic ways: a build that fails on a dependency two years out of date, a pipeline that stopped deploying and nobody noticed, a theme update that took the layout with it, a generator upgrade that quietly broke a hundred pages. The agency that sold the site is gone, and the owner is left holding a repo they cannot ship from. 
-This is the repair shop. We diagnose the break at the code level—in the build configuration, the dependency tree, the templates, the deploy pipeline—and repair it: failed builds made green, pipelines restored, stale dependencies brought current, busted themes fixed at the template level so the repair survives the next deploy. Whole deployments fixed, repaired, and updated, shipped as commits, with the read-back to prove the site builds and deploys clean. 
-The boundary is plain: repair, not new development. We do not design new features and we do not do UX work. We make the site you already have work again—and keep it working. 
-Repo content updates & stewardship 
-A Git-based site still needs an editor: new pages written into the tree in the site's own format, stale pages revised in place, redirects tended as URLs move, Search Console and index coverage watched, the build kept honest—and the editing layer itself, whether that is Decap, Tina, Keystatic, Pages CMS, Front Matter, or raw Markdown, kept working for the people who use it. Stewardship is that work on a standing rhythm—updates proposed as branches or commits with plain-English summaries, published on your word, and reported monthly in writing. Your repo's history becomes the complete record of everything done to your site, which is more than any dashboard agency has ever handed a client. 
-Migration of content into git 
-If your content is trapped in a database, a page builder, or a retired CMS and you want the speed, security, and ownership of a flat-file site, we move the content—not just the pages. Posts, pages, images, metadata, and URL history extracted, converted to Markdown and data files, rebuilt in a modern generator (Hugo, Eleventy, Astro, Jekyll), with redirects mapped one for one so the search equity you have already earned arrives with you. The deliverable is a repo you own outright, that any competent developer can pick up, and that no vendor can hold hostage. 
-Every engagement starts with the audit —a flat $750 diagnostic before any larger work is quoted. Pricing · chris@gerriscorp.com 
-Suggested next: Process —how every engagement runs—read, branch, commit, verify.
+Services
+
+Everything below is work on a Git-based website—the words, the structure, the metadata, the internal links, the index, and the machinery that ships it when that machinery breaks. Think of it as a repair shop for git-based sites, not a dev shop: we fix, repair, and update the site you have—we don't build new products or do UX work. Your repo is the workshop; every deliverable lands as commits you can read.
+
+AEO/AIO content management
+
+Answer engines—Google AI Overviews, ChatGPT, Perplexity, Claude—now read your site and quote it, or quote your competitor. We manage a repo site's content for that reality: pages structured so an engine can extract the answer, coverage mapped against the questions your buyers actually ask, and the citation record checked the way a ranking report used to be. On a flat-file site—Hugo, Eleventy, Astro, Jekyll, Next.js, a Grav or Statamic tree, a headless front end fed by Contentful or Sanity—this work is unusually powerful, because the fix is never "install something"—it is the content itself, edited at the source, in the tree, where it stays fixed.
+
+The service runs as a baseline first: your service-and-place questions put to the engines, the answers recorded, the gaps named. Then the content work that closes them, shipped as ordinary commits on an ordinary rhythm.
+
+AI search release QA and regression repair
+
+Keep a repo-based site's search eligibility intact across releases. Diagnose and repair checks for HTML output, canonical and robots directives, title and schema parity, sitemap inventory, feed and optional AI manifest accuracy, and important links. Check the public artifact after deployment against the intended release. With verified account access, compare provider reporting and a baseline question panel against the change record. Start with the existing $750 Repo & Search Audit; a defined implementation is scoped against published repair or stewardship pricing. See the release QA checklist (https://gerris.io/blog/ai-search-release-qa/).
+
+Programmatic duplication & clone repair
+
+Static generators and programmatic templates—Hugo taxonomies, Jekyll collections, Gatsby and Next.js route generation, Eleventy pagination, Docusaurus versioning—produce a characteristic disease: thousands of near-identical pages—location clones, tag and archive clones, parameter variants, one-variable-different landing pages—each too thin to rank and collectively heavy enough to sink the pages that matter. Search engines read the pattern as bloat, and the whole domain pays for it.
+
+We diagnose the pattern in the tree, not page by page: which templates generate the clones, which data files feed them, which sets should be consolidated, redirected, noindexed, or deleted outright. The repair happens at the template and data level, so the fix holds the next time the site builds—not a thousand manual edits that the next deploy quietly undoes.
+
+Holistic sitewide revisions
+
+Some changes are everywhere at once: a service renamed across four hundred pages, a tracking or advertising code removed from every template, a metadata standard applied to a decade of posts, an internal-linking pass across the whole archive. Done by hand, this is months. Done in the repo, it is one engineered revision: planned against the tree, executed across every file it touches, built, and verified against the output before it deploys.
+
+This is the work the practice is known for in its own fleet—revisions of several hundred files, landed in a day, with the read-back to prove every file changed exactly as intended and nothing else changed at all. The proof page (https://gerris.io/proof/) carries the exhibits.
+
+Deployment repair—the repair shop
+
+Git-based sites break in characteristic ways: a build that fails on a dependency two years out of date, a pipeline that stopped deploying and nobody noticed, a theme update that took the layout with it, a generator upgrade that quietly broke a hundred pages. The agency that sold the site is gone, and the owner is left holding a repo they cannot ship from.
+
+This is the repair shop. We diagnose the break at the code level—in the build configuration, the dependency tree, the templates, the deploy pipeline—and repair it: failed builds made green, pipelines restored, stale dependencies brought current, busted themes fixed at the template level so the repair survives the next deploy. Whole deployments fixed, repaired, and updated, shipped as commits, with the read-back to prove the site builds and deploys clean.
+
+The boundary is plain: repair, not new development. We do not design new features and we do not do UX work. We make the site you already have work again—and keep it working.
+
+Repo content updates & stewardship
+
+A Git-based site still needs an editor: new pages written into the tree in the site's own format, stale pages revised in place, redirects tended as URLs move, Search Console and index coverage watched, the build kept honest—and the editing layer itself, whether that is Decap, Tina, Keystatic, Pages CMS, Front Matter, or raw Markdown, kept working for the people who use it.
+
+Stewardship is that work on a standing rhythm—updates proposed as branches or commits with plain-English summaries, published on your word, and reported monthly in writing. Your repo's history becomes the complete record of everything done to your site, which is more than any dashboard agency has ever handed a client.
+
+Migration of content into git
+
+If your content is trapped in a database, a page builder, or a retired CMS and you want the speed, security, and ownership of a flat-file site, we move the content—not just the pages. Posts, pages, images, metadata, and URL history extracted, converted to Markdown and data files, rebuilt in a modern generator (Hugo, Eleventy, Astro, Jekyll), with redirects mapped one for one so the search equity you have already earned arrives with you. The deliverable is a repo you own outright, that any competent developer can pick up, and that no vendor can hold hostage.
+
+  Every engagement starts with the audit—a flat $750 diagnostic before any larger work is quoted. Pricing (https://gerris.io/pricing/) · chris@gerriscorp.com (mailto:chris@gerriscorp.com)
+
+Suggested next: Process (https://gerris.io/process/)—how every engagement runs—read, branch, commit, verify.
 
 
 ---
@@ -255,28 +280,59 @@ Suggested next: Services —the work itself, in full.
 # Sitemap: Every Page on the Repo-Native Operations Site
 Source: https://gerris.io/sitemap/
 
-Sitemap: Every Page on the Repo-Native Operations Site 
-Sitemap 
-Every page on this site, on one page, for people. The machine version is sitemap.xml . 
-Home —Your website lives in a repository. We run it from there. 
-Services —AEO/AIO content management, duplication repair, holistic revisions, deployment repair, stewardship. 
-Stacks —The ecosystem the practice works in, family by family. 
-Headless CMS —The reference directory of headless CMS and API-first content backends. 
-Languages —The reference directory of the languages behind repo-based websites. 
-Repos & Forges —The reference directory of version control systems and code hosts. 
-Generators & Frameworks —The reference directory of static site generators and meta-frameworks. 
-Hosting Platforms —The reference directory of hosting and deploy platforms for repo sites. 
-Proof —Fleet exhibits—the verified revisions, the rescue, the standing commit record. 
-Process —Read, branch, commit, verify. 
-Pricing —The $750 audit, flat repairs, stewardship from $500/mo. 
-FAQ —Questions from owners of Git-based websites, answered in their words. 
-Blog —Notes from the repair shop for git-based websites. 
-Stuck With a JavaScript Site —How owners end up stuck with a JavaScript site, and what the repair shop does about it. 
-From Clones to Cousins —How cloned programmatic pages are differentiated in passes until each page indexes on its own. 
-The Holiday Handover —The git access checklist that decides whether your site survives a developer disappearing in December. 
-January Rescue —How a site abandoned after a holiday redesign is recovered from its repository. 
-Start with the audit. A flat $750 diagnostic of your repo and your search presence, with the plan in writing. Pricing · chris@gerriscorp.com 
-Suggested next: Home —the front door—who Gerris is, who Chris Abraham is, and what this practice does.
+Sitemap
+
+Every page on this site, on one page, for people. The machine version is sitemap.xml (https://gerris.io/sitemap.xml).
+
+  Home (https://gerris.io/)—Your website lives in a repository. We run it from there.
+
+  Services (https://gerris.io/services/)—AEO/AIO content management, duplication repair, holistic revisions, deployment repair, stewardship.
+
+  About (https://gerris.io/about/)—The repair shop for Git-based websites: who runs it, why it exists, and the standard the work is held to.
+
+  Stacks (https://gerris.io/stacks/)—The ecosystem the practice works in, family by family.
+    
+      Headless CMS (https://gerris.io/stacks/headless/)—The reference directory of headless CMS and API-first content backends.
+
+      Languages (https://gerris.io/stacks/languages/)—The reference directory of the languages behind repo-based websites.
+
+      Repos & Forges (https://gerris.io/stacks/repos/)—The reference directory of version control systems and code hosts.
+
+      Generators & Frameworks (https://gerris.io/stacks/projects/)—The reference directory of static site generators and meta-frameworks.
+
+      Hosting Platforms (https://gerris.io/stacks/platforms/)—The reference directory of hosting and deploy platforms for repo sites.
+
+    
+  
+
+  Proof (https://gerris.io/proof/)—Fleet exhibits—the verified revisions, the rescue, the standing commit record.
+
+  Process (https://gerris.io/process/)—Read, branch, commit, verify.
+
+  Pricing (https://gerris.io/pricing/)—The $750 audit, flat repairs, stewardship from $500/mo.
+
+  FAQ (https://gerris.io/faq/)—Questions from owners of Git-based websites, answered in their words.
+
+  Blog (https://gerris.io/blog/)—Notes from the repair shop for git-based websites.
+    
+      The Holiday Handover (https://gerris.io/blog/the-holiday-handover/)—The git access checklist that decides whether your site survives a developer disappearing in December.
+
+      AI Search Release QA for Git Based Websites (https://gerris.io/blog/ai-search-release-qa/)—Make AI search eligibility and source accuracy part of your git release checks: HTML, crawl controls, canonical URLs, structured data and live verification.
+
+      Bing Belongs in the Build (https://gerris.io/blog/bing-belongs-in-the-build/)—How a git-based site gets wired into Bing: verification in the repo, an honest sitemap, and IndexNow on deploy.
+
+      January Rescue (https://gerris.io/blog/january-rescue/)—How a site abandoned after a holiday redesign is recovered from its repository.
+
+      From Clones to Cousins (https://gerris.io/blog/from-clones-to-cousins/)—How cloned programmatic pages are differentiated in passes until each page indexes on its own.
+
+      Stuck With a JavaScript Site (https://gerris.io/blog/stuck-with-a-javascript-site/)—How owners end up stuck with a JavaScript site, and what the repair shop does about it.
+
+    
+  
+
+  Start with the audit. A flat $750 diagnostic of your repo and your search presence, with the plan in writing. Pricing (https://gerris.io/pricing/) · chris@gerriscorp.com (mailto:chris@gerriscorp.com)
+
+Suggested next: Home (https://gerris.io/)—the front door—who Gerris is, who Chris Abraham is, and what this practice does.
 
 
 ---
@@ -441,25 +497,49 @@ Suggested next: Version control and the hosts that hold the code —where the re
 # Blog: Notes From the Repair Shop for Git-Based Websites
 Source: https://gerris.io/blog/
 
-Blog 
-Notes from the repair shop for git-based websites. Gerris fixes and runs websites that live in code repositories—GitHub, GitLab, Bitbucket—and this blog is where the practice writes about that work: how owners end up stuck with the site they were sold, what breaks in a build or a pipeline, how programmatic duplication drags a site's search presence down, and the stewardship that keeps a repo site current. Notes are added as the work produces them. 
-Bing Belongs in the Build 
-December 29, 2026 · Chris Abraham 
-How a git-based site gets wired into Bing for good: the verification file in the repo, an honest sitemap, IndexNow on every deploy, and build checks for the settings that keep a site out of Copilot. 
-The Holiday Handover 
-December 22, 2026 · Chris Abraham 
-When your developer disappears in December, your site survives on access—repo ownership, deploy keys, GitHub Pages settings, and who actually holds the keys. 
-January Rescue 
-December 22, 2026 · Chris Abraham 
-How a site abandoned after a holiday redesign gets recovered from its repository—diagnosis first, then repair of the site that exists, never a redesign pitch. 
-From Clones to Cousins 
-December 12, 2026 · Chris Abraham 
-How a thousand cloned programmatic pages get differentiated in passes—clones, identical twins, fraternal twins, siblings, cousins—until each page carries its own facts and indexes on its own. 
-Stuck With a JavaScript Site 
-December 12, 2026 · Chris Abraham 
-How owners end up frozen out of a JavaScript site they were sold—and what the repair shop does about it: repair at the code level, then stewardship instead of a rebuild. 
-Start with the audit. A flat $750 diagnostic of your repo and your search presence, with the plan in writing. Pricing · chris@gerriscorp.com 
-Suggested next: Services —the work itself, in full: content management, duplication repair, deployment repair, stewardship.
+Blog
+
+Notes from the repair shop for git-based websites. Gerris fixes and runs websites that live in code repositories—GitHub, GitLab, Bitbucket—and this blog is where the practice writes about that work: how owners end up stuck with the site they were sold, what breaks in a build or a pipeline, how programmatic duplication drags a site's search presence down, and the stewardship that keeps a repo site current. Notes are added as the work produces them.
+
+  AI Search Release QA for Git Based Websites (https://gerris.io/blog/ai-search-release-qa/)
+
+  December 29, 2026 · Gerris.io technical desk
+
+  Make AI search eligibility and source accuracy part of your git release checks: HTML, crawl controls, canonical URLs, structured data and live verification.
+
+  Bing Belongs in the Build (https://gerris.io/blog/bing-belongs-in-the-build/)
+
+  December 29, 2026 · Chris Abraham
+
+  How a git-based site gets wired into Bing for good: the verification file in the repo, an honest sitemap, IndexNow on every deploy, and build checks for the settings that keep a site out of Copilot.
+
+  The Holiday Handover (https://gerris.io/blog/the-holiday-handover/)
+
+  December 22, 2026 · Chris Abraham
+
+  When your developer disappears in December, your site survives on access—repo ownership, deploy keys, GitHub Pages settings, and who actually holds the keys.
+
+  January Rescue (https://gerris.io/blog/january-rescue/)
+
+  December 22, 2026 · Chris Abraham
+
+  How a site abandoned after a holiday redesign gets recovered from its repository—diagnosis first, then repair of the site that exists, never a redesign pitch.
+
+  From Clones to Cousins (https://gerris.io/blog/from-clones-to-cousins/)
+
+  December 12, 2026 · Chris Abraham
+
+  How a thousand cloned programmatic pages get differentiated in passes—clones, identical twins, fraternal twins, siblings, cousins—until each page carries its own facts and indexes on its own.
+
+  Stuck With a JavaScript Site (https://gerris.io/blog/stuck-with-a-javascript-site/)
+
+  December 12, 2026 · Chris Abraham
+
+  How owners end up frozen out of a JavaScript site they were sold—and what the repair shop does about it: repair at the code level, then stewardship instead of a rebuild.
+
+  Start with the audit. A flat $750 diagnostic of your repo and your search presence, with the plan in writing. Pricing (https://gerris.io/pricing/) · chris@gerriscorp.com (mailto:chris@gerriscorp.com)
+
+Suggested next: Services (https://gerris.io/services/)—the work itself, in full: content management, duplication repair, deployment repair, stewardship.
 
 
 ---
@@ -595,3 +675,71 @@ Read it back
 A deploy log is a claim. After the first wiring, I confirm each piece where it lands: the verification file and key file load at their public addresses, the sitemap in Bing Webmaster Tools shows a status and a URL count, the IndexNow page there lists the URLs the last deploy sent, and URL Inspection's live test can fetch a key page. Then I edit one page, push, and watch that one URL arrive. When that round trip works, Bing is part of the build, and the site tells Bing about every change for as long as the repo is maintained. 
 Not sure your repo site is in Bing? Start with the audit—a flat $750 read of your repo and your search presence, with the plan in writing. Pricing · chris@gerriscorp.com 
 Suggested next: The Holiday Handover—the git access checklist that decides whether your site survives a developer disappearing in December.
+
+
+---
+
+# AI Search Release QA for Git Based Websites
+Source: https://gerris.io/blog/ai-search-release-qa/
+
+AI Search Release QA for Git Based Websites
+
+December 29, 2026 · Gerris.io technical desk
+
+An AI search failure can be introduced by a six-line change to a site's shared template, not by the author of an article. A Git-based website can catch many of those failures before they escape the build, and can prove that its release was served after deployment. This is the checklist for making that work repeatable.
+
+Separate search visibility from search eligibility
+
+Search eligibility is the part you control directly: what is served, whether it is reachable, which version you identify as canonical, and how crawlers may use it. Visibility is the result of an engine's retrieval and selection, which cannot be made an unconditional CI assertion. No code can force Google to cite a page. A build can prevent a stray noindex from disqualifying it.
+
+Google's December 2026 AI optimization guidance (https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) keeps the fundamentals in place and treats new agent experiences separately. It does not require special AI markup or llms.txt. If your site already publishes an AI-readable text manifest, test that it carries the same facts and URLs as the public pages, rather than treating its existence as a ranking switch.
+
+Establish the expected inventory
+
+Before editing a repo, capture a representative set of commercial pages, documentation versions, blog pages, product templates and location pages. The release manifest lists which URLs should be indexable, which ones are redirects, and which utilities should not appear in search. On a Hugo site this can come from front matter and taxonomy configuration; on a headless site it may come from source data and the route generator. Keep the inventory in the repo where owners can review it.
+
+A page count alone does not establish quality. Two hundred genuinely distinct product pages may be more useful than ten thousand title variants from an unchecked template. Review canonical and redirect decisions by pattern. A meaningful shared template change deserves tests across several page examples and a comparison of the whole inventory.
+
+Make the build prove the right things
+
+Release checkPass condition
+
+Rendered HTMLKey service and product facts are present in the published response, not only fetched when a visitor runs a script.
+
+Canonical and robots postureEvery intended indexable page points to its intended canonical URL, with no inadvertent noindex or snippet restriction. Explicit nonindexable exceptions remain deliberate.
+
+Structured dataJSON-LD parses; names, availability, prices and contact details agree with visible content. No fabricated ratings or unsupported claims.
+
+Site inventorySitemap URL membership matches canonical indexable pages; redirects and status pages are excluded, and dates reflect material changes.
+
+Links and interactive controlsImportant pages have navigable links; actions use meaningful labels and real controls; booking and contact paths are not broken.
+
+Machine-readable copiesFeeds, optional llms files and Markdown mirrors have no stale facts, broken internal references or draft URLs.
+
+The simplest checks may use Python's HTML and XML parsers together with a URL inventory, while a framework's normal build step verifies generated routes. Preserve existing test conventions rather than introducing a dependency solely for a fashionable acronym.
+
+Compare the artifact, not just the source
+
+Imagine a Jekyll template that inserts a noindex meta tag on preview pages. A colleague changes the conditional, publishes, and the same tag is now on the production service pages. The Markdown files are all perfect. The release generator is the problem. Test the actual output directory, not merely the inputs, and compare the before-and-after result for unintended route and meta changes.
+
+Check for valid HTML structures important to both people and browser agents. A form's input needs a programmatic label; a navigation link should be a link; a button should be a button; an overlay should not hide the action the person came to take. Google's web.dev agent-friendly site guidance (https://web.dev/articles/ai-agent-site-ux) explains why accessibility structures and stable visual layouts help agents as well as humans. Emerging interfaces such as WebMCP deserve evaluation for appropriate use cases, not mandatory deployment on a brochure site.
+
+Put the deployed site on trial
+
+After the release lands, fetch representative public URLs and verify HTTP status, canonical, index directives, expected facts, machine-file links and redirect destinations. Test the booking or contact pathway to the extent that a safe nontransactional check permits. A 200 response from an old CDN cache does not demonstrate the new release arrived: look for the exact changed text or a deployment revision. When a public response disagrees with the build, record the mismatch and resolve deployment or caching before notifying crawlers.
+
+Submit only changed URLs through the appropriate indexing-notification mechanisms. Bing belongs in the build (https://gerris.io/blog/bing-belongs-in-the-build/) explains the verification and IndexNow side. An accepted notification means receipt, not indexing, and not an AI citation.
+
+Follow measurement back to a commit
+
+When access and data permit, export Search Console's generative AI clicks, impressions and CTR, including the December 9 API scope (https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms). Compare separate Bing AI Performance citation records and controlled buyer-question runs. Keep the release SHA, edited URLs, date window and validation receipt in the same reporting log. Report absent or unavailable provider observations honestly and preserve the ordinary search data as context. The AI report is a subset of Google's ordinary totals; do not add it to them.
+
+When results move, check the affected URL group and competing explanations. The goal is to learn which release changes hold up in the real world. It is not to make every commit look like a marketing success.
+
+What Gerris.io repairs
+
+On an inherited Git-based site, the search release gate can be added or corrected as part of defined repository repair or stewardship. The audit finds missing checks, stale generated content and delivery faults in the site's own architecture. The deliverable is evidence, a prioritized release plan, and, when implementation is agreed, changes committed in the existing repo with read-back and acceptance criteria. This is operations work, not a greenfield product feature build.
+
+Start with the Repo & Search Audit. The standing entry point is $750 flat. See the published pricing (https://gerris.io/pricing/) and services (https://gerris.io/services/) for scope and repair options.
+
+Suggested next: Bing Belongs in the Build (https://gerris.io/blog/bing-belongs-in-the-build/).

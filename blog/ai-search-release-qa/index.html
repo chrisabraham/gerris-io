@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MSBLNHVG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Search Release QA for Git Based Websites</title>
+<meta name="description" content="Make AI search eligibility and source accuracy part of your git release checks: HTML, crawl controls, canonical URLs, structured data and live verification.">
+<link rel="canonical" href="https://gerris.io/blog/ai-search-release-qa/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gerris.io">
+<meta property="og:title" content="AI Search Release QA for Git Based Websites">
+<meta property="og:description" content="Make AI search eligibility and source accuracy part of your git release checks: HTML, crawl controls, canonical URLs, structured data and live verification.">
+<meta property="og:url" content="https://gerris.io/blog/ai-search-release-qa/">
+<meta property="og:image" content="https://gerris.io/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerris.io: repo-native website operations. Content and search for Git-based sites.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Search Release QA for Git Based Websites">
+<meta name="twitter:description" content="Make AI search eligibility and source accuracy part of your git release checks: HTML, crawl controls, canonical URLs, structured data and live verification.">
+<meta name="twitter:image" content="https://gerris.io/social-card.png">
+<meta name="theme-color" content="#bc4c00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://gerris.io/blog/ai-search-release-qa/#article",
+  "url": "https://gerris.io/blog/ai-search-release-qa/",
+  "headline": "AI Search Release QA for Git Based Websites",
+  "description": "Make AI search eligibility and source accuracy part of your git release checks: HTML, crawl controls, canonical URLs, structured data and live verification.",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://gerris.io/#organization",
+    "name": "Gerris.io"
+  },
+  "publisher": {
+    "@id": "https://gerris.io/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://gerris.io/#website"
+  },
+  "image": "https://gerris.io/social-card.png",
+  "inLanguage": "en",
+  "citation": [
+    "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+    "https://web.dev/articles/ai-agent-site-ux",
+    "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+  ]
+}
+</script>
+<link rel="stylesheet" href="/css/style.css">
+<link rel="alternate" type="application/rss+xml" title="Gerris — Notes From the Repair Shop (RSS)" href="/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Gerris — Notes From the Repair Shop (Atom)" href="/atom.xml">
+<link rel="alternate" type="application/feed+json" title="Gerris — Notes From the Repair Shop (JSON Feed)" href="/feed.json">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="masthead">
+    <a class="wordmark" href="/">Gerris<span>.io</span></a>
+    <div class="tagline">Repo-native website operations</div>
+  </div>
+  <nav class="site">
+    <a href="/">Home</a>
+    <a href="/services/">Services</a>
+    <a href="/stacks/">Stacks</a>
+    <a href="/proof/">Proof</a>
+    <a href="/process/">Process</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/faq/">FAQ</a>
+    <a href="/about/">About</a>
+    <a href="/blog/">Blog</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<h1>AI Search Release QA for Git Based Websites</h1>
+<p class="small">December 29, 2026 · Gerris.io technical desk</p>
+<p class="lede">An AI search failure can be introduced by a six-line change to a site's shared template, not by the author of an article. A Git-based website can catch many of those failures before they escape the build, and can prove that its release was served after deployment. This is the checklist for making that work repeatable.</p>
+<h2>Separate search visibility from search eligibility</h2>
+<p>Search eligibility is the part you control directly: what is served, whether it is reachable, which version you identify as canonical, and how crawlers may use it. Visibility is the result of an engine's retrieval and selection, which cannot be made an unconditional CI assertion. No code can force Google to cite a page. A build can prevent a stray noindex from disqualifying it.</p>
+<p>Google's <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">December 2026 AI optimization guidance</a> keeps the fundamentals in place and treats new agent experiences separately. It does not require special AI markup or llms.txt. If your site already publishes an AI-readable text manifest, test that it carries the same facts and URLs as the public pages, rather than treating its existence as a ranking switch.</p>
+<h2>Establish the expected inventory</h2>
+<p>Before editing a repo, capture a representative set of commercial pages, documentation versions, blog pages, product templates and location pages. The release manifest lists which URLs should be indexable, which ones are redirects, and which utilities should not appear in search. On a Hugo site this can come from front matter and taxonomy configuration; on a headless site it may come from source data and the route generator. Keep the inventory in the repo where owners can review it.</p>
+<p>A page count alone does not establish quality. Two hundred genuinely distinct product pages may be more useful than ten thousand title variants from an unchecked template. Review canonical and redirect decisions by pattern. A meaningful shared template change deserves tests across several page examples and a comparison of the whole inventory.</p>
+<h2>Make the build prove the right things</h2>
+<table><thead><tr><th scope="col">Release check</th><th scope="col">Pass condition</th></tr></thead><tbody>
+<tr><td>Rendered HTML</td><td>Key service and product facts are present in the published response, not only fetched when a visitor runs a script.</td></tr>
+<tr><td>Canonical and robots posture</td><td>Every intended indexable page points to its intended canonical URL, with no inadvertent noindex or snippet restriction. Explicit nonindexable exceptions remain deliberate.</td></tr>
+<tr><td>Structured data</td><td>JSON-LD parses; names, availability, prices and contact details agree with visible content. No fabricated ratings or unsupported claims.</td></tr>
+<tr><td>Site inventory</td><td>Sitemap URL membership matches canonical indexable pages; redirects and status pages are excluded, and dates reflect material changes.</td></tr>
+<tr><td>Links and interactive controls</td><td>Important pages have navigable links; actions use meaningful labels and real controls; booking and contact paths are not broken.</td></tr>
+<tr><td>Machine-readable copies</td><td>Feeds, optional llms files and Markdown mirrors have no stale facts, broken internal references or draft URLs.</td></tr>
+</tbody></table>
+<p>The simplest checks may use Python's HTML and XML parsers together with a URL inventory, while a framework's normal build step verifies generated routes. Preserve existing test conventions rather than introducing a dependency solely for a fashionable acronym.</p>
+<h2>Compare the artifact, not just the source</h2>
+<p>Imagine a Jekyll template that inserts a noindex meta tag on preview pages. A colleague changes the conditional, publishes, and the same tag is now on the production service pages. The Markdown files are all perfect. The release generator is the problem. Test the actual output directory, not merely the inputs, and compare the before-and-after result for unintended route and meta changes.</p>
+<p>Check for valid HTML structures important to both people and browser agents. A form's input needs a programmatic label; a navigation link should be a link; a button should be a button; an overlay should not hide the action the person came to take. Google's web.dev <a href="https://web.dev/articles/ai-agent-site-ux">agent-friendly site guidance</a> explains why accessibility structures and stable visual layouts help agents as well as humans. Emerging interfaces such as WebMCP deserve evaluation for appropriate use cases, not mandatory deployment on a brochure site.</p>
+<h2>Put the deployed site on trial</h2>
+<p>After the release lands, fetch representative public URLs and verify HTTP status, canonical, index directives, expected facts, machine-file links and redirect destinations. Test the booking or contact pathway to the extent that a safe nontransactional check permits. A 200 response from an old CDN cache does not demonstrate the new release arrived: look for the exact changed text or a deployment revision. When a public response disagrees with the build, record the mismatch and resolve deployment or caching before notifying crawlers.</p>
+<p>Submit only changed URLs through the appropriate indexing-notification mechanisms. <a href="/blog/bing-belongs-in-the-build/">Bing belongs in the build</a> explains the verification and IndexNow side. An accepted notification means receipt, not indexing, and not an AI citation.</p>
+<h2>Follow measurement back to a commit</h2>
+<p>When access and data permit, export Search Console's generative AI clicks, impressions and CTR, including the December 9 <a href="https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms">API scope</a>. Compare separate Bing AI Performance citation records and controlled buyer-question runs. Keep the release SHA, edited URLs, date window and validation receipt in the same reporting log. Report absent or unavailable provider observations honestly and preserve the ordinary search data as context. The AI report is a subset of Google's ordinary totals; do not add it to them.</p>
+<p>When results move, check the affected URL group and competing explanations. The goal is to learn which release changes hold up in the real world. It is not to make every commit look like a marketing success.</p>
+<h2>What Gerris.io repairs</h2>
+<p>On an inherited Git-based site, the search release gate can be added or corrected as part of defined repository repair or stewardship. The audit finds missing checks, stale generated content and delivery faults in the site's own architecture. The deliverable is evidence, a prioritized release plan, and, when implementation is agreed, changes committed in the existing repo with read-back and acceptance criteria. This is operations work, not a greenfield product feature build.</p>
+<div class="cta"><p><strong>Start with the Repo &amp; Search Audit.</strong> The standing entry point is $750 flat. See the <a href="/pricing/">published pricing</a> and <a href="/services/">services</a> for scope and repair options.</p></div>
+<p class="next"><strong>Suggested next:</strong> <a href="/blog/bing-belongs-in-the-build/">Bing Belongs in the Build</a>.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>Gerris · South Arlington, Virginia · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a> · +1 202-352-5051 · A Gerris practice, alongside <a href="https://gerris.ai">gerris.ai</a> and <a href="https://gerriscorp.com">gerriscorp.com</a></p>
+</div>  <div class="wrap">
+    <div class="ml-embedded" data-form="ElPrLi"></div>
+  </div>
+</footer>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2863978');
+</script>
+<!-- End MailerLite Universal -->
+</body>
+</html>

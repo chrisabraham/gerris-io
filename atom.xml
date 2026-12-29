@@ -4,8 +4,16 @@
   <link href="https://gerris.io/blog/"/>
   <link rel="self" href="https://gerris.io/atom.xml"/>
   <id>https://gerris.io/blog/</id>
-  <updated>2026-12-29T15:30:00-05:00</updated>
+  <updated>2026-12-29T16:23:01-05:00</updated>
   <subtitle>Notes from the repair shop for git-based websites: stuck JavaScript sites, broken builds and pipelines, programmatic duplication, and repo stewardship.</subtitle>
+  <entry>
+    <title>AI Search Release QA for Git Based Websites</title>
+    <link href="https://gerris.io/blog/ai-search-release-qa/"/>
+    <id>https://gerris.io/blog/ai-search-release-qa/</id>
+    <published>2026-12-29T16:23:01-05:00</published>
+    <updated>2026-12-29T16:23:01-05:00</updated>
+    <summary>Make AI search eligibility and source accuracy part of your git release checks: HTML, crawl controls, canonical URLs, structured data and live verification.</summary>
+  </entry>
   <entry>
     <title>Bing Belongs in the Build: Wiring a Repo Site Into Bing</title>
     <link href="https://gerris.io/blog/bing-belongs-in-the-build/"/>

@@ -17,7 +17,7 @@ Generators: Jekyll, Hugo, Eleventy (11ty), Astro, Next.js, Nuxt, SvelteKit, Gats
 ## Pages
 
 - [Home](https://gerris.io/): Your website lives in a repository. We run it from there.
-- [Services](https://gerris.io/services/): AEO/AIO content management; programmatic duplication & clone repair; holistic sitewide revisions; repo content updates & stewardship; migration of content into git.
+- [Services](https://gerris.io/services/): AEO/AIO content management; AI search release QA and regression repair; clone repair; sitewide revisions; stewardship; migration of content into git.
 - [About](https://gerris.io/about/): The repair shop for Git-based websites—who runs it, why it exists as its own practice, and the standard the work is held to.
 - [Stacks](https://gerris.io/stacks/): The ecosystem the practice works in, family by family—generators, flat-file CMS, git-based editors, headless backends, repo hosts, pipelines, deploy targets, languages—and the questions stranded owners actually ask.
 - [Headless CMS](https://gerris.io/stacks/headless/): The reference directory of headless CMS and API-first content backends—Contentful, Sanity, Strapi, Directus, Payload, Storyblok, Prismic, Ghost, headless WordPress—each defined and linked to its source.
@@ -50,3 +50,5 @@ Full text of every page, word for word: [llms-full.txt](https://gerris.io/llms-f
 ## Contact
 
 Chris Abraham, Gerris · South Arlington, Virginia · chris@gerriscorp.com · +1 202-352-5051
+
+- [AI Search Release QA for Git Based Websites](https://gerris.io/blog/ai-search-release-qa/): Make AI search eligibility and source accuracy part of your git release checks: HTML, crawl controls, canonical URLs, structured data and live verification.

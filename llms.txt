@@ -42,7 +42,7 @@ Full text of every page, word for word: [llms-full.txt](https://gerris.io/llms-f
 
 ## Elsewhere
 
-- [Gerris](https://gerris.ai/): the AI search visibility practice; Gerris.io is its repo-native website operations vertical.
+- [Gerris AI](https://gerris.ai/): the AI search visibility practice of Gerris; Gerris.io is its sister practice for repo-native website operations.
 - [Gerris](https://gerriscorp.com/): the wider consultancy (legal name Gerris Corp).
 - [Christopher Abraham](https://christopherabraham.com/): Chris Abraham's SEO consultancy site.
 - [Chris Abraham's weblog](https://chrisabraham.net/): the weblog, which carries the full roster of Chris' sites and projects.

@@ -4,7 +4,7 @@ Static site for the Gerris repo-native operations practice. No build step: the f
 
 **Status (Dec 12, 2026):** built locally only. NOT yet a GitHub repo and NOT deployed. Gated on:
 
-1. Chris's approval to purchase the domain gerris.io (checked Dec 12, 2026: appears unregistered—no DNS delegation; standard .io pricing, cheapest 3-year cost at Porkbun, cheapest renewal at Cloudflare Registrar).
+1. Chris' approval to purchase the domain gerris.io (checked Dec 12, 2026: appears unregistered—no DNS delegation; standard .io pricing, cheapest 3-year cost at Porkbun, cheapest renewal at Cloudflare Registrar).
 2. Repo creation (chrisabraham/gerris-io) and Pages enablement.
 3. Domain hookup: registrar DNS → GitHub Pages, custom domain set in repo, HTTPS enforced once the certificate issues.
 

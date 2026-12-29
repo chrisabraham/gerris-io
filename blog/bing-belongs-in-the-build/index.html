@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MSBLNHVG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bing Belongs in the Build: Wiring a Repo Site Into Bing</title>
+<meta name="description" content="Copilot reads Bing. How I wire a git-based site into Bing: verification file in the repo, honest sitemap, IndexNow on deploy, and build checks that fail.">
+<link rel="canonical" href="https://gerris.io/blog/bing-belongs-in-the-build/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gerris.io">
+<meta property="og:title" content="Bing Belongs in the Build: Wiring a Repo Site Into Bing">
+<meta property="og:description" content="Copilot reads Bing. How I wire a git-based site into Bing: verification file in the repo, honest sitemap, IndexNow on deploy, and build checks that fail.">
+<meta property="og:url" content="https://gerris.io/blog/bing-belongs-in-the-build/">
+<meta property="og:image" content="https://gerris.io/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerris.io: repo-native website operations. Content and search for Git-based sites.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bing Belongs in the Build: Wiring a Repo Site Into Bing">
+<meta name="twitter:description" content="Copilot reads Bing. How I wire a git-based site into Bing: verification file in the repo, honest sitemap, IndexNow on deploy, and build checks that fail.">
+<meta name="twitter:image" content="https://gerris.io/social-card.png">
+<meta name="theme-color" content="#bc4c00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://gerris.io/blog/bing-belongs-in-the-build/#article",
+  "url": "https://gerris.io/blog/bing-belongs-in-the-build/",
+  "headline": "Bing Belongs in the Build",
+  "description": "Copilot reads Bing. How I wire a git-based site into Bing: verification file in the repo, honest sitemap, IndexNow on deploy, and build checks that fail.",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "author": {
+    "@id": "https://gerris.io/#chris-abraham"
+  },
+  "publisher": {
+    "@id": "https://gerris.io/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://gerris.io/#website"
+  },
+  "image": "https://gerris.io/social-card.png",
+  "inLanguage": "en"
+}
+</script>
+<link rel="stylesheet" href="/css/style.css">
+<link rel="alternate" type="application/rss+xml" title="Gerris — Notes From the Repair Shop (RSS)" href="/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Gerris — Notes From the Repair Shop (Atom)" href="/atom.xml">
+<link rel="alternate" type="application/feed+json" title="Gerris — Notes From the Repair Shop (JSON Feed)" href="/feed.json">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="masthead">
+    <a class="wordmark" href="/">Gerris<span>.io</span></a>
+    <div class="tagline">Repo-native website operations</div>
+  </div>
+  <nav class="site">
+    <a href="/">Home</a>
+    <a href="/services/">Services</a>
+    <a href="/stacks/">Stacks</a>
+    <a href="/proof/">Proof</a>
+    <a href="/process/">Process</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/faq/">FAQ</a>
+    <a href="/about/">About</a>
+    <a href="/blog/">Blog</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<h1>Bing Belongs in the Build</h1>
+
+<p class="small">December 29, 2026 · Chris Abraham</p>
+
+<p class="lede">Copilot answers from Bing. ChatGPT search draws on outside search providers, and Microsoft made Bing the default search engine in ChatGPT in 2023. DuckDuckGo builds most of its links from Bing. So a repo site that has never been introduced to Bing is missing from a whole family of answers, and the fix belongs where everything else about a repo site belongs: in the repository, shipped as commits, running on every deploy. Here is how I wire Bing into a git-based site so it never depends on someone remembering to log in.</p>
+
+<h2>Verification lives in the tree</h2>
+
+<p>The quickest way into Bing Webmaster Tools is the import from Google Search Console: add a site, choose the import, authorize Google, and every verified property comes across with its sitemaps. Bing says the imported sites arrive verified and that it rechecks them against Search Console from time to time. That recheck is the weak point. If the Google account that authorized the import loses access, the sites lose their verification with it.</p>
+
+<p>On a repo site the backup costs one commit. Bing hands you a file called BingSiteAuth.xml; I put it at the root of the published directory, commit it, and it ships with every deploy for as long as the site exists. On a static generator, that means the folder the generator copies through untouched, so the file survives a rebuild. A meta tag in the base layout works as well. Either way, verification stops being a setting somebody clicked once and becomes a file the build carries.</p>
+
+<h2>The sitemap is generated, and honest</h2>
+
+<p>The import brings over the sitemaps that were submitted to Google. A site that only declared its sitemap in robots.txt arrives in Bing with an empty sitemap list, so I submit it by hand once. After that, the repo does the work. The generator writes the sitemap on every build, each URL is a canonical page that answers with a 200, and every lastmod date is the date the page actually changed. A sitemap whose dates all move on every build tells Bing nothing, and a site that tells Bing nothing gets crawled on Bing's schedule instead of its own.</p>
+
+<h2>IndexNow runs on deploy, and only for what changed</h2>
+
+<p>IndexNow is the protocol that tells Bing, and the other engines that share its submissions, which URLs were just added, changed, or removed. The setup is three pieces, and all three live in the repo:</p>
+
+<ol>
+<li><strong>The key.</strong> A string of 8 to 128 letters, numbers, and dashes.</li>
+<li><strong>The key file.</strong> A text file named for the key and holding only the key, committed at the site root beside BingSiteAuth.xml.</li>
+<li><strong>The notification.</strong> A step at the end of the deploy workflow that compares the commit that just shipped with the one before it, turns the changed source files into public URLs, and posts that list to the IndexNow endpoint. One POST takes up to 10,000 URLs.</li>
+</ol>
+
+<p>I send the difference, never the whole sitemap on every push. Each engine sets its own daily limits per site, and a 429 response is the engine asking you to slow down. A full resubmission is a deliberate act for a migration or a sitewide revision, run by hand, not something that fires every time someone fixes a typo. The response code goes in the deploy log: 200 or 202 means received, 403 means the key file didn't match, 422 means a URL in the list isn't on the host. A green deploy with a 403 in the log is a site that thinks it's telling Bing about its changes and isn't.</p>
+
+<h2>The checks the build should fail on</h2>
+
+<p>The settings that keep a site out of Bing's answers are the kind that slip in with a template change and sit unnoticed for a year. So I make the build check for them:</p>
+
+<ul>
+<li><strong>robots.txt</strong> must not disallow Bingbot, and must not block OAI-SearchBot, which OpenAI says ChatGPT search relies on for summaries and snippets.</li>
+<li><strong>No stray noarchive.</strong> Bing said in 2023 that content tagged NOARCHIVE is left out of its chat answers, and its 2026 guidelines carry that rule to Copilot. A theme that stamps noarchive on every page removes the whole site from those answers. The build fails if the tag appears on a page that isn't meant to carry it.</li>
+<li><strong>The key file and the verification file</strong> must both exist in the published output after the build, because a generator that cleans its output folder can delete them without anyone noticing.</li>
+</ul>
+
+<p>None of those checks is clever. All of them are cheaper than finding out from a client that Copilot has never heard of them.</p>
+
+<h2>Read it back</h2>
+
+<p>A deploy log is a claim. After the first wiring, I confirm each piece where it lands: the verification file and key file load at their public addresses, the sitemap in Bing Webmaster Tools shows a status and a URL count, the IndexNow page there lists the URLs the last deploy sent, and URL Inspection's live test can fetch a key page. Then I edit one page, push, and watch that one URL arrive. When that round trip works, Bing is part of the build, and the site tells Bing about every change for as long as the repo is maintained.</p>
+
+<div class="cta">
+  <p><strong>Not sure your repo site is in Bing?</strong> Start with the audit—a flat $750 read of your repo and your search presence, with the plan in writing. <a href="/pricing/">Pricing</a> · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a></p>
+</div>
+
+<p class="next"><strong>Suggested next:</strong> <a href="/blog/the-holiday-handover/">The Holiday Handover</a>—the git access checklist that decides whether your site survives a developer disappearing in December.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>Gerris · Arlington, Virginia · <a href="mailto:chris@gerriscorp.com">chris@gerriscorp.com</a> · +1 202-352-5051 · A Gerris practice, alongside <a href="https://gerris.ai">gerris.ai</a> and <a href="https://gerriscorp.com">gerriscorp.com</a></p>
+</div>  <div class="wrap">
+    <div class="ml-embedded" data-form="ElPrLi"></div>
+  </div>
+</footer>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2863978');
+</script>
+<!-- End MailerLite Universal -->
+</body>
+</html>

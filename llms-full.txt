@@ -437,6 +437,9 @@ Source: https://gerris.io/blog/
 
 Blog 
 Notes from the repair shop for git-based websites. Gerris fixes and runs websites that live in code repositories—GitHub, GitLab, Bitbucket—and this blog is where the practice writes about that work: how owners end up stuck with the site they were sold, what breaks in a build or a pipeline, how programmatic duplication drags a site's search presence down, and the stewardship that keeps a repo site current. Notes are added as the work produces them. 
+Bing Belongs in the Build 
+December 29, 2026 · Chris Abraham 
+How a git-based site gets wired into Bing for good: the verification file in the repo, an honest sitemap, IndexNow on every deploy, and build checks for the settings that keep a site out of Copilot. 
 The Holiday Handover 
 December 22, 2026 · Chris Abraham 
 When your developer disappears in December, your site survives on access—repo ownership, deploy keys, GitHub Pages settings, and who actually holds the keys. 
@@ -556,3 +559,33 @@ After the rescue
 An abandoned site usually has a second wound under the first: it was only ever one person deep. So the rescue ends with custody. The repo under your account, the access list written down, the deploy path documented—the handover that should have happened before the holidays, done now, while the lesson is fresh. After that, stewardship is the standing answer: the build kept honest, the content kept current, and a written record of every change, so no January ever starts with a mystery again. 
 Come back to a broken site? Start with the audit—a flat $750 read of your repo and your search presence, with the plan in writing. Pricing · chris@gerriscorp.com 
 Suggested next: The Holiday Handover—the git access checklist that decides whether your site survives a developer disappearing in December. 
+
+---
+
+# Bing Belongs in the Build: Wiring a Repo Site Into Bing
+Source: https://gerris.io/blog/bing-belongs-in-the-build/
+
+Bing Belongs in the Build 
+December 29, 2026 · Chris Abraham 
+Copilot answers from Bing. ChatGPT search draws on outside search providers, and Microsoft made Bing the default search engine in ChatGPT in 2023. DuckDuckGo builds most of its links from Bing. So a repo site that has never been introduced to Bing is missing from a whole family of answers, and the fix belongs where everything else about a repo site belongs: in the repository, shipped as commits, running on every deploy. Here is how I wire Bing into a git-based site so it never depends on someone remembering to log in. 
+Verification lives in the tree 
+The quickest way into Bing Webmaster Tools is the import from Google Search Console: add a site, choose the import, authorize Google, and every verified property comes across with its sitemaps. Bing says the imported sites arrive verified and that it rechecks them against Search Console from time to time. That recheck is the weak point. If the Google account that authorized the import loses access, the sites lose their verification with it. 
+On a repo site the backup costs one commit. Bing hands you a file called BingSiteAuth.xml; I put it at the root of the published directory, commit it, and it ships with every deploy for as long as the site exists. On a static generator, that means the folder the generator copies through untouched, so the file survives a rebuild. A meta tag in the base layout works as well. Either way, verification stops being a setting somebody clicked once and becomes a file the build carries. 
+The sitemap is generated, and honest 
+The import brings over the sitemaps that were submitted to Google. A site that only declared its sitemap in robots.txt arrives in Bing with an empty sitemap list, so I submit it by hand once. After that, the repo does the work. The generator writes the sitemap on every build, each URL is a canonical page that answers with a 200, and every lastmod date is the date the page actually changed. A sitemap whose dates all move on every build tells Bing nothing, and a site that tells Bing nothing gets crawled on Bing's schedule instead of its own. 
+IndexNow runs on deploy, and only for what changed 
+IndexNow is the protocol that tells Bing, and the other engines that share its submissions, which URLs were just added, changed, or removed. The setup is three pieces, and all three live in the repo: 
+The key. A string of 8 to 128 letters, numbers, and dashes. 
+The key file. A text file named for the key and holding only the key, committed at the site root beside BingSiteAuth.xml. 
+The notification. A step at the end of the deploy workflow that compares the commit that just shipped with the one before it, turns the changed source files into public URLs, and posts that list to the IndexNow endpoint. One POST takes up to 10,000 URLs. 
+I send the difference, never the whole sitemap on every push. Each engine sets its own daily limits per site, and a 429 response is the engine asking you to slow down. A full resubmission is a deliberate act for a migration or a sitewide revision, run by hand, not something that fires every time someone fixes a typo. The response code goes in the deploy log: 200 or 202 means received, 403 means the key file didn't match, 422 means a URL in the list isn't on the host. A green deploy with a 403 in the log is a site that thinks it's telling Bing about its changes and isn't. 
+The checks the build should fail on 
+The settings that keep a site out of Bing's answers are the kind that slip in with a template change and sit unnoticed for a year. So I make the build check for them: 
+robots.txt must not disallow Bingbot, and must not block OAI-SearchBot, which OpenAI says ChatGPT search relies on for summaries and snippets. 
+No stray noarchive. Bing said in 2023 that content tagged NOARCHIVE is left out of its chat answers, and its 2026 guidelines carry that rule to Copilot. A theme that stamps noarchive on every page removes the whole site from those answers. The build fails if the tag appears on a page that isn't meant to carry it. 
+The key file and the verification file must both exist in the published output after the build, because a generator that cleans its output folder can delete them without anyone noticing. 
+None of those checks is clever. All of them are cheaper than finding out from a client that Copilot has never heard of them. 
+Read it back 
+A deploy log is a claim. After the first wiring, I confirm each piece where it lands: the verification file and key file load at their public addresses, the sitemap in Bing Webmaster Tools shows a status and a URL count, the IndexNow page there lists the URLs the last deploy sent, and URL Inspection's live test can fetch a key page. Then I edit one page, push, and watch that one URL arrive. When that round trip works, Bing is part of the build, and the site tells Bing about every change for as long as the repo is maintained. 
+Not sure your repo site is in Bing? Start with the audit—a flat $750 read of your repo and your search presence, with the plan in writing. Pricing · chris@gerriscorp.com 
+Suggested next: The Holiday Handover—the git access checklist that decides whether your site survives a developer disappearing in December.

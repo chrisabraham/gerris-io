@@ -5,8 +5,15 @@
     <link>https://gerris.io/blog/</link>
     <description>Notes from the repair shop for git-based websites: stuck JavaScript sites, broken builds and pipelines, programmatic duplication, and repo stewardship.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:30:00 -0500</lastBuildDate>
     <atom:link href="https://gerris.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bing Belongs in the Build: Wiring a Repo Site Into Bing</title>
+      <link>https://gerris.io/blog/bing-belongs-in-the-build/</link>
+      <guid isPermaLink="true">https://gerris.io/blog/bing-belongs-in-the-build/</guid>
+      <pubDate>Tue, 29 Dec 2026 15:30:00 -0500</pubDate>
+      <description>Copilot reads Bing. How I wire a git-based site into Bing: verification file in the repo, honest sitemap, IndexNow on deploy, and build checks that fail.</description>
+    </item>
     <item>
       <title>The Holiday Handover: When Your Developer Disappears</title>
       <link>https://gerris.io/blog/the-holiday-handover/</link>

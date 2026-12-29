@@ -6,6 +6,13 @@
   "description": "Notes from the repair shop for git-based websites: stuck JavaScript sites, broken builds and pipelines, programmatic duplication, and repo stewardship.",
   "items": [
     {
+      "id": "https://gerris.io/blog/bing-belongs-in-the-build/",
+      "url": "https://gerris.io/blog/bing-belongs-in-the-build/",
+      "title": "Bing Belongs in the Build: Wiring a Repo Site Into Bing",
+      "summary": "Copilot reads Bing. How I wire a git-based site into Bing: verification file in the repo, honest sitemap, IndexNow on deploy, and build checks that fail.",
+      "date_published": "2026-12-29T15:30:00-05:00"
+    },
+    {
       "id": "https://gerris.io/blog/the-holiday-handover/",
       "url": "https://gerris.io/blog/the-holiday-handover/",
       "title": "The Holiday Handover: When Your Developer Disappears",

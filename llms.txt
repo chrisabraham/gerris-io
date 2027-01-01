@@ -29,6 +29,7 @@ Generators: Jekyll, Hugo, Eleventy (11ty), Astro, Next.js, Nuxt, SvelteKit, Gats
 - [Proof](https://gerris.io/proof/): Fleet exhibits—the 682-file verified revision, the 14 GB worktree rescue, the standing daily commit record.
 - [Process](https://gerris.io/process/): Read, branch, commit, verify.
 - [Pricing](https://gerris.io/pricing/): Audit $750 flat; whole-site repair $750 flat; holistic revisions on inquiry; stewardship from $500/mo. No refunds; fees are earned by the work.
+- [Paid Consultation](https://gerris.io/paid-consultation/): One hour with Chris Abraham on a repo-run website—builds, deploys, migrations—$250 paid at booking. Send the repo and the problem in advance; a follow-up document in PDF and DOCX follows, with the record of the call, an edited transcript, recommendations, next steps, and a priced proposal for the work.
 - [FAQ](https://gerris.io/faq/): For owners of Hugo, Jekyll, Eleventy, Next.js, Astro, and Gatsby sites—including broken builds, failing deploys, and inherited sites—plus documentation properties.
 - [Blog](https://gerris.io/blog/): Notes from the repair shop for git-based websites—stuck JavaScript sites, broken builds and pipelines, programmatic duplication, and the stewardship that keeps a repo site running.
 - [GitHub Pages vs. WordPress](https://gerris.io/blog/github-pages-vs-wordpress/): GitHub Pages or WordPress for a small site? A plain comparison of cost, speed, maintenance, and security, and where WordPress wins: plugins, editors, stores, and dynamic features.

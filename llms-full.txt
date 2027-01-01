@@ -264,6 +264,22 @@ Suggested next: Proof —what the money buys, shown as exhibits instead of promi
 
 ---
 
+# Paid Consultation: One Hour on Your Repo-Run Website, $250
+Source: https://gerris.io/paid-consultation/
+
+Paid Consultation: one hour on your repo-run website, $250
+One hour with Chris Abraham on a website that lives in a repository: the build that will not build, the deploy that drifted, the migration you are dreading, the inherited Hugo or Jekyll or Eleventy site nobody on your team wants to touch. Bring the problem; the hour is spent on it. $250, paid when you book—this is a purchased product, not an introduction call.
+How it works
+Send the repo and the problem in advance. A link to the repository or the live site, the build error, the migration question, whatever you have—sent when you book and read before the call, so the hour starts on your site instead of on background.
+One hour on the call. Phone, Zoom, or Google Meet. Screen-sharing is welcome: the repo open, the build log on the screen, the failing page in front of both of us. The call is recorded, stated plainly up front, so the follow-up document can be made from the record.
+A follow-up document, in PDF and DOCX. The record of the call and an edited transcript, with notes, recommendations, and next steps. If you would rather not do the work yourself, it closes with a priced proposal: tiered, flat-fee, fixed-scope options for this shop doing it, starting with the $750 audit and site work from $1,500.
+What it is not
+No commits are made and no fixes are shipped under a consultation. The document is the record of the call and a proposal—not an audit, and no repair work is included. The work itself is the separate flat-fee engagement the proposal prices, quoted against the standing pricing card.
+Book the paid consultation: https://calendly.com/chrisabraham/paid-consultation-60-minutes
+Suggested next: Process—how work ships here, if the proposal turns into an engagement.
+
+---
+
 # FAQ: Answers for Owners of Git-Based Websites, in Their Words
 Source: https://gerris.io/faq/
 

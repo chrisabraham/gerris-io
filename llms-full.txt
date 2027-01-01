@@ -317,7 +317,13 @@ Every page on this site, on one page, for people. The machine version is sitemap
     
       The Holiday Handover (https://gerris.io/blog/the-holiday-handover/)—The git access checklist that decides whether your site survives a developer disappearing in December.
 
-      AI Search Release QA for Git Based Websites (https://gerris.io/blog/ai-search-release-qa/)—Make AI search eligibility and source accuracy part of your git release checks: HTML, crawl controls, canonical URLs, structured data and live verification.
+      GitHub Pages vs. WordPress (https://gerris.io/blog/github-pages-vs-wordpress/)
+
+  January 1, 2027 · Chris Abraham
+
+  GitHub Pages or WordPress for a small site? A plain comparison of cost, speed, maintenance, and security, and where WordPress wins: plugins, editors, stores, and dynamic features.
+
+  AI Search Release QA for Git Based Websites (https://gerris.io/blog/ai-search-release-qa/)—Make AI search eligibility and source accuracy part of your git release checks: HTML, crawl controls, canonical URLs, structured data and live verification.
 
       Bing Belongs in the Build (https://gerris.io/blog/bing-belongs-in-the-build/)—How a git-based site gets wired into Bing: verification in the repo, an honest sitemap, and IndexNow on deploy.
 
@@ -743,3 +749,125 @@ On an inherited Git-based site, the search release gate can be added or correcte
 Start with the Repo & Search Audit. The standing entry point is $750 flat. See the published pricing (https://gerris.io/pricing/) and services (https://gerris.io/services/) for scope and repair options.
 
 Suggested next: Bing Belongs in the Build (https://gerris.io/blog/bing-belongs-in-the-build/).
+
+
+---
+
+# GitHub Pages vs. WordPress: An Honest Comparison for Small Sites
+Source: https://gerris.io/blog/github-pages-vs-wordpress/
+
+GitHub Pages vs. WordPress
+
+January 1, 2027 · Chris Abraham
+
+People deciding where a small site should live usually get a sales pitch from one side or the other. This page is not that. It is a structured comparison from a practice that works on Git-based sites every day, and it states plainly where WordPress is the better fit.
+
+What is the short answer?
+
+Direct answer: GitHub Pages fits a small site that is mostly pages and posts, edited as files in a repository. WordPress fits a site that needs plugins, a visual editor, a store, or features that run on the server. Neither is better in general. The fit depends on the work the site has to do.
+
+GitHub Pages is static hosting served from a Git repository. This site runs on it, and the fleet behind this practice has lived in repositories for years. WordPress is a content system that runs on a server, with a dashboard, a database, and a plugin ecosystem. The two solve different problems, and a small site can be well served by either one.
+
+How do GitHub Pages and WordPress compare, row by row?
+
+Direct answer: The table below covers cost, speed, maintenance, security, and who each platform suits. GitHub Pages is ahead on running cost, page speed, upkeep, and security surface for a static site. WordPress is ahead on plugins, editing by non-technical staff, stores, and dynamic features. Read the row that matches your problem first.
+
+  Question GitHub Pages WordPress 
+
+  Cost Free static hosting served directly from a repository. A small static site has no hosting bill and no plugin stack to pay for. Needs hosting that runs WordPress, plus care for its theme and plugins. The cost buys a dashboard, a database, and room for dynamic features. 
+
+  Speed Serves finished HTML files. No database is queried and no code runs when a visitor loads a page. Pages are built on a server at request time or from a cache. Speed depends on the hosting, the theme, and the plugins in use. 
+
+  Maintenance burden No database, no plugin stack, and no live editor to update. Upkeep is the build, the content files, and the repository itself. WordPress, its theme, and its plugins need regular updates. An update can break a page, so updates need checking after they run. 
+
+  Security surface The published site is static files. There is no database, no plugin stack, and no admin login on the site itself. WordPress runs code and a database on a server and has an admin login. Each plugin adds code that needs patching and watching. 
+
+  Who it is for Owners of small, mostly static sites who can work in files, or who have help that can: business sites, documentation, portfolios, and blogs. Sites that need plugins, a store, or dynamic features, and teams where non-technical staff publish in a dashboard. 
+
+  Who it is not for Sites that need a store, user accounts, or server-side features, and teams that need a visual editor and will not work in files. Small static sites that use none of its machinery. There, WordPress adds updates and an admin login to protect without adding anything the site uses. 
+
+What does each one cost to run?
+
+Direct answer: GitHub Pages is free static hosting served directly from a repository, and this site runs on it. A WordPress site needs hosting that runs WordPress, plus care for its theme and plugins. For a small static site, GitHub Pages costs less to keep online. WordPress costs more to run, and buys more machinery.
+
+The cost difference is mostly structure, not a single bill. A static site on GitHub Pages is files in a repository, built and served as files. A WordPress site is a running system: hosting, a theme, plugins, and the upkeep that system needs. Neither structure is wrong. The question is whether the site uses what the running system provides.
+
+Which one is faster?
+
+Direct answer: A GitHub Pages site serves finished HTML files. There is no database to query and no code to run when a visitor loads a page, so pages load as plain files. A WordPress site builds pages on a server, which takes more work per visit and depends on hosting and plugins.
+
+This practice states its position on its home page: a static build is plain HTML that any crawler can read end to end, with no database and no plugin stack between the page and the reader. That is a statement about how the page is served, not a benchmark. This page publishes no timing numbers, because none were measured for it.
+
+Which one takes more maintenance?
+
+Direct answer: GitHub Pages has less to maintain because there is no database, no plugin stack, and no live editor to update. Changes are files in a repository, reviewed as diffs and shipped as commits. WordPress needs regular updates to WordPress itself, its theme, and its plugins, and those updates can break a site.
+
+On a repo site, the build is the gate. Changes are built and checked before they deploy, and any change can be reviewed as a diff before it ships and reverted after. On a WordPress site, maintenance is a standing chore that someone has to own. Owners who do that work, or pay someone to do it, run WordPress fine. Owners who do not end up with an out-of-date site.
+
+Which one has the smaller security surface?
+
+Direct answer: GitHub Pages presents a smaller surface because the published site is static files, with no database, no plugin stack, and no admin login for an attacker to try. WordPress runs code and a database on a server and has an admin login, so it has more parts that need patching and watching.
+
+A smaller surface is not the same as no risk. A repo site still depends on the repository account, the deploy settings, and who holds access to them. Custody matters on both platforms. The difference is count: a static site has fewer running parts on the public side, and fewer running parts means fewer parts to patch.
+
+Where does WordPress win?
+
+Direct answer: WordPress wins when a site needs what a static site does not have: plugins, a visual editor for non-technical staff, a store, forms with stored entries, memberships, or other dynamic features. Those are real needs, and many sites have them. On those sites, WordPress is the right tool, not a mistake.
+
+What about plugins and the wider ecosystem?
+
+Direct answer: WordPress has a large plugin ecosystem, so common features can be added without writing code: stores, booking, forms, memberships, and more. GitHub Pages has no plugin system. A feature on a static site is built in files, added as a separate service, or not added at all. That limit is real.
+
+The ecosystem also means help is easy to find. Many developers and agencies work in WordPress, and their whole toolkit assumes a WordPress admin and a plugin for each problem. For a site that needs that toolkit, that is a practical advantage, and this page does not argue otherwise.
+
+What if the people editing the site are not technical?
+
+Direct answer: WordPress gives editors a dashboard and a visual editor, so staff can publish and change pages without touching files or code. GitHub Pages editing is done in repository files, usually Markdown or HTML. Git-based editors exist, but the base workflow suits people who are comfortable working in a repo.
+
+This is the deciding question for many small organizations. If three staff members need to post updates and none of them should be editing files in a repository, WordPress fits how they already work. A static site can be stewarded by a practice like this one, but the owner should choose that arrangement on purpose, not discover it after launch.
+
+What if the site needs a store or dynamic features?
+
+Direct answer: WordPress handles stores and dynamic features on the server: carts, checkout, accounts, search, comments, and stored form entries. GitHub Pages serves static files only, so those features need an outside service or a different platform. If the store is the business, that need decides the platform on its own.
+
+Some static sites add a hosted store or a form service and stay static everywhere else. That can work for a small catalog or a simple form. It is still a set of outside services to manage, and it is not the same as running the store inside the site. Owners should weigh that honestly before they choose.
+
+Who is GitHub Pages for?
+
+Direct answer: GitHub Pages suits owners of small, mostly static sites: business sites, documentation, portfolios, and blogs where content changes as files and every change can be a commit. It suits owners who want low running cost, plain HTML that crawlers can read, and a full history of every change to the site.
+
+It is also for owners who have been told their repo site cannot be helped. Most agencies work from a WordPress admin, and a Jamstack or GitHub Pages site gives them nothing to click. That is a gap in the agency market, not a defect in the site. Repo sites can be repaired, updated, and run from the files themselves.
+
+Who is GitHub Pages not for?
+
+Direct answer: GitHub Pages is not for a site that needs a store, user accounts, or other server-side features, and it is not for a team that needs a visual editor and will not work in files. It is also not for owners who expect to add features by installing plugins. Those needs point to WordPress.
+
+It is also a poor fit when the site plan keeps growing. If the roadmap adds a store this year, accounts next year, and paid content after that, the owner is describing a dynamic site. Starting that site on WordPress is a reasonable decision, and it is cheaper to make it at the start than after a migration.
+
+Who is WordPress for?
+
+Direct answer: WordPress suits sites that need plugins, a store, or dynamic features, and teams where non-technical staff publish and edit pages in a dashboard. It also suits owners who want a large pool of developers and agencies to hire from. If your site needs that machinery, WordPress is a sound, normal choice.
+
+WordPress is also the common choice, which has value of its own. Staff have often used it before, training material is easy to find, and a new hire is likely to know the dashboard. For a site whose content changes daily in a dashboard, those are working advantages, not marketing points.
+
+Who is WordPress not for?
+
+Direct answer: WordPress is more machinery than a small static site needs. If the site is a set of pages and posts, nobody on staff needs a dashboard, and no feature needs a server, WordPress adds updates, plugins, and an admin login to protect without adding anything the site uses. A static site is simpler there.
+
+The clearest case is the brochure site that changes twice a year. It needs pages, contact details, and search engines able to read it. WordPress can do that job, and many such sites run on it without trouble. The owner is still maintaining a running system to do a job that finished files can do on their own.
+
+Which one should a small site choose?
+
+Direct answer: Choose by the work the site has to do, not by habit. If the site is pages and posts and someone can work in files, GitHub Pages is the plainer choice. If the site needs plugins, a store, a dashboard for staff, or dynamic features, choose WordPress and budget for its upkeep.
+
+Write down the features the site needs in its first year, in plain language. Mark each one as a page, a post, or a feature that needs a server. If the list is pages and posts, a static site on GitHub Pages covers it. If the list has server features in it, WordPress covers it, and the upkeep is part of the price of those features.
+
+What does Gerris do, and what does it not do?
+
+Direct answer: Gerris repairs and runs websites that live in a Git repository, including GitHub Pages sites. It fixes the site you have. It does not take greenfield builds, WordPress builds, or page-builder sites. If your repo site needs repair or stewardship, start with the audit. If you need WordPress built, hire a WordPress shop.
+
+The services on this site are for repo sites: AEO and AIO content management, duplication and clone repair, sitewide revisions, and stewardship, all done in the repository and shipped as commits. The services page describes the work in full, and the pricing page publishes the prices, including the flat-fee audit that starts most engagements.
+
+  Start with the audit. A flat-fee diagnostic of your repo and your search presence: what the engines see, where the duplication lives, and the prioritized plan. See pricing or write to chris@gerriscorp.com.
+
+Suggested next: Hosting and deploy platforms—the reference list that covers GitHub Pages alongside the other platforms a repo site can publish from.

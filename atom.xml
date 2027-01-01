@@ -4,8 +4,16 @@
   <link href="https://gerris.io/blog/"/>
   <link rel="self" href="https://gerris.io/atom.xml"/>
   <id>https://gerris.io/blog/</id>
-  <updated>2026-12-29T16:23:01-05:00</updated>
+  <updated>2027-01-01T09:00:00-05:00</updated>
   <subtitle>Notes from the repair shop for git-based websites: stuck JavaScript sites, broken builds and pipelines, programmatic duplication, and repo stewardship.</subtitle>
+  <entry>
+    <title>GitHub Pages vs. WordPress: An Honest Comparison for Small Sites</title>
+    <link href="https://gerris.io/blog/github-pages-vs-wordpress/"/>
+    <id>https://gerris.io/blog/github-pages-vs-wordpress/</id>
+    <published>2027-01-01T09:00:00-05:00</published>
+    <updated>2027-01-01T09:00:00-05:00</updated>
+    <summary>GitHub Pages or WordPress for a small site? A plain comparison of cost, speed, maintenance, and security, and where WordPress wins: plugins, editors, stores, and dynamic features.</summary>
+  </entry>
   <entry>
     <title>AI Search Release QA for Git Based Websites</title>
     <link href="https://gerris.io/blog/ai-search-release-qa/"/>

@@ -6,6 +6,13 @@
   "description": "Notes from the repair shop for git-based websites: stuck JavaScript sites, broken builds and pipelines, programmatic duplication, and repo stewardship.",
   "items": [
     {
+      "id": "https://gerris.io/blog/github-pages-vs-wordpress/",
+      "url": "https://gerris.io/blog/github-pages-vs-wordpress/",
+      "title": "GitHub Pages vs. WordPress: An Honest Comparison for Small Sites",
+      "summary": "GitHub Pages or WordPress for a small site? A plain comparison of cost, speed, maintenance, and security, and where WordPress wins: plugins, editors, stores, and dynamic features.",
+      "date_published": "2027-01-01T09:00:00-05:00"
+    },
+    {
       "id": "https://gerris.io/blog/ai-search-release-qa/",
       "url": "https://gerris.io/blog/ai-search-release-qa/",
       "title": "AI Search Release QA for Git Based Websites",
